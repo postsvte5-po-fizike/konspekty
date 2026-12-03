@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="900" height="680" fill="#ffffff"/>
+  <text x="450" y="32" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Эпидуральная и субдуральная гематома на горизонтальном срезе</text>
+  <text x="450" y="56" text-anchor="middle" font-size="13" fill="#555">вид как на КТ: сверху лоб, снизу затылок; гематома сдвигает срединные структуры в здоровую сторону</text>
+
+  <!-- ===== Левая голова: эпидуральная ===== -->
+  <text x="225" y="88" text-anchor="middle" font-size="12" fill="#666">лоб</text>
+  <ellipse cx="225" cy="285" rx="160" ry="190" fill="#e9e1c9" stroke="#7d7660" stroke-width="2"/>
+  <ellipse cx="225" cy="285" rx="142" ry="172" fill="#f5e1e1" stroke="#4d6a8f" stroke-width="2"/>
+  <line x1="225" y1="113" x2="225" y2="457" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M225,113 Q262,285 225,457" fill="none" stroke="#4d6a8f" stroke-width="2.5"/>
+  <ellipse cx="232" cy="270" rx="6" ry="28" fill="#cfe6f5" stroke="#6a8fa8" stroke-width="1"/>
+  <ellipse cx="259" cy="270" rx="12" ry="38" fill="#cfe6f5" stroke="#6a8fa8" stroke-width="1"/>
+  <path d="M108.7,186.3 A142,172 0 0 0 108.7,383.7 Q175,285 108.7,186.3 Z" fill="#d84343" fill-opacity="0.9" stroke="#8b0000" stroke-width="1.5"/>
+  <polyline points="60,279 68,287 74,279 80,289 87,283" fill="none" stroke="#222" stroke-width="2.2"/>
+  <text x="4" y="268" font-size="11.5" fill="#222">перелом</text>
+  <g stroke="#555" stroke-width="2" fill="none">
+    <polyline points="91,171 98,178 95,181 104,186 112,190"/>
+    <polyline points="91,399 98,392 95,389 104,384 112,380"/>
+  </g>
+  <text x="84" y="162" text-anchor="end" font-size="11.5" fill="#444">шов</text>
+  <text x="84" y="416" text-anchor="end" font-size="11.5" fill="#444">шов</text>
+  <text x="225" y="494" text-anchor="middle" font-size="12" fill="#666">затылок</text>
+
+  <!-- ===== Правая голова: субдуральная ===== -->
+  <text x="675" y="88" text-anchor="middle" font-size="12" fill="#666">лоб</text>
+  <ellipse cx="675" cy="285" rx="160" ry="190" fill="#e9e1c9" stroke="#7d7660" stroke-width="2"/>
+  <ellipse cx="675" cy="285" rx="142" ry="172" fill="#f5e1e1" stroke="#4d6a8f" stroke-width="2"/>
+  <line x1="675" y1="113" x2="675" y2="457" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M675,113 Q640,285 675,457" fill="none" stroke="#4d6a8f" stroke-width="2.5"/>
+  <ellipse cx="643" cy="270" rx="12" ry="38" fill="#cfe6f5" stroke="#6a8fa8" stroke-width="1"/>
+  <ellipse cx="668" cy="270" rx="6" ry="28" fill="#cfe6f5" stroke="#6a8fa8" stroke-width="1"/>
+  <path d="M746,136 A142,172 0 0 1 746,434 Q855,285 746,136 Z" fill="#b0303a" fill-opacity="0.9" stroke="#6b0010" stroke-width="1.5"/>
+  <text x="675" y="494" text-anchor="middle" font-size="12" fill="#666">затылок</text>
+
+  <!-- Подписи -->
+  <g font-size="13" fill="#222" text-anchor="middle">
+    <text x="225" y="528" font-weight="bold" font-size="15" fill="#b71c1c">Эпидуральная гематома</text>
+    <text x="225" y="548">между костью и твёрдой оболочкой;</text>
+    <text x="225" y="566">форма двояковыпуклой линзы,</text>
+    <text x="225" y="584">не заходит за швы черепа;</text>
+    <text x="225" y="602">источник — a. meningea media</text>
+    <text x="225" y="620">(часто при переломе височной кости)</text>
+
+    <text x="675" y="528" font-weight="bold" font-size="15" fill="#8b0010">Субдуральная гематома</text>
+    <text x="675" y="548">между твёрдой и паутинной оболочками;</text>
+    <text x="675" y="566">форма полумесяца, растекается</text>
+    <text x="675" y="584">по полушарию, заходит за швы,</text>
+    <text x="675" y="602">но не за серп мозга;</text>
+    <text x="675" y="620">источник — мостиковые вены</text>
+  </g>
+
+  <!-- Легенда -->
+  <line x1="150" y1="655" x2="190" y2="655" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="198" y="659" font-size="12.5" fill="#222">исходная средняя линия</text>
+  <line x1="400" y1="655" x2="440" y2="655" stroke="#4d6a8f" stroke-width="2.5"/>
+  <text x="448" y="659" font-size="12.5" fill="#222">смещённый серп; голубое — боковые желудочки</text>
+</svg>

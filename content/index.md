@@ -11,6 +11,7 @@ title: "Конспекты Стаса"
 - **Пропедевтика внутренних болезней** [Конспекты](konspekty/propedevtika/index) [Экзамен](ekzamen/propedevtika/index)
 - **Фармакология** [Конспекты](konspekty/farma/index) [Экзамен](ekzamen/farma/index)
 - **Общая хирургия** [Конспекты](konspekty/obshaya-hirurgiya/index) [Экзамен](ekzamen/obshaya-hirurgiya/index)
+- **Медицина катастроф** [Конспекты](konspekty/medkat/index)
 
 ## Разделы
 - [Конспекты](konspekty/index) конспекты к лабораторным и практическим занятиям.

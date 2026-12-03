@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="1000" height="540" fill="#ffffff"/>
+  <text x="500" y="32" text-anchor="middle" font-size="19" font-weight="bold" fill="#222">Слои свода черепа: где лежит кровь при разных видах ЧМТ</text>
+
+  <!-- Слои снаружи внутрь -->
+  <rect x="330" y="60" width="370" height="34" fill="#f2c9a8" stroke="#8a6a55" stroke-width="0.8"/>
+  <rect x="330" y="94" width="370" height="26" fill="#f8e6bd" stroke="#8a6a55" stroke-width="0.8"/>
+  <rect x="330" y="120" width="370" height="14" fill="#c4a85a" stroke="#7a6630" stroke-width="0.8"/>
+  <rect x="330" y="134" width="370" height="18" fill="#fcf5e1" stroke="#8a6a55" stroke-width="0.8"/>
+  <rect x="330" y="152" width="370" height="8" fill="#d6a184" stroke="#8a6a55" stroke-width="0.8"/>
+  <rect x="330" y="160" width="370" height="16" fill="#e6dfcb" stroke="#7d7660" stroke-width="0.8"/>
+  <rect x="330" y="176" width="370" height="36" fill="#efe5c6" stroke="#7d7660" stroke-width="0.8"/>
+  <g fill="#c9bb8f">
+    <circle cx="350" cy="186" r="3"/><circle cx="378" cy="200" r="4"/><circle cx="410" cy="188" r="3"/><circle cx="442" cy="203" r="3.5"/>
+    <circle cx="470" cy="187" r="3"/><circle cx="505" cy="199" r="4"/><circle cx="538" cy="189" r="3"/><circle cx="570" cy="202" r="3.5"/>
+    <circle cx="603" cy="188" r="3"/><circle cx="635" cy="200" r="4"/><circle cx="668" cy="190" r="3"/><circle cx="688" cy="203" r="2.5"/>
+  </g>
+  <rect x="330" y="212" width="370" height="16" fill="#e6dfcb" stroke="#7d7660" stroke-width="0.8"/>
+  <rect x="330" y="228" width="370" height="6" fill="#ffffff" stroke="#999" stroke-width="0.6" stroke-dasharray="3 2"/>
+  <rect x="330" y="234" width="370" height="14" fill="#8fa9c9" stroke="#4d6a8f" stroke-width="0.8"/>
+  <rect x="330" y="248" width="370" height="6" fill="#ffffff" stroke="#999" stroke-width="0.6" stroke-dasharray="3 2"/>
+  <rect x="330" y="254" width="370" height="6" fill="#b9cbe0" stroke="#4d6a8f" stroke-width="0.6"/>
+  <rect x="330" y="260" width="370" height="30" fill="#d9eef8" stroke="#6a8fa8" stroke-width="0.6"/>
+  <rect x="330" y="290" width="370" height="5" fill="#e59c9c" stroke="#a05050" stroke-width="0.6"/>
+  <path d="M330,295 H700 V385 H330 Z" fill="#f4d9d9" stroke="#a07070" stroke-width="0.8"/>
+  <path d="M330,295 C360,320 380,320 405,297 C430,322 460,322 485,297 C510,322 540,322 565,297 C590,322 620,322 645,297 C665,318 685,318 700,300" fill="none" stroke="#c99a9a" stroke-width="1.2"/>
+
+  <!-- a. meningea media и мостиковая вена -->
+  <circle cx="420" cy="230" r="6" fill="#d32f2f" stroke="#7f0000" stroke-width="1"/>
+  <text x="432" y="245" font-size="10.5" fill="#7f0000" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">a. meningea media</text>
+  <path d="M612,297 C606,282 618,268 610,254 C606,246 612,240 610,236" fill="none" stroke="#1f4fb3" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="600" y="281" text-anchor="end" font-size="10.5" fill="#1f3f8f" stroke="#ffffff" stroke-width="2.5" paint-order="stroke">мостиковая вена</text>
+
+  <!-- Границы: открытая / проникающая -->
+  <line x1="322" y1="134" x2="708" y2="134" stroke="#e67e00" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <line x1="322" y1="248" x2="708" y2="248" stroke="#c62828" stroke-width="2.5" stroke-dasharray="8 5"/>
+
+  <!-- Подписи слоёв слева -->
+  <g font-size="12.5" fill="#222" text-anchor="end">
+    <text x="290" y="78">Кожа (cutis)</text>
+    <text x="290" y="102">Подкожная клетчатка (tela subcutanea)</text>
+    <text x="290" y="126" font-weight="bold" fill="#7a5a00">Апоневроз (galea aponeurotica)</text>
+    <text x="290" y="150">Подапоневротическая клетчатка</text>
+    <text x="290" y="174">Надкостница (pericranium)</text>
+    <text x="290" y="198">Наружная пластинка (lamina externa)</text>
+    <text x="290" y="222">Диплоэ — губчатое вещество (diploë)</text>
+    <text x="290" y="246">Внутренняя пластинка (lamina interna)</text>
+    <text x="290" y="270" font-weight="bold" fill="#2f4f7f">Твёрдая мозговая оболочка (dura mater)</text>
+    <text x="290" y="294">Паутинная оболочка (arachnoidea)</text>
+    <text x="290" y="318">Подпаутинное пространство с ликвором</text>
+    <text x="290" y="342">Мягкая оболочка (pia mater)</text>
+    <text x="290" y="366">Вещество мозга (кора, белое вещество)</text>
+  </g>
+  <g stroke="#888" stroke-width="0.8" fill="none">
+    <path d="M294,74 L330,77"/>
+    <path d="M294,98 L330,107"/>
+    <path d="M294,122 L330,127"/>
+    <path d="M294,146 L330,143"/>
+    <path d="M294,170 L330,156"/>
+    <path d="M294,194 L330,168"/>
+    <path d="M294,218 L330,194"/>
+    <path d="M294,242 L330,220"/>
+    <path d="M294,266 L330,241"/>
+    <path d="M294,290 L330,257"/>
+    <path d="M294,314 L330,275"/>
+    <path d="M294,338 L330,292"/>
+    <path d="M294,362 L330,340"/>
+  </g>
+
+  <!-- Метки кровоизлияний справа -->
+  <g fill="#c62828">
+    <circle cx="700" cy="231" r="5"/>
+    <circle cx="700" cy="251" r="5"/>
+    <circle cx="700" cy="275" r="5"/>
+    <circle cx="700" cy="340" r="5"/>
+  </g>
+  <g stroke="#c62828" stroke-width="1" fill="none">
+    <path d="M705,231 L718,206"/>
+    <path d="M705,251 L718,262"/>
+    <path d="M705,275 L718,320"/>
+    <path d="M705,340 L718,372"/>
+  </g>
+  <g font-size="12.5" fill="#222">
+    <text x="722" y="196" font-weight="bold" fill="#b71c1c">1. Эпидуральная гематома</text>
+    <text x="722" y="211">между костью и твёрдой оболочкой;</text>
+    <text x="722" y="226">источник чаще a. meningea media</text>
+    <text x="722" y="262" font-weight="bold" fill="#b71c1c">2. Субдуральная гематома</text>
+    <text x="722" y="277">между твёрдой и паутинной;</text>
+    <text x="722" y="292">источник — мостиковые вены</text>
+    <text x="722" y="322" font-weight="bold" fill="#b71c1c">3. Субарахноидальное</text>
+    <text x="722" y="337" font-weight="bold" fill="#b71c1c">кровоизлияние — кровь в ликворе</text>
+    <text x="722" y="374" font-weight="bold" fill="#b71c1c">4. Ушиб, внутримозговая гематома;</text>
+    <text x="722" y="389">ДАП — разрывы аксонов в белом веществе</text>
+  </g>
+
+  <!-- Легенда -->
+  <line x1="40" y1="430" x2="100" y2="430" stroke="#e67e00" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="112" y="434" font-size="13" fill="#222"><tspan font-weight="bold">Граница открытой ЧМТ:</tspan> апоневроз цел — закрытая травма; апоневроз повреждён — открытая.</text>
+  <line x1="40" y1="460" x2="100" y2="460" stroke="#c62828" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="112" y="464" font-size="13" fill="#222"><tspan font-weight="bold">Граница проникающей:</tspan> твёрдая мозговая оболочка повреждена — проникающая ЧМТ.</text>
+  <rect x="52" y="480" width="36" height="10" fill="#ffffff" stroke="#999" stroke-width="0.8" stroke-dasharray="3 2"/>
+  <text x="112" y="490" font-size="13" fill="#222">Пунктирные белые полоски — пространства, которых в норме нет (щели); их «раскрывает» кровь.</text>
+  <text x="500" y="525" text-anchor="middle" font-size="12" font-style="italic" fill="#555">Схема, не в масштабе: толщина слоёв условная.</text>
+</svg>
