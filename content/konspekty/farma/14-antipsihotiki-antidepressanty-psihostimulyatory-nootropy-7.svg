@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="600" fill="#ffffff"/>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d35400"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a6a6a"/></marker></defs>
+<text x="40.0" y="36.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">«Сырный синдром»: путь тирамина в норме и на фоне необратимого ингибитора МАО</text>
+<text x="40.0" y="60.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Тирамин — непрямой симпатомиметик из выдержанных продуктов. Оранжевые точки — тирамин, красные — норадреналин.</text>
+<rect x="40" y="92" width="460" height="420" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="40" y="92" width="460" height="5" rx="2" fill="#2e7d5b"/><text x="54.0" y="120.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">Норма</text>
+<path d="M62,182 L110,170 L110,200 L62,212 Z" fill="#f5d547" stroke="#c9a200" stroke-width="1.2"/>
+<circle cx="76" cy="188" r="2.6" fill="#e8c43a"/>
+<circle cx="94" cy="196" r="2.6" fill="#e8c43a"/>
+<circle cx="86" cy="180" r="2.6" fill="#e8c43a"/>
+<text x="86.0" y="226.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">сыр, копчёности,</text>
+<text x="86.0" y="238.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">пиво, красное вино</text>
+<rect x="136" y="158" width="96" height="70" rx="8" fill="#fbe3d0" stroke="#c97c4a" stroke-width="1.4"/>
+<text x="184.0" y="174.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">стенка кишки,</text>
+<text x="184.0" y="185.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">печень</text>
+<rect x="158" y="194" width="52" height="18" rx="9" fill="#b9770e"/>
+<text x="184.0" y="207.0" font-size="10" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО-А</text>
+<path d="M112,192 L134,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
+<circle cx="146" cy="174" r="3" fill="#d35400"/>
+<path d="M143,171 L149,177 M149,171 L143,177" stroke="#222222" stroke-width="1.2"/>
+<circle cx="156" cy="174" r="3" fill="#d35400"/>
+<path d="M153,171 L159,177 M159,171 L153,177" stroke="#222222" stroke-width="1.2"/>
+<circle cx="166" cy="174" r="3" fill="#d35400"/>
+<path d="M163,171 L169,177 M169,171 L163,177" stroke="#222222" stroke-width="1.2"/>
+<circle cx="146" cy="184" r="3" fill="#d35400"/>
+<path d="M143,181 L149,187 M149,181 L143,187" stroke="#222222" stroke-width="1.2"/>
+<circle cx="156" cy="184" r="3" fill="#d35400"/>
+<path d="M234,192 L270,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
+<circle cx="240" cy="184" r="3" fill="#d35400"/>
+<text x="252.0" y="210.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">почти ничего</text>
+<ellipse cx="340" cy="202" rx="62" ry="46" fill="#fff6ec" stroke="#c9a68c" stroke-width="1.6"/>
+<text x="340.0" y="172.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">адренергическое окончание</text>
+<circle cx="310" cy="196" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="306" cy="193" r="2.2" fill="#c0392b"/><circle cx="314" cy="192" r="2.2" fill="#c0392b"/><circle cx="310" cy="200" r="2.2" fill="#c0392b"/>
+<circle cx="340" cy="190" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="336" cy="187" r="2.2" fill="#c0392b"/><circle cx="344" cy="186" r="2.2" fill="#c0392b"/><circle cx="340" cy="194" r="2.2" fill="#c0392b"/>
+<circle cx="368" cy="198" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="364" cy="195" r="2.2" fill="#c0392b"/><circle cx="372" cy="194" r="2.2" fill="#c0392b"/><circle cx="368" cy="202" r="2.2" fill="#c0392b"/>
+<rect x="320" y="226" width="40" height="14" rx="7" fill="#b9770e"/>
+<text x="340.0" y="236.0" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО</text>
+<text x="340.0" y="252.0" font-size="8.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">лишний НА разрушается</text>
+<path d="M272,192 L276,196" stroke="#d35400" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m0)"/>
+<circle cx="310" cy="268" r="3" fill="#c0392b"/>
+<circle cx="324" cy="268" r="3" fill="#c0392b"/>
+<path d="M340,248 L340,264" stroke="#c0392b" stroke-width="1.4" marker-end="url(#m1)"/>
+<text x="340.0" y="298.0" font-size="9.5" fill="#c0392b" font-weight="normal" text-anchor="middle">обычный выброс</text>
+<rect x="80" y="322" width="380" height="42" rx="21.0" fill="#f6c6c6" stroke="#c0392b" stroke-width="1.2"/>
+<rect x="86" y="328" width="368" height="30" rx="15.0" fill="#fdecea"/>
+<text x="270.0" y="347.0" font-size="10" fill="#c0392b" font-weight="normal" text-anchor="middle" font-style="italic">просвет артериолы</text>
+<path d="M123,323 L123,317 Q123,314 126,314 L127,314 L127,318 L133,318 L133,314 L134,314 Q137,314 137,317 L137,323 Z" fill="#c0392b" opacity="0.9"/>
+<path d="M218,323 L218,317 Q218,314 221,314 L222,314 L222,318 L228,318 L228,314 L229,314 Q232,314 232,317 L232,323 Z" fill="#c0392b" opacity="0.9"/>
+<path d="M313,323 L313,317 Q313,314 316,314 L317,314 L317,318 L323,318 L323,314 L324,314 Q327,314 327,317 L327,323 Z" fill="#c0392b" opacity="0.9"/>
+<path d="M408,323 L408,317 Q408,314 411,314 L412,314 L412,318 L418,318 L418,314 L419,314 Q422,314 422,317 L422,323 Z" fill="#c0392b" opacity="0.9"/>
+<text x="100.0" y="316.0" font-size="9.5" fill="#c0392b" font-weight="normal" text-anchor="start">α₁-рецепторы</text>
+<rect x="340" y="392" width="140" height="46" rx="8" fill="#eef7f0" stroke="#2e7d5b" stroke-width="1.2"/>
+<text x="410.0" y="412.0" font-size="14" fill="#2e7d5b" font-weight="bold" text-anchor="middle">АД 120/80</text>
+<text x="410.0" y="429.0" font-size="10" fill="#6a6a6a" font-weight="normal" text-anchor="middle">норма</text>
+<text x="54.0" y="462.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">1. Тирамин разрушается ещё в стенке кишки и печени.</text>
+<text x="54.0" y="476.5" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">2. Избыток норадреналина в окончании съедает МАО.</text>
+<text x="54.0" y="491.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">3. В щель выходит обычное количество → давление в норме.</text>
+<rect x="520" y="92" width="460" height="420" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="520" y="92" width="460" height="5" rx="2" fill="#b03a2e"/><text x="534.0" y="120.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">На фоне ингибитора МАО (ниаламид)</text>
+<path d="M542,182 L590,170 L590,200 L542,212 Z" fill="#f5d547" stroke="#c9a200" stroke-width="1.2"/>
+<circle cx="556" cy="188" r="2.6" fill="#e8c43a"/>
+<circle cx="574" cy="196" r="2.6" fill="#e8c43a"/>
+<circle cx="566" cy="180" r="2.6" fill="#e8c43a"/>
+<text x="566.0" y="226.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">сыр, копчёности,</text>
+<text x="566.0" y="238.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">пиво, красное вино</text>
+<rect x="616" y="158" width="96" height="70" rx="8" fill="#fbe3d0" stroke="#c97c4a" stroke-width="1.4"/>
+<text x="664.0" y="174.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">стенка кишки,</text>
+<text x="664.0" y="185.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">печень</text>
+<rect x="638" y="194" width="52" height="18" rx="9" fill="#b9770e"/>
+<text x="664.0" y="207.0" font-size="10" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО-А</text>
+<rect x="684" y="188" width="12" height="12" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<path d="M592,192 L614,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
+<circle cx="626" cy="174" r="3" fill="#d35400"/>
+<circle cx="636" cy="174" r="3" fill="#d35400"/>
+<circle cx="646" cy="174" r="3" fill="#d35400"/>
+<circle cx="626" cy="184" r="3" fill="#d35400"/>
+<circle cx="636" cy="184" r="3" fill="#d35400"/>
+<path d="M714,192 L750,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
+<circle cx="720" cy="184" r="3" fill="#d35400"/>
+<circle cx="727" cy="184" r="3" fill="#d35400"/>
+<circle cx="734" cy="184" r="3" fill="#d35400"/>
+<circle cx="741" cy="184" r="3" fill="#d35400"/>
+<circle cx="748" cy="184" r="3" fill="#d35400"/>
+<text x="732.0" y="210.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">в кровь</text>
+<ellipse cx="820" cy="202" rx="62" ry="46" fill="#fff6ec" stroke="#c9a68c" stroke-width="1.6"/>
+<text x="820.0" y="172.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">адренергическое окончание</text>
+<circle cx="790" cy="196" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="786" cy="193" r="2.2" fill="#c0392b"/><circle cx="794" cy="192" r="2.2" fill="#c0392b"/><circle cx="790" cy="200" r="2.2" fill="#c0392b"/>
+<circle cx="820" cy="190" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="816" cy="187" r="2.2" fill="#c0392b"/><circle cx="824" cy="186" r="2.2" fill="#c0392b"/><circle cx="820" cy="194" r="2.2" fill="#c0392b"/>
+<circle cx="848" cy="198" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="844" cy="195" r="2.2" fill="#c0392b"/><circle cx="852" cy="194" r="2.2" fill="#c0392b"/><circle cx="848" cy="202" r="2.2" fill="#c0392b"/>
+<circle cx="802" cy="216" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="798" cy="213" r="2.2" fill="#c0392b"/><circle cx="806" cy="212" r="2.2" fill="#c0392b"/><circle cx="802" cy="220" r="2.2" fill="#c0392b"/>
+<circle cx="830" cy="218" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="826" cy="215" r="2.2" fill="#c0392b"/><circle cx="834" cy="214" r="2.2" fill="#c0392b"/><circle cx="830" cy="222" r="2.2" fill="#c0392b"/>
+<circle cx="856" cy="222" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="852" cy="219" r="2.2" fill="#c0392b"/><circle cx="860" cy="218" r="2.2" fill="#c0392b"/><circle cx="856" cy="226" r="2.2" fill="#c0392b"/>
+<circle cx="780" cy="220" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="776" cy="217" r="2.2" fill="#c0392b"/><circle cx="784" cy="216" r="2.2" fill="#c0392b"/><circle cx="780" cy="224" r="2.2" fill="#c0392b"/>
+<rect x="800" y="226" width="40" height="14" rx="7" fill="#b9770e"/>
+<text x="820.0" y="236.0" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО</text>
+<rect x="835" y="221" width="10" height="10" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<path d="M752,192 L756,196" stroke="#d35400" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m0)"/>
+<circle cx="790" cy="268" r="3" fill="#c0392b"/>
+<circle cx="804" cy="268" r="3" fill="#c0392b"/>
+<circle cx="818" cy="268" r="3" fill="#c0392b"/>
+<circle cx="832" cy="268" r="3" fill="#c0392b"/>
+<circle cx="846" cy="268" r="3" fill="#c0392b"/>
+<circle cx="790" cy="278" r="3" fill="#c0392b"/>
+<circle cx="804" cy="278" r="3" fill="#c0392b"/>
+<circle cx="818" cy="278" r="3" fill="#c0392b"/>
+<circle cx="832" cy="278" r="3" fill="#c0392b"/>
+<path d="M820,248 L820,264" stroke="#c0392b" stroke-width="3.2" marker-end="url(#m1)"/>
+<text x="820.0" y="298.0" font-size="9.5" fill="#c0392b" font-weight="bold" text-anchor="middle">массивный выброс норадреналина</text>
+<rect x="560" y="322" width="380" height="38" rx="19.0" fill="#f6c6c6" stroke="#c0392b" stroke-width="1.2"/>
+<rect x="572" y="334" width="356" height="14" rx="7.0" fill="#fdecea"/>
+<text x="750.0" y="345.0" font-size="10" fill="#c0392b" font-weight="normal" text-anchor="middle" font-style="italic">спазм</text>
+<path d="M603,323 L603,317 Q603,314 606,314 L607,314 L607,318 L613,318 L613,314 L614,314 Q617,314 617,317 L617,323 Z" fill="#c0392b" opacity="0.9"/>
+<path d="M698,323 L698,317 Q698,314 701,314 L702,314 L702,318 L708,318 L708,314 L709,314 Q712,314 712,317 L712,323 Z" fill="#c0392b" opacity="0.9"/>
+<path d="M793,323 L793,317 Q793,314 796,314 L797,314 L797,318 L803,318 L803,314 L804,314 Q807,314 807,317 L807,323 Z" fill="#c0392b" opacity="0.9"/>
+<path d="M888,323 L888,317 Q888,314 891,314 L892,314 L892,318 L898,318 L898,314 L899,314 Q902,314 902,317 L902,323 Z" fill="#c0392b" opacity="0.9"/>
+<text x="580.0" y="316.0" font-size="9.5" fill="#c0392b" font-weight="normal" text-anchor="start">α₁-рецепторы</text>
+<rect x="820" y="392" width="140" height="46" rx="8" fill="#fbf3f3" stroke="#b03a2e" stroke-width="1.2"/>
+<text x="890.0" y="412.0" font-size="14" fill="#b03a2e" font-weight="bold" text-anchor="middle">АД 220/120</text>
+<text x="890.0" y="429.0" font-size="10" fill="#6a6a6a" font-weight="normal" text-anchor="middle">гипертензивный криз</text>
+<text x="534.0" y="462.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">1. МАО кишечника и печени закрыта — тирамин весь в крови.</text>
+<text x="534.0" y="476.5" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">2. МАО окончания закрыта — норадреналина накоплено много.</text>
+<text x="534.0" y="491.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">3. Тирамин вытесняет его → α₁ → спазм → криз.</text>
+<rect x="40" y="526" width="940" height="52" rx="8" fill="#f3f4f6"/>
+<text x="54.0" y="544.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">Та же логика с эфедрином, амфетамином, фенилэфрином в каплях от насморка. Помощь при кризе — α-адреноблокатор (фентоламин) внутривенно. Обратимый</text>
+<text x="54.0" y="558.5" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">ингибитор МАО-А (моклобемид) тирамин вытесняет из фермента — защита кишечной МАО частично сохраняется, криз маловероятен. Сверить: Харкевич, гл. 11.2,</text>
+<text x="54.0" y="573.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">с. 74–75; клиника — внешний источник.</text>
+</svg>

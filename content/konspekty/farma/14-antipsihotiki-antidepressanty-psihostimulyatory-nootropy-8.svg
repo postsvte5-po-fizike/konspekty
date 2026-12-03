@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="480" fill="#ffffff"/>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7f8c8d"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d4a017"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a6a6a"/></marker></defs>
+<text x="40.0" y="36.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">Кофеин и аденозин: как снимается «тормоз сна» и откуда головная боль отмены</text>
+<text x="40.0" y="60.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Серые точки — аденозин (продукт расхода АТФ, копится за время бодрствования); жёлтые ромбы — кофеин.</text>
+<rect x="40" y="90" width="300" height="330" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="40" y="90" width="300" height="5" rx="2" fill="#7f8c8d"/><text x="54.0" y="118.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">1. Бодрствование: аденозин копится</text>
+<rect x="360" y="90" width="300" height="330" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="360" y="90" width="300" height="5" rx="2" fill="#d4a017"/><text x="374.0" y="118.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">2. Кофеин занял A₁-рецепторы</text>
+<rect x="680" y="90" width="300" height="330" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="680" y="90" width="300" height="5" rx="2" fill="#b03a2e"/><text x="694.0" y="118.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">3. Регулярный приём и отмена</text>
+<circle cx="150" cy="190" r="40" fill="#eef4fb" stroke="#86a3c4" stroke-width="1.6"/>
+<path d="M188,202 C220,216 240,200 260,210" fill="none" stroke="#86a3c4" stroke-width="4" stroke-linecap="round"/>
+<text x="150.0" y="194.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">нейрон коры</text>
+<circle cx="112.4" cy="176.3" r="5.5" fill="#7f8c8d"/>
+<text x="110.4" y="167.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="134.2" cy="153.3" r="5.5" fill="#7f8c8d"/>
+<text x="132.2" y="144.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="165.8" cy="153.3" r="5.5" fill="#7f8c8d"/>
+<text x="163.8" y="144.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="187.6" cy="176.3" r="5.5" fill="#7f8c8d"/>
+<text x="185.6" y="167.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="72" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="84" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="96" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="108" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="120" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="72" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="84" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="96" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="108" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="120" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="72" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="84" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="96" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="108" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="120" cy="144" r="2.6" fill="#7f8c8d"/>
+<text x="54.0" y="290.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Аденозин через A₁ тормозит нейроны</text>
+<text x="54.0" y="305.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">коры и расширяет сосуды мозга.</text>
+<text x="54.0" y="320.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Чем дольше бодрствуешь — тем его</text>
+<text x="54.0" y="335.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">больше → «давление сна», сонливость,</text>
+<text x="54.0" y="350.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">замедление реакций.</text>
+<circle cx="470" cy="190" r="40" fill="#eef4fb" stroke="#86a3c4" stroke-width="1.6"/>
+<path d="M508,202 C540,216 560,200 580,210" fill="none" stroke="#86a3c4" stroke-width="4" stroke-linecap="round"/>
+<text x="470.0" y="194.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">нейрон коры</text>
+<circle cx="432.4" cy="176.3" r="5.5" fill="#7f8c8d"/>
+<text x="430.4" y="167.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<path d="M432.4,171.3 l5,5 l-5,5 l-5,-5 z" fill="#d4a017" stroke="#8a6d00" stroke-width="0.8"/>
+<circle cx="454.2" cy="153.3" r="5.5" fill="#7f8c8d"/>
+<text x="452.2" y="144.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<path d="M454.2,148.3 l5,5 l-5,5 l-5,-5 z" fill="#d4a017" stroke="#8a6d00" stroke-width="0.8"/>
+<circle cx="485.8" cy="153.3" r="5.5" fill="#7f8c8d"/>
+<text x="483.8" y="144.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<path d="M485.8,148.3 l5,5 l-5,5 l-5,-5 z" fill="#d4a017" stroke="#8a6d00" stroke-width="0.8"/>
+<circle cx="507.6" cy="176.3" r="5.5" fill="#7f8c8d"/>
+<text x="505.6" y="167.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<path d="M507.6,171.3 l5,5 l-5,5 l-5,-5 z" fill="#d4a017" stroke="#8a6d00" stroke-width="0.8"/>
+<circle cx="392" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="404" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="416" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="428" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="440" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="392" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="404" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="416" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="428" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="440" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="392" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="404" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="416" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="428" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="440" cy="144" r="2.6" fill="#7f8c8d"/>
+<path d="M588,200 l4,-6 l2,4 l5,-5" fill="none" stroke="#d4a017" stroke-width="1.6"/>
+<path d="M598,214 l4,-6 l2,4 l5,-5" fill="none" stroke="#d4a017" stroke-width="1.6"/>
+<path d="M594,226 l4,-6 l2,4 l5,-5" fill="none" stroke="#d4a017" stroke-width="1.6"/>
+<text x="374.0" y="290.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Кофеин — конкурентный антагонист:</text>
+<text x="374.0" y="305.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">рецептор занят, аденозин «не слышен».</text>
+<text x="374.0" y="320.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Нейрон активен, сосуды мозга сужаются</text>
+<text x="374.0" y="335.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">(помощь при мигрени). Но аденозин</text>
+<text x="374.0" y="350.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">продолжает копиться → после выведения</text>
+<text x="374.0" y="365.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">кофеина усталость возвращается разом.</text>
+<circle cx="790" cy="190" r="40" fill="#eef4fb" stroke="#86a3c4" stroke-width="1.6"/>
+<path d="M828,202 C860,216 880,200 900,210" fill="none" stroke="#86a3c4" stroke-width="4" stroke-linecap="round"/>
+<text x="790.0" y="194.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">нейрон коры</text>
+<circle cx="752.4" cy="176.3" r="5.5" fill="#7f8c8d"/>
+<text x="750.4" y="167.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="759.4" cy="164.3" r="5.5" fill="#7f8c8d"/>
+<text x="757.4" y="155.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="770.0" cy="155.4" r="5.5" fill="#7f8c8d"/>
+<text x="768.0" y="146.4" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="783.1" cy="150.6" r="5.5" fill="#7f8c8d"/>
+<text x="781.1" y="141.6" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="796.9" cy="150.6" r="5.5" fill="#7f8c8d"/>
+<text x="794.9" y="141.6" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="810.0" cy="155.4" r="5.5" fill="#7f8c8d"/>
+<text x="808.0" y="146.4" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="820.6" cy="164.3" r="5.5" fill="#7f8c8d"/>
+<text x="818.6" y="155.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="827.6" cy="176.3" r="5.5" fill="#7f8c8d"/>
+<text x="825.6" y="167.3" font-size="7.5" fill="#7f8c8d" font-weight="bold" text-anchor="middle">A₁</text>
+<circle cx="712" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="724" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="736" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="748" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="760" cy="126" r="2.6" fill="#7f8c8d"/>
+<circle cx="712" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="724" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="736" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="748" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="760" cy="135" r="2.6" fill="#7f8c8d"/>
+<circle cx="712" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="724" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="736" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="748" cy="144" r="2.6" fill="#7f8c8d"/>
+<circle cx="760" cy="144" r="2.6" fill="#7f8c8d"/>
+<text x="694.0" y="290.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">При регулярном приёме мозг</text>
+<text x="694.0" y="305.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">добавляет A₁-рецепторов. Пропущенная</text>
+<text x="694.0" y="320.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">чашка → аденозин действует сильнее →</text>
+<text x="694.0" y="335.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">сосуды расширяются → головная боль</text>
+<text x="694.0" y="350.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">отмены, сонливость, раздражительность</text>
+<text x="694.0" y="365.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">(1–2 дня). Это и есть теизм.</text>
+<rect x="40" y="432" width="940" height="38" rx="8" fill="#fff6e0" stroke="#d4a017" stroke-width="1"/>
+<text x="54.0" y="450.0" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">Второй механизм — ингибирование фосфодиэстеразы (↑ цАМФ) — заметен только в больших дозах: стимуляция сердца, расслабление бронхов, липолиз, гликогенолиз.</text>
+<text x="54.0" y="463.5" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">Механизм — внешний источник (Katzung, Goodman и Gilman); учебник кафедры описывает эффекты кофеина по системам (гл. 11.6, с. 80–81).</text>
+</svg>

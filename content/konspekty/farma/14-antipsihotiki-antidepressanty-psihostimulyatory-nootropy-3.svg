@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="470" fill="#ffffff"/>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5d7fa6"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d5b"/></marker></defs>
+<text x="40.0" y="36.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">Полосатое тело: качели «дофамин — ацетилхолин» и четыре ситуации</text>
+<text x="40.0" y="60.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Дофамин тормозит нейроны полосатого тела, ацетилхолин возбуждает; движения плавные, пока чаши уравновешены.</text>
+<text x="40.0" y="76.9" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Нейролептик не убирает дофамин — он закрывает его рецептор (красный квадрат), и чаша ацетилхолина перевешивает.</text>
+<rect x="40" y="84" width="220" height="310" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="40" y="84" width="220" height="5" rx="2" fill="#6a6a6a"/><text x="54.0" y="112.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">1. Норма</text>
+<path d="M132,220 L168,220 L150,150 Z" fill="#cfcfcf" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="70.0" y1="150.0" x2="230.0" y2="150.0" stroke="#7a7a7a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="150" r="5" fill="#7a7a7a"/>
+<line x1="70.0" y1="150.0" x2="48.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="70.0" y1="150.0" x2="92.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M44.0,184.0 Q70.0,206.0 96.0,184.0 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="60.0" cy="190.0" r="4" fill="#6b3fa0"/>
+<circle cx="70.0" cy="186.0" r="4" fill="#6b3fa0"/>
+<circle cx="80.0" cy="190.0" r="4" fill="#6b3fa0"/>
+<circle cx="65.0" cy="196.0" r="4" fill="#6b3fa0"/>
+<circle cx="75.0" cy="196.0" r="4" fill="#6b3fa0"/>
+<text x="70.0" y="220.0" font-size="11" fill="#6b3fa0" font-weight="bold" text-anchor="middle">ДА</text>
+<line x1="230.0" y1="150.0" x2="208.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="230.0" y1="150.0" x2="252.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M204.0,184.0 Q230.0,206.0 256.0,184.0 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="220.0" cy="190.0" r="4" fill="#5d7fa6"/>
+<circle cx="230.0" cy="186.0" r="4" fill="#5d7fa6"/>
+<circle cx="240.0" cy="190.0" r="4" fill="#5d7fa6"/>
+<circle cx="225.0" cy="196.0" r="4" fill="#5d7fa6"/>
+<circle cx="235.0" cy="196.0" r="4" fill="#5d7fa6"/>
+<text x="230.0" y="220.0" font-size="11" fill="#5d7fa6" font-weight="bold" text-anchor="middle">АХ</text>
+<text x="54.0" y="270.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">Дофамин из чёрной субстанции</text>
+<text x="54.0" y="285.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">и ацетилхолин интернейронов</text>
+<text x="54.0" y="301.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">уравновешены → движения</text>
+<text x="54.0" y="316.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">плавные, тонус нормальный.</text>
+<rect x="280" y="84" width="220" height="310" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="280" y="84" width="220" height="5" rx="2" fill="#b03a2e"/><text x="294.0" y="112.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">2. Типичный нейролептик</text>
+<path d="M372,220 L408,220 L390,150 Z" fill="#cfcfcf" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="313.1" y1="127.9" x2="466.9" y2="172.1" stroke="#7a7a7a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="390" cy="150" r="5" fill="#7a7a7a"/>
+<line x1="313.1" y1="127.9" x2="291.1" y2="161.9" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="313.1" y1="127.9" x2="335.1" y2="161.9" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M287.1,161.9 Q313.1,183.9 339.1,161.9 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="303.1" cy="167.9" r="4" fill="#6b3fa0"/>
+<circle cx="313.1" cy="163.9" r="4" fill="#6b3fa0"/>
+<circle cx="323.1" cy="167.9" r="4" fill="#6b3fa0"/>
+<circle cx="308.1" cy="173.9" r="4" fill="#6b3fa0"/>
+<circle cx="318.1" cy="173.9" r="4" fill="#6b3fa0"/>
+<text x="313.1" y="197.9" font-size="11" fill="#6b3fa0" font-weight="bold" text-anchor="middle">ДА</text>
+<rect x="325.0990643249345" y="149.94901153464008" width="12" height="12" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<line x1="466.9" y1="172.1" x2="444.9" y2="206.1" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="466.9" y1="172.1" x2="488.9" y2="206.1" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M440.9,206.1 Q466.9,228.1 492.9,206.1 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="456.9" cy="212.1" r="4" fill="#5d7fa6"/>
+<circle cx="466.9" cy="208.1" r="4" fill="#5d7fa6"/>
+<circle cx="476.9" cy="212.1" r="4" fill="#5d7fa6"/>
+<circle cx="461.9" cy="218.1" r="4" fill="#5d7fa6"/>
+<circle cx="471.9" cy="218.1" r="4" fill="#5d7fa6"/>
+<text x="466.9" y="242.1" font-size="11" fill="#5d7fa6" font-weight="bold" text-anchor="middle">АХ</text>
+<text x="294.0" y="270.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">D₂ заблокированы: дофамин есть,</text>
+<text x="294.0" y="285.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">но «не считается». Ацетилхолин</text>
+<text x="294.0" y="301.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">преобладает → ригидность, тремор,</text>
+<text x="294.0" y="316.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">гипокинезия — лекарственный</text>
+<text x="294.0" y="332.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">паркинсонизм, дистония.</text>
+<text x="294.0" y="382.0" font-size="10.5" fill="#b03a2e" font-weight="normal" text-anchor="start" font-style="italic">галоперидол, трифлуоперазин</text>
+<rect x="520" y="84" width="220" height="310" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="520" y="84" width="220" height="5" rx="2" fill="#2e7d5b"/><text x="534.0" y="112.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">3. + тригексифенидил</text>
+<path d="M612,220 L648,220 L630,150 Z" fill="#cfcfcf" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="550.0" y1="150.0" x2="710.0" y2="150.0" stroke="#7a7a7a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="630" cy="150" r="5" fill="#7a7a7a"/>
+<line x1="550.0" y1="150.0" x2="528.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="550.0" y1="150.0" x2="572.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M524.0,184.0 Q550.0,206.0 576.0,184.0 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="540.0" cy="190.0" r="4" fill="#6b3fa0"/>
+<circle cx="550.0" cy="186.0" r="4" fill="#6b3fa0"/>
+<circle cx="560.0" cy="190.0" r="4" fill="#6b3fa0"/>
+<circle cx="545.0" cy="196.0" r="4" fill="#6b3fa0"/>
+<circle cx="555.0" cy="196.0" r="4" fill="#6b3fa0"/>
+<text x="550.0" y="220.0" font-size="11" fill="#6b3fa0" font-weight="bold" text-anchor="middle">ДА</text>
+<rect x="562.0" y="172.0" width="12" height="12" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<line x1="710.0" y1="150.0" x2="688.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="710.0" y1="150.0" x2="732.0" y2="184.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M684.0,184.0 Q710.0,206.0 736.0,184.0 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="700.0" cy="190.0" r="4" fill="#5d7fa6"/>
+<circle cx="710.0" cy="186.0" r="4" fill="#5d7fa6"/>
+<circle cx="720.0" cy="190.0" r="4" fill="#5d7fa6"/>
+<circle cx="705.0" cy="196.0" r="4" fill="#5d7fa6"/>
+<circle cx="715.0" cy="196.0" r="4" fill="#5d7fa6"/>
+<text x="710.0" y="220.0" font-size="11" fill="#5d7fa6" font-weight="bold" text-anchor="middle">АХ</text>
+<rect x="722.0" y="172.0" width="12" height="12" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<text x="534.0" y="270.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">Центральный М-холиноблокатор</text>
+<text x="534.0" y="285.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">закрывает и чашу ацетилхолина →</text>
+<text x="534.0" y="301.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">равновесие возвращается на более</text>
+<text x="534.0" y="316.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">низком уровне. То же делает</text>
+<text x="534.0" y="332.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">собственная М-блокада клозапина.</text>
+<text x="534.0" y="382.0" font-size="10.5" fill="#2e7d5b" font-weight="normal" text-anchor="start" font-style="italic">циклодол, бипериден</text>
+<rect x="760" y="84" width="220" height="310" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="760" y="84" width="220" height="5" rx="2" fill="#6b3fa0"/><text x="774.0" y="112.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">4. Болезнь Паркинсона</text>
+<path d="M852,220 L888,220 L870,150 Z" fill="#cfcfcf" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="793.1" y1="127.9" x2="946.9" y2="172.1" stroke="#7a7a7a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="870" cy="150" r="5" fill="#7a7a7a"/>
+<line x1="793.1" y1="127.9" x2="771.1" y2="161.9" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="793.1" y1="127.9" x2="815.1" y2="161.9" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M767.1,161.9 Q793.1,183.9 819.1,161.9 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="783.1" cy="167.9" r="4" fill="#6b3fa0"/>
+<circle cx="793.1" cy="163.9" r="4" fill="#6b3fa0"/>
+<text x="793.1" y="197.9" font-size="11" fill="#6b3fa0" font-weight="bold" text-anchor="middle">ДА</text>
+<line x1="946.9" y1="172.1" x2="924.9" y2="206.1" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="946.9" y1="172.1" x2="968.9" y2="206.1" stroke="#9a9a9a" stroke-width="1.2"/>
+<path d="M920.9,206.1 Q946.9,228.1 972.9,206.1 Z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.4"/>
+<circle cx="936.9" cy="212.1" r="4" fill="#5d7fa6"/>
+<circle cx="946.9" cy="208.1" r="4" fill="#5d7fa6"/>
+<circle cx="956.9" cy="212.1" r="4" fill="#5d7fa6"/>
+<circle cx="941.9" cy="218.1" r="4" fill="#5d7fa6"/>
+<circle cx="951.9" cy="218.1" r="4" fill="#5d7fa6"/>
+<text x="946.9" y="242.1" font-size="11" fill="#5d7fa6" font-weight="bold" text-anchor="middle">АХ</text>
+<path d="M790,238 C786,222 790,206 794,192" fill="none" stroke="#6b3fa0" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m0)"/>
+<text x="772.0" y="254.0" font-size="9.5" fill="#6b3fa0" font-weight="bold" text-anchor="start">леводопа → ДА</text>
+<text x="774.0" y="270.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">Дофамина мало (гибель нейронов</text>
+<text x="774.0" y="285.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">чёрной субстанции) → тот же перевес</text>
+<text x="774.0" y="301.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">ацетилхолина. Лечат леводопой —</text>
+<text x="774.0" y="316.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">добавляют дофамин — или теми же</text>
+<text x="774.0" y="332.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">холиноблокаторами.</text>
+<text x="774.0" y="382.0" font-size="10.5" fill="#6b3fa0" font-weight="normal" text-anchor="start" font-style="italic">леводопа, селегилин, циклодол</text>
+<rect x="40" y="410" width="940" height="44" rx="8" fill="#fbf3f3" stroke="#b03a2e" stroke-width="1"/>
+<text x="54.0" y="428.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Почему при лекарственном паркинсонизме не дают леводопу: рецепторы закрыты нейролептиком — добавленный дофамин в полосатом теле «не считается»,</text>
+<text x="54.0" y="442.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">зато в лимбической системе пробивается к свободным рецепторам и возвращает психоз. Поэтому выбор — холиноблокатор, снижение дозы, атипичный препарат.</text>
+</svg>
