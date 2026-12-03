@@ -171,7 +171,7 @@ tags: [farma, itogovoe, obshaya-farmakologiya]
 > Фармацевтическое — осадок кальция с гидрокарбонатом в одной системе. ФК — рифампицин снижает эффект оральных контрацептивов (индукция CYP). ФД — налоксон устраняет действие морфина.
 
 <!-- test-cta -->
-<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 32 вопросов: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=farma-05">Решить тест →</a></div>
+<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 32 вопроса: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=farma-05">Решить тест →</a></div>
 
 ## Источники
 

@@ -448,7 +448,7 @@ tags: [propedevtika, istoriya-bolezni, anamnez, rasspros, metody-obsledovaniya]
 > Об аллергологическом и гемотрансфузионном анамнезе и о перенесённых гепатите, туберкулёзе, венерических болезнях. Без аллергоанамнеза можно назначить препарат, вызывающий анафилаксию; перенесённые инфекции влияют на диагноз и меры безопасности.
 
 <!-- test-cta -->
-<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 32 вопросов: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=propedevtika-01">Решить тест →</a></div>
+<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 32 вопроса: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=propedevtika-01">Решить тест →</a></div>
 
 ## Источники
 

@@ -408,7 +408,7 @@ tags: [farma, farmakokinetika, obshaya-farmakologiya]
 > Клиренс снижен → t½ ↑ → кумуляция и нефро/ототоксичность. Уменьшить поддерживающую дозу или увеличить интервал по клиренсу креатинина, контролировать концентрацию и функцию почек.
 
 <!-- test-cta -->
-<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 32 вопросов: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=farma-03">Решить тест →</a></div>
+<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 32 вопроса: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=farma-03">Решить тест →</a></div>
 
 ## Источники
 

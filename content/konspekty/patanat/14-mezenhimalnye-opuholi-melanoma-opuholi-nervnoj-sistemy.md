@@ -508,7 +508,7 @@ tags: [patanat, opuholi, mezenhimalnye-opuholi, sarkoma, gemangioma, nevus, mela
 > Псаммомные тельца — отложения извести в микроконцентрических структурах из клеток — менингиома. Тельца Верокаи — ядерные палисады: участки параллельно лежащих ядер, чередующиеся с волокнистыми, — неврилеммома (шваннома). Псевдорозетки — скопления клеток вокруг сосудов — эпендимома (истинные розетки — клетки вокруг полости).
 
 <!-- test-cta -->
-<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 43 вопросов: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=patanat-14">Решить тест →</a></div>
+<div class="test-cta"><div class="test-cta-text"><b>Проверь себя</b><span>Тест по теме — 43 вопроса: выбор ответа, порядок, «вопрос — ответ».</span></div><a class="test-cta-btn" href="https://postsvte5-po-fizike.github.io/konspekty/static/testy/?deck=patanat-14">Решить тест →</a></div>
 
 ## Источники
 
