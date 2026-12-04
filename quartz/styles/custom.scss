@@ -831,7 +831,13 @@ html body .toc-sheet-list li.depth-2 > a { padding-left: 50px; font-size: 14px; 
 html body .toc-sheet-list a.is-current { color: var(--text); font-weight: 600; background: var(--bg-panel); }
 html body .toc-sheet-list a.is-current::before { content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 3px; background: var(--rule-ink); }
 html.toc-sheet-open, html.toc-sheet-open body { overflow: hidden; }
-@media all and (min-width: 801px) { html body :is(.toc-fab, .toc-sheet) { display: none !important; } }
+/* кнопка «Оглавление» — везде, где нет правой колонки с оглавлением: телефон и планшет (iPad), до 1200px */
+@media all and (min-width: 1201px) { html body :is(.toc-fab, .toc-sheet) { display: none !important; } }
+@media all and (min-width: 801px) and (max-width: 1200px) {
+  html body .toc-fab { right: 24px; bottom: calc(24px + env(safe-area-inset-bottom)); height: 48px; padding: 0 20px 0 16px; font-size: 15.5px; }
+  html body .toc-sheet-panel { left: 50%; right: auto; width: min(560px, 92vw); max-height: 72vh; margin-left: calc(min(560px, 92vw) / -2); border-radius: 16px 16px 0 0; }
+  html body .toc-sheet-list a { padding: 12px 22px; font-size: 16px; }
+}
 @media all and (max-width: 800px) { html.has-toc-sheet body .sidebar.right .toc { display: none; } }
 
 /* ===================== печать A4 ===================== */
