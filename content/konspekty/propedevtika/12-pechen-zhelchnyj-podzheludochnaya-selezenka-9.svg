@@ -35,6 +35,25 @@
 <text x="693.6" y="108.0" font-size="14" font-weight="800" fill="#8a4b2c" text-anchor="middle">Цирроз</text>
 <path d="M623.6,128 C673.6,126 733.6,140 771.6,162 L733.6,170 C683.6,176 643.6,174 623.6,166 Z" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.6" />
 <rect x="657.6" y="215.0" width="72.0" height="72.0" rx="4" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.6" />
+<circle cx="692.1" cy="260.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="703.6" cy="229.6" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="664.3" cy="243.5" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="680.0" cy="269.6" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="705.0" cy="257.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="697.1" cy="260.7" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="672.3" cy="247.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="673.3" cy="275.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="667.1" cy="270.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="668.1" cy="262.2" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="683.8" cy="245.3" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="714.1" cy="222.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="667.2" cy="275.9" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="694.1" cy="226.5" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="722.8" cy="277.8" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="670.4" cy="246.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="671.7" cy="239.8" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="700.9" cy="230.8" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
+<circle cx="705.4" cy="224.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
 <circle cx="673.9" cy="269.9" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
 <circle cx="687.6" cy="246.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
 <circle cx="699.4" cy="249.6" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
@@ -42,25 +61,6 @@
 <circle cx="707.2" cy="279.0" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
 <circle cx="722.2" cy="260.8" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
 <circle cx="685.0" cy="242.8" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="705.0" cy="261.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="670.4" cy="235.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="685.4" cy="251.7" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="712.2" cy="251.0" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="665.3" cy="270.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="689.4" cy="252.1" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="676.9" cy="246.6" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="686.9" cy="267.3" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="669.8" cy="254.0" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="674.3" cy="262.8" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="665.8" cy="237.6" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="684.3" cy="259.2" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="666.7" cy="248.6" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="676.1" cy="237.9" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="692.2" cy="278.5" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="692.5" cy="278.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="673.7" cy="276.5" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="685.5" cy="232.4" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
-<circle cx="708.5" cy="275.7" r="1.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.55"/>
 <text x="693.6" y="311.0" font-size="10.8" font-weight="400" fill="#333" text-anchor="middle">Очень плотная, край острый,</text>
 <text x="693.6" y="325.5" font-size="10.8" font-weight="400" fill="#333" text-anchor="middle">поверхность ровная или</text>
 <text x="693.6" y="340.0" font-size="10.8" font-weight="400" fill="#333" text-anchor="middle">мелкобугристая; поздно —</text>
@@ -70,11 +70,11 @@
 <circle cx="907.2" cy="156.0" r="7.0" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.3" />
 <circle cx="877.2" cy="170.0" r="6.0" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.3" />
 <rect x="851.2" y="215.0" width="72.0" height="72.0" rx="4" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.6" />
-<circle cx="865.5" cy="240.8" r="9.1" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<circle cx="880.2" cy="239.6" r="6.0" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<circle cx="867.0" cy="256.2" r="9.9" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<circle cx="909.1" cy="251.2" r="6.1" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
-<circle cx="879.4" cy="263.6" r="9.3" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
+<circle cx="895.6" cy="258.6" r="6.5" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
+<circle cx="875.5" cy="245.0" r="8.0" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
+<circle cx="900.8" cy="251.0" r="6.1" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
+<circle cx="901.4" cy="247.9" r="8.1" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
+<circle cx="875.0" cy="247.8" r="7.6" fill="#8a4b2c" stroke="none" stroke-width="1" fill-opacity="0.5"/>
 <text x="887.2" y="311.0" font-size="10.8" font-weight="400" fill="#333" text-anchor="middle">Очень плотная,</text>
 <text x="887.2" y="325.5" font-size="10.8" font-weight="400" fill="#333" text-anchor="middle">грубобугристая поверхность,</text>
 <text x="887.2" y="340.0" font-size="10.8" font-weight="400" fill="#333" text-anchor="middle">неровный край.</text>
