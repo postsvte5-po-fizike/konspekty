@@ -13,9 +13,9 @@
 <path d="M45.0,160.0 C61.7,151.7 108.3,140.0 135.0,138.0 C161.7,136.0 190.0,141.0 205.0,148.0 C220.0,155.0 225.0,168.8 225.0,180.0 C225.0,191.2 221.7,207.0 205.0,215.0 C188.3,223.0 149.2,227.5 125.0,228.0 C100.8,228.5 75.0,224.7 60.0,218.0 C45.0,211.3 37.5,197.7 35.0,188.0 C32.5,178.3 28.3,168.3 45.0,160.0 Z" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.6" />
 <text x="85.0" y="195.0" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">печень</text>
 <line x1="118.0" y1="222.0" x2="142.0" y2="230.0" stroke="#c0392b" stroke-width="4.5"/>
-<text x="168.0" y="163.0" font-size="9.6" font-weight="800" fill="#6a1a1a" text-anchor="start">цирроз —</text>
-<text x="168.0" y="175.0" font-size="9.6" font-weight="800" fill="#6a1a1a" text-anchor="start">препятствие</text>
-<text x="168.0" y="187.0" font-size="9.6" font-weight="800" fill="#6a1a1a" text-anchor="start">току крови</text>
+<text x="40.0" y="246.0" font-size="9.6" font-weight="800" fill="#6a1a1a" text-anchor="start">цирроз —</text>
+<text x="40.0" y="258.0" font-size="9.6" font-weight="800" fill="#6a1a1a" text-anchor="start">препятствие</text>
+<text x="40.0" y="270.0" font-size="9.6" font-weight="800" fill="#6a1a1a" text-anchor="start">току крови</text>
 <path d="M238.0,162.0 C245.7,157.3 266.0,150.0 278.0,150.0 C290.0,150.0 303.0,156.0 310.0,162.0 C317.0,168.0 320.8,178.7 320.0,186.0 C319.2,193.3 313.3,201.7 305.0,206.0 C296.7,210.3 280.5,213.3 270.0,212.0 C259.5,210.7 248.3,203.7 242.0,198.0 C235.7,192.3 232.7,184.0 232.0,178.0 C231.3,172.0 230.3,166.7 238.0,162.0 Z" fill="#f6e7b0" stroke="#b59a4a" stroke-width="1.4" fill-opacity="0.85"/>
 <text x="272.0" y="184.0" font-size="9.6" font-weight="700" fill="#b59a4a" text-anchor="middle">желудок</text>
 <path d="M278,150 Q276,152 272,150" fill="none" stroke="#3a3070" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -33,7 +33,9 @@
 <path d="M425,205 Q300,258 155,296" fill="none" stroke="#5a4fa0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="300.0" y="243.0" font-size="9.2" font-weight="400" fill="#5a4fa0" text-anchor="middle">v. lienalis</text>
 <path d="M126.0,292.0 C135.7,289.3 171.7,293.7 180.0,298.0 C188.3,302.3 185.7,315.3 176.0,318.0 C166.3,320.7 130.3,318.3 122.0,314.0 C113.7,309.7 116.3,294.7 126.0,292.0 Z" fill="#e9c46a" stroke="#a67c1a" stroke-width="1.2" fill-opacity="0.8"/>
-<text x="150.0" y="332.0" font-size="8.2" font-weight="400" fill="#a67c1a" text-anchor="middle">(слияние — позади шейки pancreas)</text>
+<text x="34.0" y="296.0" font-size="8.6" font-weight="400" fill="#a67c1a" text-anchor="start">(слияние —</text>
+<text x="34.0" y="307.0" font-size="8.6" font-weight="400" fill="#a67c1a" text-anchor="start">позади шейки</text>
+<text x="34.0" y="318.0" font-size="8.6" font-weight="400" fill="#a67c1a" text-anchor="start">pancreas)</text>
 <path d="M130,480 Q128,390 138,305" fill="none" stroke="#3a3070" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M130,480 Q128,390 138,305" fill="none" stroke="#5a4fa0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="100.0" y="420.0" font-size="9" font-weight="400" fill="#5a4fa0" text-anchor="end">v. mesenterica</text>
@@ -92,9 +94,10 @@
 <text x="424.0" y="834.0" font-size="9.2" font-weight="400" fill="#333" text-anchor="start">v. rectalis superior ↔ vv.</text>
 <text x="424.0" y="847.0" font-size="9.2" font-weight="400" fill="#333" text-anchor="start">rectales media et inferior —</text>
 <text x="424.0" y="860.0" font-size="9.2" font-weight="400" fill="#333" text-anchor="start">геморроидальные вены</text>
-<text x="712.0" y="128.0" font-size="12.6" font-weight="800" fill="#2c5a8c" text-anchor="middle">А. Портальная гипертензия</text>
-<text x="892.0" y="128.0" font-size="12.6" font-weight="800" fill="#2c5a8c" text-anchor="middle">Б. Препятствие в нижней</text>
-<text x="892.0" y="142.0" font-size="12.6" font-weight="800" fill="#2c5a8c" text-anchor="middle">полой вене</text>
+<text x="712.0" y="128.0" font-size="12" font-weight="800" fill="#2c5a8c" text-anchor="middle">А. Портальная</text>
+<text x="712.0" y="143.0" font-size="12" font-weight="800" fill="#2c5a8c" text-anchor="middle">гипертензия</text>
+<text x="892.0" y="128.0" font-size="12" font-weight="800" fill="#2c5a8c" text-anchor="middle">Б. Препятствие</text>
+<text x="892.0" y="143.0" font-size="12" font-weight="800" fill="#2c5a8c" text-anchor="middle">в нижней полой вене</text>
 <ellipse cx="712.0" cy="255.0" rx="68.0" ry="92.0" fill="#fbf1e8" stroke="#c9a68c" stroke-width="1.5" />
 <circle cx="712.0" cy="255.0" r="4.0" fill="#c9a68c" stroke="none" stroke-width="1" />
 <ellipse cx="892.0" cy="255.0" rx="68.0" ry="92.0" fill="#fbf1e8" stroke="#c9a68c" stroke-width="1.5" />
@@ -109,7 +112,8 @@
 <path d="M842,335 Q834,290 842,178" fill="none" stroke="#2f5fa7" stroke-width="2.6" marker-end="url(#ar)" stroke-linecap="round"/>
 <path d="M942,335 Q950,290 942,178" fill="none" stroke="#2f5fa7" stroke-width="2.6" marker-end="url(#ar)" stroke-linecap="round"/>
 <text x="892.0" y="362.0" font-size="9.8" font-weight="400" fill="#666" text-anchor="middle">вены на боковых поверхностях</text>
-<text x="712.0" y="392.0" font-size="12" font-weight="800" fill="#1a1a1a" text-anchor="middle">Как узнать направление тока крови по вене (проба)</text>
+<text x="802.0" y="390.0" font-size="12" font-weight="800" fill="#1a1a1a" text-anchor="middle">Как узнать направление тока</text>
+<text x="802.0" y="405.0" font-size="12" font-weight="800" fill="#1a1a1a" text-anchor="middle">крови по вене (проба)</text>
 <text x="892.0" y="392.0" font-size="1" font-weight="400" fill="#1a1a1a" text-anchor="start"> </text>
 <circle cx="670.0" cy="445.0" r="11.5" fill="#c0392b" stroke="#fff" stroke-width="2" />
 <text x="670.0" y="449.8" font-size="13.0" font-weight="800" fill="#fff" text-anchor="middle">1</text>

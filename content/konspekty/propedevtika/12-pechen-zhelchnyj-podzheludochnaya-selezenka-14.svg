@@ -7,9 +7,9 @@
 <text x="500.0" y="40.0" font-size="23" font-weight="700" fill="#1a1a1a" text-anchor="middle">Глубокая пальпация поджелудочной железы</text>
 <text x="500.0" y="66.0" font-size="14" font-weight="400" fill="#666" text-anchor="middle">сагиттальный разрез живота; голова слева, стенка сверху, позвоночник снизу — не в масштабе</text>
 <rect x="16.0" y="88.0" width="968.0" height="486.0" rx="10" fill="#fcfcfc" stroke="#e6e6e6" stroke-width="1" />
-<text x="500.0" y="114.0" font-size="14" font-weight="800" fill="#2c5a8c" text-anchor="middle">Больной лежит на спине (разрез чуть правее средней линии)</text>
-<text x="40.0" y="135.0" font-size="11" font-weight="400" fill="#666" text-anchor="start">← к голове</text>
-<text x="960.0" y="135.0" font-size="11" font-weight="400" fill="#666" text-anchor="end">к ногам →</text>
+<text x="960.0" y="112.0" font-size="12.5" font-weight="800" fill="#2c5a8c" text-anchor="end">больной на спине; разрез правее средней линии</text>
+<text x="40.0" y="560.0" font-size="11" font-weight="400" fill="#666" text-anchor="start">← к голове</text>
+<text x="960.0" y="560.0" font-size="11" font-weight="400" fill="#666" text-anchor="end">к ногам →</text>
 <path d="M40,168 Q500,146 960,168 L960,194 Q500,172 40,194 Z" fill="#fbf1e8" stroke="#c9a68c" stroke-width="1.4" />
 <text x="60.0" y="150.0" font-size="10.6" font-weight="400" fill="#c9a68c" text-anchor="start">передняя брюшная стенка</text>
 <path d="M58.0,198.0 C75.0,192.0 125.5,181.3 150.0,182.0 C174.5,182.7 196.3,192.3 205.0,202.0 C213.7,211.7 211.5,231.7 202.0,240.0 C192.5,248.3 170.0,251.7 148.0,252.0 C126.0,252.3 86.7,247.7 70.0,242.0 C53.3,236.3 50.0,225.3 48.0,218.0 C46.0,210.7 41.0,204.0 58.0,198.0 Z" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.5" />
@@ -42,9 +42,9 @@
 <text x="584.0" y="448.0" font-size="9.8" font-weight="400" fill="#666" text-anchor="start">аорта /</text>
 <text x="584.0" y="460.0" font-size="9.8" font-weight="400" fill="#666" text-anchor="start">нижняя полая вена</text>
 <ellipse cx="508.0" cy="404.0" rx="27.0" ry="17.0" fill="#e9c46a" stroke="#a67c1a" stroke-width="1.8" transform="rotate(-8 508.0 404.0)" />
-<line x1="525.0" y1="392.0" x2="584.0" y2="378.0" stroke="#888" stroke-width="1"/>
-<text x="588.0" y="374.0" font-size="10.6" font-weight="700" fill="#a67c1a" text-anchor="start">поджелудочная железа</text>
-<text x="588.0" y="386.0" font-size="9.6" font-weight="400" fill="#a67c1a" text-anchor="start">(на разрезе, ~2–3 см)</text>
+<line x1="530.0" y1="404.0" x2="596.0" y2="398.0" stroke="#888" stroke-width="1"/>
+<text x="600.0" y="398.0" font-size="10.6" font-weight="700" fill="#a67c1a" text-anchor="start" class="halo">поджелудочная железа</text>
+<text x="600.0" y="411.0" font-size="9.6" font-weight="400" fill="#a67c1a" text-anchor="start" class="halo">(на разрезе, ~2–3 см)</text>
 <rect x="468.0" y="465.0" width="46.0" height="30.0" rx="5" fill="#cdbfa6" stroke="#a8977a" stroke-width="1.3" />
 <text x="491.0" y="484.0" font-size="10.5" font-weight="700" fill="#5c5040" text-anchor="middle">L1</text>
 <rect x="518.0" y="465.0" width="46.0" height="30.0" rx="5" fill="#cdbfa6" stroke="#a8977a" stroke-width="1.3" />
@@ -60,19 +60,19 @@
 <path d="M505,140 L505,213" fill="none" stroke="#e8bfa3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M530,140 L530,213" fill="none" stroke="#b98a6a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M530,140 L530,213" fill="none" stroke="#e8bfa3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="495.0" y="88.0" font-size="10" font-weight="400" fill="#7a4a2a" text-anchor="middle">правая рука</text>
+<text x="560.0" y="118.0" font-size="10" font-weight="400" fill="#7a4a2a" text-anchor="start">правая рука</text>
 <circle cx="420.0" cy="172.0" r="11.5" fill="#c0392b" stroke="#fff" stroke-width="2" />
 <text x="420.0" y="176.8" font-size="13.0" font-weight="800" fill="#fff" text-anchor="middle">1</text>
-<text x="160.0" y="148.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">1 — пальцы горизонтально,</text>
-<text x="160.0" y="161.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">на 2–3 см выше нижней</text>
-<text x="160.0" y="174.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">границы желудка</text>
-<line x1="260.0" y1="160.0" x2="418.0" y2="175.0" stroke="#888" stroke-width="1"/>
+<text x="230.0" y="110.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">1 — пальцы горизонтально,</text>
+<text x="230.0" y="123.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">на 2–3 см выше нижней</text>
+<text x="230.0" y="136.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">границы желудка</text>
+<line x1="365.0" y1="132.0" x2="414.0" y2="166.0" stroke="#888" stroke-width="1"/>
+<path d="M432,222 L378,222" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#ar)" stroke-linecap="round"/>
 <circle cx="362.0" cy="222.0" r="11.5" fill="#c0392b" stroke="#fff" stroke-width="2" />
 <text x="362.0" y="226.8" font-size="13.0" font-weight="800" fill="#fff" text-anchor="middle">2</text>
-<path d="M405,222 L355,222" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#ar)" stroke-linecap="round"/>
-<text x="160.0" y="200.0" font-size="10.3" font-weight="400" fill="#c0392b" text-anchor="start">2 — кожу смещают</text>
-<text x="160.0" y="213.0" font-size="10.3" font-weight="400" fill="#c0392b" text-anchor="start">кверху (к голове)</text>
-<line x1="240.0" y1="205.0" x2="358.0" y2="222.0" stroke="#888" stroke-width="1"/>
+<text x="40.0" y="296.0" font-size="10.3" font-weight="400" fill="#c0392b" text-anchor="start">2 — кожу смещают</text>
+<text x="40.0" y="309.0" font-size="10.3" font-weight="400" fill="#c0392b" text-anchor="start">кверху (к голове)</text>
+<line x1="128.0" y1="296.0" x2="354.0" y2="230.0" stroke="#888" stroke-width="1"/>
 <circle cx="505.0" cy="248.0" r="11.5" fill="#c0392b" stroke="#fff" stroke-width="2" />
 <text x="505.0" y="252.8" font-size="13.0" font-weight="800" fill="#fff" text-anchor="middle">3</text>
 <path d="M505,188 L505,236" fill="none" stroke="#c0392b" stroke-width="2.4" marker-end="url(#ar)" stroke-linecap="round"/>
