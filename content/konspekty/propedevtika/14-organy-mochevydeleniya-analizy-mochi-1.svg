@@ -5,7 +5,7 @@
 <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
 <rect width="1000" height="900" fill="#ffffff"/>
 <text x="500.0" y="40.0" font-size="23" font-weight="700" fill="#1a1a1a" text-anchor="middle">Где ищут болезненность: точки спереди и сзади</text>
-<text x="500.0" y="66.0" font-size="14" font-weight="400" fill="#666" text-anchor="middle">своя схема по учебнику Гребенева (с. 477–478, рис. 129) и методичке кафедры; не в масштабе</text>
+<text x="500.0" y="66.0" font-size="14" font-weight="400" fill="#666" text-anchor="middle">своя схема по учебнику Гребенева (с. 477–478, рис. 129), методичке кафедры и пособию Кобалавы (с. 315); не в масштабе</text>
 <rect x="16.0" y="88.0" width="476.0" height="796.0" rx="10" fill="#fcfcfc" stroke="#e6e6e6" stroke-width="1" />
 <text x="254.0" y="114.0" font-size="14" font-weight="800" fill="#2c5a8c" text-anchor="middle">Спереди — больной лежит на спине</text>
 <rect x="508.0" y="88.0" width="476.0" height="796.0" rx="10" fill="#fcfcfc" stroke="#e6e6e6" stroke-width="1" />
@@ -52,6 +52,10 @@
 <text x="282.0" y="490.5" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">2</text>
 <circle cx="254.0" cy="452.0" r="11.0" fill="#b59a2a" stroke="#fff" stroke-width="2" />
 <text x="254.0" y="456.5" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<circle cx="232.0" cy="366.0" r="11.0" fill="#2c5a8c" stroke="#fff" stroke-width="2" />
+<text x="232.0" y="370.5" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">6</text>
+<circle cx="276.0" cy="366.0" r="11.0" fill="#2c5a8c" stroke="#fff" stroke-width="2" />
+<text x="276.0" y="370.5" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">6</text>
 <text x="142.0" y="258.0" font-size="11" font-weight="400" fill="#666" text-anchor="end" class="halo">рёберная дуга</text>
 <text x="150.0" y="214.0" font-size="11.5" font-weight="700" fill="#7a2f20" text-anchor="middle" class="halo">правая почка</text>
 <text x="150.0" y="228.0" font-size="10.5" font-weight="400" fill="#7a2f20" text-anchor="middle" class="halo">(ниже левой)</text>
@@ -82,6 +86,10 @@
 <text x="66.0" y="806.0" font-size="11.2" font-weight="400" fill="#333" text-anchor="start">переполненный мочевой пузырь: выбухание и тупость над лобком</text>
 <rect x="36.0" y="834.0" width="22.0" height="12.0" rx="6" fill="#e67e22" stroke="none" stroke-width="1" fill-opacity="0.35"/>
 <text x="66.0" y="844.0" font-size="11.2" font-weight="400" fill="#333" text-anchor="start">зона иррадиации почечной колики; пунктир — проекция почек</text>
+<circle cx="46.0" cy="865.0" r="11.0" fill="#2c5a8c" stroke="#fff" stroke-width="2" />
+<text x="46.0" y="869.5" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">6</text>
+<text x="66.0" y="863.0" font-size="11.2" font-weight="400" fill="#333" text-anchor="start">аускультация почечных артерий: 2–3 см выше пупка по обе</text>
+<text x="66.0" y="876.0" font-size="11.2" font-weight="400" fill="#333" text-anchor="start">стороны от средней линии — систолический шум при стенозе (Кобалава)</text>
 <path d="M616,128 L876,128 C872,220 860,300 866,370 C872,420 896,450 894,500 C892,560 876,640 864,720 L774,720 C764,690 754,672 746,668 C738,672 728,690 718,720 L628,720 C616,640 600,560 598,500 C596,450 620,420 626,370 C632,300 620,220 616,128 Z" fill="#fbf1e8" stroke="#c9a68c" stroke-width="1.6" />
 <path d="M706,140 C676,150 636,150 618,140" fill="none" stroke="#d9c3b1" stroke-width="1.4" />
 <path d="M786,140 C816,150 856,150 874,140" fill="none" stroke="#d9c3b1" stroke-width="1.4" />
