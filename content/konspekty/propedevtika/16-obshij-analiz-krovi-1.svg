@@ -206,7 +206,7 @@
 <ellipse cx="141.0" cy="182.0" rx="7.5" ry="6.0" fill="#5b3a8f" stroke="#46287a" stroke-width="0.8" transform="rotate(40 141.0 182.0)"/>
 <ellipse cx="139.0" cy="200.0" rx="7.5" ry="6.0" fill="#5b3a8f" stroke="#46287a" stroke-width="0.8" transform="rotate(-30 139.0 200.0)"/>
 </g>
-<text x="130.0" y="302.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">10–15 мкм · 47–72 %</text>
+<text x="130.0" y="302.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">10–15 мкм · 40–70 %</text>
 <text x="130.0" y="319.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">ядро из 3–4 долек с нитями,</text>
 <text x="130.0" y="334.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">мелкая лиловая зернистость</text>
 <text x="375.0" y="84.0" font-size="13.2" font-weight="800" fill="#1a1a1a" text-anchor="middle">Палочкоядерный нейтрофил</text>
@@ -405,7 +405,7 @@
 <path d="M361.0,203.0 C351.0,184.0 369.0,170.0 380.0,181.0 S393.0,202.0 388.0,206.0" fill="none" stroke="#46287a" stroke-width="10.5" stroke-linecap="round"/>
 <path d="M361.0,203.0 C351.0,184.0 369.0,170.0 380.0,181.0 S393.0,202.0 388.0,206.0" fill="none" stroke="#5b3a8f" stroke-width="8.5" stroke-linecap="round"/>
 </g>
-<text x="375.0" y="302.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">10–15 мкм · 1–6 %</text>
+<text x="375.0" y="302.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">10–15 мкм · 1–5 %</text>
 <text x="375.0" y="319.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">ядро — изогнутая лента</text>
 <text x="375.0" y="334.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">без нитевидных перемычек</text>
 <text x="625.0" y="84.0" font-size="13.2" font-weight="800" fill="#1a1a1a" text-anchor="middle">Эозинофил</text>
@@ -683,7 +683,7 @@
 <ellipse cx="129.4" cy="508.0" rx="2.2" ry="1.6" fill="#36206a" stroke="none" stroke-width="1" transform="rotate(27 129.4 508.0)"/>
 <ellipse cx="127.9" cy="494.8" rx="2.2" ry="1.6" fill="#36206a" stroke="none" stroke-width="1" transform="rotate(63 127.9 494.8)"/>
 </g>
-<text x="130.0" y="612.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">7–12 мкм · 19–37 %</text>
+<text x="130.0" y="612.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">7–12 мкм · 20–45 %</text>
 <text x="130.0" y="629.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">круглое тёмное ядро почти</text>
 <text x="130.0" y="644.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">во всю клетку, голубой ободок</text>
 <text x="375.0" y="394.0" font-size="13.2" font-weight="800" fill="#1a1a1a" text-anchor="middle">Моноцит</text>
@@ -873,7 +873,7 @@
 <ellipse cx="365.8" cy="517.1" rx="2.1" ry="1.4" fill="#a993cf" stroke="none" stroke-width="1" transform="rotate(98 365.8 517.1)"/>
 <ellipse cx="368.5" cy="490.5" rx="1.9" ry="1.5" fill="#a993cf" stroke="none" stroke-width="1" transform="rotate(175 368.5 490.5)"/>
 </g>
-<text x="375.0" y="612.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">до 20 мкм · 3–11 %</text>
+<text x="375.0" y="612.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">до 20 мкм · 3–8 %</text>
 <text x="375.0" y="629.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">самая крупная клетка; ядро</text>
 <text x="375.0" y="644.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">бобовидное, цитоплазма дымчатая</text>
 <text x="625.0" y="394.0" font-size="13.2" font-weight="800" fill="#1a1a1a" text-anchor="middle">Тромбоциты</text>
@@ -994,7 +994,7 @@
 <ellipse cx="911.0" cy="494.1" rx="1.1" ry="1.1" fill="#2f5fb3" stroke="none" stroke-width="1"/>
 <ellipse cx="897.1" cy="503.3" rx="1.1" ry="1.1" fill="#2f5fb3" stroke="none" stroke-width="1"/>
 </g>
-<text x="870.0" y="612.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">суправитальная окраска · 2–10 ‰</text>
+<text x="870.0" y="612.0" font-size="11.3" font-weight="700" fill="#8a4a6b" text-anchor="middle">суправитальная окраска · 2–12 ‰</text>
 <text x="870.0" y="629.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">в зеленоватом эритроците —</text>
 <text x="870.0" y="644.0" font-size="11.3" font-weight="400" fill="#555" text-anchor="middle">синие нити и зёрна</text>
 </svg>
