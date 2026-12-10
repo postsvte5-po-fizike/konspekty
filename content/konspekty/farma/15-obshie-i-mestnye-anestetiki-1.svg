@@ -1,0 +1,264 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="700" fill="#ffffff"/>
+<defs><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d5b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d35400"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f5fa7"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs>
+<text x="500.0" y="40.0" font-size="24" fill="#222222" font-weight="bold" text-anchor="middle">Как местный анестетик добирается до натриевого канала</text>
+<text x="500.0" y="64.0" font-size="14" fill="#6a6a6a" font-weight="normal" text-anchor="middle">анестетик — слабое основание: мембрану проходит незаряженная форма B, канал изнутри блокирует катион BH⁺</text>
+<rect x="20" y="120" width="470" height="180" fill="#eef4fb"/>
+<rect x="20" y="360" width="470" height="180" fill="#fbf3ea"/>
+<rect x="20" y="120" width="470" height="420" fill="none" stroke="#b8b8b8" stroke-width="1"/>
+<text x="255.0" y="92.0" font-size="18" fill="#2e7d5b" font-weight="bold" text-anchor="middle">Обычная ткань (pH ≈ 7,4)</text>
+<text x="255.0" y="112.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="middle">заметная доля анестетика — в форме B</text>
+<text x="30.0" y="140.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">снаружи: тканевая жидкость</text>
+<text x="30.0" y="530.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">внутри: цитоплазма аксона</text>
+<rect x="20" y="300" width="242.0" height="60" fill="#f3e3b5"/>
+<circle cx="28.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="28.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M26.0,312 L26.0,327.0 M30.0,312 L30.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M26.0,348 L26.0,333.0 M30.0,348 L30.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="44.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="44.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M42.0,312 L42.0,327.0 M46.0,312 L46.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M42.0,348 L42.0,333.0 M46.0,348 L46.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="60.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="60.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M58.0,312 L58.0,327.0 M62.0,312 L62.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M58.0,348 L58.0,333.0 M62.0,348 L62.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="76.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="76.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M74.0,312 L74.0,327.0 M78.0,312 L78.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M74.0,348 L74.0,333.0 M78.0,348 L78.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="92.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="92.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M90.0,312 L90.0,327.0 M94.0,312 L94.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M90.0,348 L90.0,333.0 M94.0,348 L94.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="108.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="108.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M106.0,312 L106.0,327.0 M110.0,312 L110.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M106.0,348 L106.0,333.0 M110.0,348 L110.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="124.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="124.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M122.0,312 L122.0,327.0 M126.0,312 L126.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M122.0,348 L122.0,333.0 M126.0,348 L126.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="140.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="140.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M138.0,312 L138.0,327.0 M142.0,312 L142.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M138.0,348 L138.0,333.0 M142.0,348 L142.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="156.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="156.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M154.0,312 L154.0,327.0 M158.0,312 L158.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M154.0,348 L154.0,333.0 M158.0,348 L158.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="172.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="172.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M170.0,312 L170.0,327.0 M174.0,312 L174.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M170.0,348 L170.0,333.0 M174.0,348 L174.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="188.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="188.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M186.0,312 L186.0,327.0 M190.0,312 L190.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M186.0,348 L186.0,333.0 M190.0,348 L190.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="204.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="204.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M202.0,312 L202.0,327.0 M206.0,312 L206.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M202.0,348 L202.0,333.0 M206.0,348 L206.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="220.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="220.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M218.0,312 L218.0,327.0 M222.0,312 L222.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M218.0,348 L218.0,333.0 M222.0,348 L222.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="236.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="236.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M234.0,312 L234.0,327.0 M238.0,312 L238.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M234.0,348 L234.0,333.0 M238.0,348 L238.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="252.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="252.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M250.0,312 L250.0,327.0 M254.0,312 L254.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M250.0,348 L250.0,333.0 M254.0,348 L254.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<rect x="378.0" y="300" width="112.0" height="60" fill="#f3e3b5"/>
+<circle cx="386.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="386.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M384.0,312 L384.0,327.0 M388.0,312 L388.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M384.0,348 L384.0,333.0 M388.0,348 L388.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="402.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="402.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M400.0,312 L400.0,327.0 M404.0,312 L404.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M400.0,348 L400.0,333.0 M404.0,348 L404.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="418.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="418.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M416.0,312 L416.0,327.0 M420.0,312 L420.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M416.0,348 L416.0,333.0 M420.0,348 L420.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="434.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="434.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M432.0,312 L432.0,327.0 M436.0,312 L436.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M432.0,348 L432.0,333.0 M436.0,348 L436.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="450.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="450.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M448.0,312 L448.0,327.0 M452.0,312 L452.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M448.0,348 L448.0,333.0 M452.0,348 L452.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="466.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="466.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M464.0,312 L464.0,327.0 M468.0,312 L468.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M464.0,348 L464.0,333.0 M468.0,348 L468.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="482.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="482.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M480.0,312 L480.0,327.0 M484.0,312 L484.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M480.0,348 L480.0,333.0 M484.0,348 L484.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<text x="30.0" y="336.0" font-size="12" fill="#8a6d1f" font-weight="bold" text-anchor="start">мембрана</text>
+<rect x="270" y="290" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
+<rect x="342" y="290" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
+<rect x="298" y="328" width="44" height="14" rx="5" fill="#efe7f8" stroke="#6b3fa0" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="320.0" y="282.0" font-size="13" fill="#6b3fa0" font-weight="bold" text-anchor="middle">Na⁺-канал</text>
+<circle cx="306" cy="230" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="306.0" y="234.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="336" cy="205" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="336.0" y="209.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="286" cy="190" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="286.0" y="194.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="80" cy="190" r="15" fill="#e3f3ea" stroke="#2e7d5b" stroke-width="2"/><text x="80.0" y="195.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="middle">B</text>
+<circle cx="170" cy="230" r="15" fill="#e3f3ea" stroke="#2e7d5b" stroke-width="2"/><text x="170.0" y="235.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="middle">B</text>
+<circle cx="140" cy="160" r="15" fill="#e3f3ea" stroke="#2e7d5b" stroke-width="2"/><text x="140.0" y="165.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="middle">B</text>
+<circle cx="230" cy="175" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="230.0" y="180.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="95" cy="255" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="95.0" y="260.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<text x="82.0" y="292.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="middle">B ⇄ BH⁺</text>
+<path d="M170,248 C170,300 170,350 170,392" stroke="#2e7d5b" stroke-width="3" fill="none" marker-end="url(#aG)"/>
+<text x="38.0" y="398.0" font-size="12" fill="#2e7d5b" font-weight="bold" text-anchor="start">B проходит</text>
+<text x="38.0" y="413.0" font-size="12" fill="#2e7d5b" font-weight="bold" text-anchor="start">сквозь липиды</text>
+<circle cx="170" cy="410" r="15" fill="#e3f3ea" stroke="#2e7d5b" stroke-width="2"/><text x="170.0" y="415.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="middle">B</text>
+<path d="M190,420 L242,448" stroke="#d35400" stroke-width="2.5" marker-end="url(#aO)"/>
+<text x="216.0" y="418.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="start">+ H⁺</text>
+<circle cx="260" cy="462" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="260.0" y="467.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<path d="M278,452 C300,430 316,410 320,356" stroke="#d35400" stroke-width="3" fill="none" marker-end="url(#aO)"/>
+<circle cx="320" cy="336" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="320.0" y="341.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<path d="M348,240 l14,14 m0,-14 l-14,14" stroke="#c0392b" stroke-width="3"/>
+<text x="320.0" y="470.0" font-size="13" fill="#6b3fa0" font-weight="bold" text-anchor="start">BH⁺ садится в пору</text>
+<text x="320.0" y="487.0" font-size="13" fill="#6b3fa0" font-weight="bold" text-anchor="start">изнутри — Na⁺ не входит,</text>
+<text x="320.0" y="504.0" font-size="13" fill="#6b3fa0" font-weight="bold" text-anchor="start">импульс не проводится</text>
+<rect x="510" y="120" width="470" height="180" fill="#eef4fb"/>
+<rect x="510" y="360" width="470" height="180" fill="#fbf3ea"/>
+<rect x="510" y="120" width="470" height="420" fill="none" stroke="#b8b8b8" stroke-width="1"/>
+<text x="745.0" y="92.0" font-size="18" fill="#c0392b" font-weight="bold" text-anchor="middle">Воспалённая ткань (кислая среда)</text>
+<text x="745.0" y="112.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="middle">почти весь анестетик — в форме BH⁺</text>
+<text x="520.0" y="140.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">снаружи: тканевая жидкость</text>
+<text x="520.0" y="530.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">внутри: цитоплазма аксона</text>
+<rect x="510" y="300" width="242.0" height="60" fill="#f3e3b5"/>
+<circle cx="518.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="518.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M516.0,312 L516.0,327.0 M520.0,312 L520.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M516.0,348 L516.0,333.0 M520.0,348 L520.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="534.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="534.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M532.0,312 L532.0,327.0 M536.0,312 L536.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M532.0,348 L532.0,333.0 M536.0,348 L536.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="550.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="550.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M548.0,312 L548.0,327.0 M552.0,312 L552.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M548.0,348 L548.0,333.0 M552.0,348 L552.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="566.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="566.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M564.0,312 L564.0,327.0 M568.0,312 L568.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M564.0,348 L564.0,333.0 M568.0,348 L568.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="582.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="582.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M580.0,312 L580.0,327.0 M584.0,312 L584.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M580.0,348 L580.0,333.0 M584.0,348 L584.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="598.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="598.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M596.0,312 L596.0,327.0 M600.0,312 L600.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M596.0,348 L596.0,333.0 M600.0,348 L600.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="614.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="614.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M612.0,312 L612.0,327.0 M616.0,312 L616.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M612.0,348 L612.0,333.0 M616.0,348 L616.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="630.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="630.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M628.0,312 L628.0,327.0 M632.0,312 L632.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M628.0,348 L628.0,333.0 M632.0,348 L632.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="646.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="646.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M644.0,312 L644.0,327.0 M648.0,312 L648.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M644.0,348 L644.0,333.0 M648.0,348 L648.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="662.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="662.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M660.0,312 L660.0,327.0 M664.0,312 L664.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M660.0,348 L660.0,333.0 M664.0,348 L664.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="678.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="678.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M676.0,312 L676.0,327.0 M680.0,312 L680.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M676.0,348 L676.0,333.0 M680.0,348 L680.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="694.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="694.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M692.0,312 L692.0,327.0 M696.0,312 L696.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M692.0,348 L692.0,333.0 M696.0,348 L696.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="710.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="710.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M708.0,312 L708.0,327.0 M712.0,312 L712.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M708.0,348 L708.0,333.0 M712.0,348 L712.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="726.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="726.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M724.0,312 L724.0,327.0 M728.0,312 L728.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M724.0,348 L724.0,333.0 M728.0,348 L728.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="742.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="742.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M740.0,312 L740.0,327.0 M744.0,312 L744.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M740.0,348 L740.0,333.0 M744.0,348 L744.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<rect x="868.0" y="300" width="112.0" height="60" fill="#f3e3b5"/>
+<circle cx="876.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="876.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M874.0,312 L874.0,327.0 M878.0,312 L878.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M874.0,348 L874.0,333.0 M878.0,348 L878.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="892.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="892.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M890.0,312 L890.0,327.0 M894.0,312 L894.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M890.0,348 L890.0,333.0 M894.0,348 L894.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="908.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="908.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M906.0,312 L906.0,327.0 M910.0,312 L910.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M906.0,348 L906.0,333.0 M910.0,348 L910.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="924.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="924.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M922.0,312 L922.0,327.0 M926.0,312 L926.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M922.0,348 L922.0,333.0 M926.0,348 L926.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="940.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="940.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M938.0,312 L938.0,327.0 M942.0,312 L942.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M938.0,348 L938.0,333.0 M942.0,348 L942.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="956.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="956.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M954.0,312 L954.0,327.0 M958.0,312 L958.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M954.0,348 L954.0,333.0 M958.0,348 L958.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<circle cx="972.0" cy="306" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<circle cx="972.0" cy="354" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
+<path d="M970.0,312 L970.0,327.0 M974.0,312 L974.0,327.0" stroke="#c9a74f" stroke-width="1"/>
+<path d="M970.0,348 L970.0,333.0 M974.0,348 L974.0,333.0" stroke="#c9a74f" stroke-width="1"/>
+<text x="520.0" y="336.0" font-size="12" fill="#8a6d1f" font-weight="bold" text-anchor="start">мембрана</text>
+<rect x="760" y="290" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
+<rect x="832" y="290" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
+<text x="810.0" y="282.0" font-size="13" fill="#6b3fa0" font-weight="bold" text-anchor="middle">Na⁺-канал</text>
+<circle cx="796" cy="230" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="796.0" y="234.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="826" cy="205" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="826.0" y="209.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="776" cy="190" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="776.0" y="194.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="570" cy="185" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="570.0" y="190.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="650" cy="230" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="650.0" y="235.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="725" cy="175" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="725.0" y="180.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="605" cy="260" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="605.0" y="265.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="685" cy="270" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="685.0" y="275.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="760" cy="232" r="15" fill="#e3f3ea" stroke="#2e7d5b" stroke-width="2"/><text x="760.0" y="237.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="middle">B</text>
+<text x="810.0" y="150.0" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">много H⁺:</text>
+<text x="810.0" y="166.0" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">B → BH⁺</text>
+<path d="M650,252 L650,290" stroke="#d35400" stroke-width="3" marker-end="url(#aO)"/>
+<path d="M638,288 l24,-14 m-24,0 l24,14" stroke="#c0392b" stroke-width="3"/>
+<text x="530.0" y="400.0" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">заряженный BH⁺ не проходит</text>
+<text x="530.0" y="417.0" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">через липидный слой —</text>
+<text x="530.0" y="434.0" font-size="13" fill="#c0392b" font-weight="bold" text-anchor="start">внутрь попадает мало</text>
+<path d="M810,280 L810,400" stroke="#2f5fa7" stroke-width="3" marker-end="url(#aB)"/>
+<circle cx="810" cy="416" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="810.0" y="420.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<text x="760.0" y="462.0" font-size="13" fill="#2f5fa7" font-weight="bold" text-anchor="start">канал свободен:</text>
+<text x="760.0" y="479.0" font-size="13" fill="#2f5fa7" font-weight="bold" text-anchor="start">Na⁺ входит, импульс</text>
+<text x="760.0" y="496.0" font-size="13" fill="#2f5fa7" font-weight="bold" text-anchor="start">боли проводится —</text>
+<text x="760.0" y="513.0" font-size="13" fill="#2f5fa7" font-weight="bold" text-anchor="start">анестезия слабая</text>
+<circle cx="50" cy="585" r="15" fill="#e3f3ea" stroke="#2e7d5b" stroke-width="2"/><text x="50.0" y="590.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="middle">B</text>
+<text x="75.0" y="581.0" font-size="13" fill="#222222" font-weight="normal" text-anchor="start">B — незаряженное основание: липофильно,</text>
+<text x="75.0" y="598.0" font-size="13" fill="#222222" font-weight="normal" text-anchor="start">проходит мембрану</text>
+<circle cx="390" cy="585" r="17" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="390.0" y="590.0" font-size="13" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<text x="417.0" y="581.0" font-size="13" fill="#222222" font-weight="normal" text-anchor="start">BH⁺ — катион: гидрофилен, через мембрану</text>
+<text x="417.0" y="598.0" font-size="13" fill="#222222" font-weight="normal" text-anchor="start">не идёт, но связывается в поре канала</text>
+<circle cx="760" cy="585" r="11" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="760.0" y="589.0" font-size="10" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<text x="782.0" y="581.0" font-size="13" fill="#222222" font-weight="normal" text-anchor="start">ионы натрия: их вход</text>
+<text x="782.0" y="598.0" font-size="13" fill="#222222" font-weight="normal" text-anchor="start">= потенциал действия</text>
+<text x="500.0" y="650.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="middle">Чем больше H⁺ в ткани (воспаление, гной), тем меньше формы B снаружи — и тем хуже обезболивание.</text>
+<text x="500.0" y="676.0" font-size="12" fill="#6a6a6a" font-weight="normal" text-anchor="middle">Схема, не в масштабе: мембрана и канал увеличены, число молекул условное.</text>
+</svg>
