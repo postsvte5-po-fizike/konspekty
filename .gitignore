@@ -12,3 +12,6 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# служебное: браузер playwright-cli
+.playwright-cli/
