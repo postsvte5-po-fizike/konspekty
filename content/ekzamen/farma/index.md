@@ -22,7 +22,7 @@ tags: [farma, ekzamen]
 | 56 | + 39–46, 54, 73–75 (опиоидные и неопиоидные анальгетики) | [[konspekty/farma/13-opioidnye-i-neopioidnye-analgetiki\|13]] |
 | 64 | + 55–57, 60–63, 68 (антипсихотики, нормотимики, антидепрессанты, психостимуляторы, ноотропы) | [[konspekty/farma/14-antipsihotiki-antidepressanty-psihostimulyatory-nootropy\|14]] |
 | 66 | + 64, 65 (местные анестетики) | [[konspekty/farma/15-obshie-i-mestnye-anestetiki\|15]] |
-| **75 из 188** | + 38, 50, 51, 58, 59, 66, 67, 71, 72 (противоэпилептические, противопаркинсонические, наркоз; итоговое по ЦНС) | [[konspekty/farma/16-itogovoe-preparaty-cns\|16]] |
+| **75 из 188** | + 38, 50, 51, 58, 59, 66, 67, 71, 72 (противоэпилептические, противопаркинсонические, наркоз; итоговое по ЦНС) | [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie\|12]], [[konspekty/farma/15-obshie-i-mestnye-anestetiki\|15]], [[konspekty/farma/16-itogovoe-preparaty-cns\|16]] |
 
 > [!tip] Рецепт в экзаменационном вопросе (вопросы 21–188 с пометкой «выписать рецепт»)
 > 1. Препарат → **форма выпуска** (таблетки, раствор, капли, ампулы, флаконы, мазь…).
@@ -7450,6 +7450,7 @@ tags: [farma, ekzamen]
 - Внешние: Trinka E. et al. «A definition and classification of status epilepticus», *Epilepsia*, 2015; Glauser T. et al. AES Guideline, *Epilepsy Currents*, 2016; Kapur J. et al. (ESETT), *NEJM*, 2019.
 - [[konspekty/farma/11-sedativno-snotvornye-anksiolitiki-etanol|Конспект 11]], раздел 1.4 (бензодиазепины).
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.6. Эпилептический статус|Конспект 12, раздел 1.6]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.4. Противоэпилептические средства|Конспект 16, раздел 1.4]]
 
 ### 51. Препарат при лечении больших судорожных припадков, выписать рецепт. Основные механизмы противосудорожного действия лекарственных препаратов.
@@ -7576,6 +7577,7 @@ tags: [farma, ekzamen]
 - Методразработка кафедры к занятию 14 (pharm-chuvsu.ru) — карбамазепин Т 0,2, вальпроат натрия Т 0,3.
 - Внешние: Katzung «Basic & Clinical Pharmacology», гл. «Antiseizure Drugs»; инструкции по применению карбамазепина и вальпроатов.
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.5. Средства при больших судорожных припадках|Конспект 12, раздел 1.5]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.4. Противоэпилептические средства|Конспект 16, раздел 1.4]]
 
 ### 71. Противосудорожный препарат, блокирующий потенциалзависимые Na+-каналы, выписать рецепт. Препараты для лечения эпилепсии: классификация, механизмы действия.
@@ -7586,10 +7588,10 @@ tags: [farma, ekzamen]
 > [!example] Rp.
 > *Дифенин — блокатор потенциалзависимых Na⁺-каналов: продлевает их инактивацию и подавляет высокочастотные судорожные разряды, не вызывая сонливости.*
 >
-> Rp.: Tabulettas Phenytoini 0,117 N. 60
+> Rp.: Tabulettas Phenytoini 0,15 N. 60
 > D.S. По 1 таблетке 2–3 раза в день после еды.
 >
-> *Таблетки «Дифенин» 117 мг* <span class="verify">проверить дозировку и форму по ГРЛС</span>.
+> *Дозировка 0,15 — по методразработке кафедры к занятию 12; в аптеке таблетки «Дифенин» содержат 117 мг фенитоина.*
 
 #### План ответа
 
@@ -7688,6 +7690,7 @@ tags: [farma, ekzamen]
 - Харкевич Д.А. «Основы фармакологии», 2015: гл. 9, с. 57–63 (дифенин — с. 61); антиаритмические средства — гл. 14.2.
 - Внешние: Katzung «Basic & Clinical Pharmacology», гл. «Antiseizure Drugs»; инструкция по применению фенитоина.
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.5. Средства при больших судорожных припадках|Конспект 12, раздел 1.5]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.4. Противоэпилептические средства|Конспект 16, раздел 1.4]]
 
 ### 72. Противоэпилептический препарат с антидепрессивной активностью, выписать рецепт. Основные механизмы действия противоэпилептических лекарственных средств.
@@ -7805,6 +7808,7 @@ tags: [farma, ekzamen]
 - Внешние: NICE CG185 «Bipolar disorder: assessment and management»; инструкция по применению ламотриджина; Katzung «Basic & Clinical Pharmacology».
 - [[konspekty/farma/14-antipsihotiki-antidepressanty-psihostimulyatory-nootropy|Конспект 14]], раздел 1.10 (альтернативные нормотимики).
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.5. Средства при больших судорожных припадках|Конспект 12, раздел 1.5]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.4. Противоэпилептические средства|Конспект 16, раздел 1.4]]
 
 ### 38. Агонист дофаминовых рецепторов, выписать рецепт. Основные механизмы действия противопаркинсонических лекарственных средств.
@@ -7936,6 +7940,7 @@ tags: [farma, ekzamen]
 - Харкевич Д.А. «Основы фармакологии», 2015: гл. 10, с. 63–68 (классификация — с. 64–65, бромокриптин и ропинирол — с. 67); бромокриптин при акромегалии и гиперпролактинемии — гл. 20.1; злокачественный нейролептический синдром — гл. 11.1.
 - Внешние: Katzung «Basic & Clinical Pharmacology», гл. «Pharmacologic Management of Parkinsonism»; инструкции по применению прамипексола и ропинирола.
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.16. Дофаминомиметики (стимуляторы дофаминовых рецепторов)|Конспект 12, раздел 1.16]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.5. Противопаркинсонические средства|Конспект 16, раздел 1.5]]
 
 ### 58. Предшественник синтеза дофамина при болезни Паркинсона, выписать рецепт. Антипаркинсонические лекарственные средства: классификация, механизмы действия, возможные побочные эффекты.
@@ -8057,6 +8062,7 @@ tags: [farma, ekzamen]
 - Харкевич Д.А. «Основы фармакологии», 2015: гл. 10, с. 63–68 (леводопа — с. 65–66, рис. 10.1 и 10.2; циклодол — с. 67–68).
 - Внешние: Katzung «Basic & Clinical Pharmacology», гл. «Pharmacologic Management of Parkinsonism»; Fahn S. et al. «Levodopa and the progression of Parkinson's disease», *NEJM*, 2004; инструкции по применению амантадина и тригексифенидила.
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.15. Леводопа и комбинированные препараты|Конспект 12, раздел 1.15]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.5. Противопаркинсонические средства|Конспект 16, раздел 1.5]]
 
 ### 59. Леводопа с периферическим ингибитором ДОФА-декарбоксилазы, выписать рецепт, фармакологическая характеристика препарата.
@@ -8185,6 +8191,7 @@ tags: [farma, ekzamen]
 - Харкевич Д.А. «Основы фармакологии», 2015: гл. 10, с. 65–66 (леводопа, рис. 10.2, наком, мадопар, взаимодействия).
 - Внешние: Katzung «Basic & Clinical Pharmacology», гл. «Pharmacologic Management of Parkinsonism»; инструкции по применению леводопы с карбидопой и леводопы с бенсеразидом.
 
+→ [[konspekty/farma/12-protivosudorozhnye-protivoparkinsonicheskie#1.15. Леводопа и комбинированные препараты|Конспект 12, раздел 1.15]]
 → [[konspekty/farma/16-itogovoe-preparaty-cns#1.5. Противопаркинсонические средства|Конспект 16, раздел 1.5]]
 
 ## Общие и местные анестетики
