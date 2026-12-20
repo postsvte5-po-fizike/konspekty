@@ -85,6 +85,6 @@
   <text x="820" y="556" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">Кальцитонин</text>
   <text x="820" y="584" text-anchor="middle" font-size="15" fill="#1f2937">Ca²⁺ ↓</text>
 
-  <text x="500" y="640" text-anchor="middle" font-size="15" fill="#1f2937">Ca и фосфат — «качели»: при гиперкальциемии фосфат обычно снижен, при гипокальциемии — повышен</text>
-  <text x="500" y="664" text-anchor="middle" font-size="15" fill="#1f2937">(частая причина — ПТГ: он повышает Ca²⁺ и одновременно выводит фосфат с мочой).</text>
+  <text x="500" y="640" text-anchor="middle" font-size="15" fill="#1f2937">«Качели» Ca и фосфата типичны для нарушений ПТГ: он повышает Ca²⁺ и выводит фосфат с мочой.</text>
+  <text x="500" y="664" text-anchor="middle" font-size="15" fill="#1f2937">Но при дефиците витамина D снижаются оба: кальцитриол усиливает всасывание и Ca²⁺, и фосфата.</text>
 </svg>

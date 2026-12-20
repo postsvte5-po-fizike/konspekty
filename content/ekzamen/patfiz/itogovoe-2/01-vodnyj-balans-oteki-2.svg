@@ -51,7 +51,7 @@
 <line x1="240" y1="288" x2="240" y2="356" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
 <line x1="280" y1="288" x2="295" y2="350" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
 <text x="240" y="380" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d4ed8">фильтрация</text>
-<text x="240" y="400" text-anchor="middle" font-size="14" fill="#1d4ed8">38 − 23 = +15 (в столбике: 13)</text>
+<text x="240" y="400" text-anchor="middle" font-size="14" fill="#1d4ed8">38 − 23 = +15</text>
 
 <!-- reabsorption -->
 <line x1="675" y1="352" x2="690" y2="292" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
@@ -69,7 +69,7 @@
 
 <!-- daily balance -->
 <rect x="30" y="436" width="900" height="44" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
-<text x="480" y="464" text-anchor="middle" font-size="15" fill="#1f2937">За сутки: из крови в ткань фильтруется до <tspan font-weight="bold">20 л</tspan> → обратно всасывается <tspan font-weight="bold">17 л</tspan> → около <tspan font-weight="bold">3 л</tspan> возвращает лимфа</text>
+<text x="480" y="464" text-anchor="middle" font-size="15" fill="#1f2937">Учебная модель, за сутки: фильтруется до <tspan font-weight="bold">20 л</tspan> → обратно всасывается <tspan font-weight="bold">17 л</tspan> → около <tspan font-weight="bold">3 л</tspan> возвращает лимфа</text>
 
 <!-- failures -->
 <text x="30" y="510" font-size="16" font-weight="bold" fill="#1f2937">Отёк возникает, когда ломается одно из звеньев:</text>

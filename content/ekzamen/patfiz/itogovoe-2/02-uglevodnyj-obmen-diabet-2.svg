@@ -75,14 +75,14 @@
 <polygon points="880,212 885,203 895,203 900,212 895,221 885,221" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="890" y="217" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
 <line x1="722" y1="249" x2="748" y2="275" stroke="#dc2626" stroke-width="4"/><line x1="722" y1="275" x2="748" y2="249" stroke="#dc2626" stroke-width="4"/>
 <circle cx="855" cy="330" r="24" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/><rect x="843" y="319" width="8" height="22" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="859" y="319" width="8" height="22" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/>
-<text x="855" y="372.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">GLUT4 не</text>
-<text x="855" y="389.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">встраивается</text>
+<text x="855" y="372.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">мало GLUT4</text>
+<text x="855" y="389.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">в мембране</text>
 <text x="735" y="340.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">рецепторный /</text>
 <text x="735" y="357.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">пострецепторный</text>
 <text x="735" y="374.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">дефект</text>
 <text x="795" y="440.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Относительная</text>
 <text x="795" y="459.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">недостаточность:</text>
-<text x="795" y="478.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">инсулин есть, эффекта нет</text>
+<text x="795" y="478.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">инсулин есть, эффект снижен</text>
 <circle cx="330" cy="560" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="330" y="565" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
 <text x="350" y="565.0" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">— инсулин</text>
 <polygon points="470,560 475,551 485,551 490,560 485,569 475,569" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="480" y="565" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>

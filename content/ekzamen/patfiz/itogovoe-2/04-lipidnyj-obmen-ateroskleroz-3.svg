@@ -54,7 +54,7 @@
 <line x1="352.5" y1="50" x2="352.5" y2="525" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
 <line x1="567.5" y1="50" x2="567.5" y2="525" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
 <line x1="782.5" y1="50" x2="782.5" y2="525" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
-<text x="245.0" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">1. Повреждение эндотелия</text>
+<text x="245.0" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">1. Дисфункция эндотелия</text>
 <text x="460.0" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">2. Жировая полоска</text>
 <text x="675.0" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">3. Фиброзная бляшка</text>
 <text x="890.0" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">4. Осложнённая бляшка</text>
@@ -139,12 +139,12 @@
 <path d="M839,230 L843,224 L850,226 L852,233 L845,236 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1"/>
 <path d="M944,226 L948,220 L955,222 L957,229 L950,232 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1"/>
 <path d="M849,238 L853,232 L860,234 L862,241 L855,244 Z" fill="#9ca3af" stroke="#4b5563" stroke-width="1"/>
-<text x="150" y="405" font-size="14" fill="#1f2937" xml:space="preserve">• эндотелий повреждён,</text>
-<text x="150" y="426" font-size="14" fill="#1f2937" xml:space="preserve">  молекулы адгезии ↑</text>
+<text x="150" y="405" font-size="14" fill="#1f2937" xml:space="preserve">• эндотелий цел, но</text>
+<text x="150" y="426" font-size="14" fill="#1f2937" xml:space="preserve">  активирован: адгезия ↑</text>
 <text x="150" y="447" font-size="14" fill="#1f2937" xml:space="preserve">• моноциты прилипают</text>
 <text x="150" y="468" font-size="14" fill="#1f2937" xml:space="preserve">  и входят в интиму</text>
-<text x="150" y="489" font-size="14" fill="#1f2937" xml:space="preserve">• ЛПНП входят в интиму</text>
-<text x="150" y="510" font-size="14" fill="#1f2937" xml:space="preserve">  и окисляются</text>
+<text x="150" y="489" font-size="14" fill="#1f2937" xml:space="preserve">• ЛПНП задерживаются</text>
+<text x="150" y="510" font-size="14" fill="#1f2937" xml:space="preserve">  в интиме и окисляются</text>
 <text x="365" y="405" font-size="14" fill="#1f2937" xml:space="preserve">• макрофаги поглощают</text>
 <text x="365" y="426" font-size="14" fill="#1f2937" xml:space="preserve">  окисленные ЛПНП</text>
 <text x="365" y="447" font-size="14" fill="#1f2937" xml:space="preserve">  (скевенджер-рецепторы)</text>
@@ -157,9 +157,9 @@
 <text x="580" y="468" font-size="14" fill="#1f2937" xml:space="preserve">  кристаллы ХС</text>
 <text x="580" y="489" font-size="14" fill="#1f2937" xml:space="preserve">• сверху — фиброзная</text>
 <text x="580" y="510" font-size="14" fill="#1f2937" xml:space="preserve">  крышка; просвет сужен</text>
-<text x="795" y="405" font-size="14" fill="#1f2937" xml:space="preserve">• крышка тоньше 65 мкм</text>
-<text x="795" y="426" font-size="14" fill="#1f2937" xml:space="preserve">  → трещина, разрыв</text>
-<text x="795" y="447" font-size="14" fill="#1f2937" xml:space="preserve">• тромбоциты → тромб</text>
+<text x="795" y="405" font-size="14" fill="#1f2937" xml:space="preserve">• разрыв тонкой крышки</text>
+<text x="795" y="426" font-size="14" fill="#1f2937" xml:space="preserve">  (&lt; 65 мкм) или эрозия</text>
+<text x="795" y="447" font-size="14" fill="#1f2937" xml:space="preserve">  эндотелия → тромб</text>
 <text x="795" y="468" font-size="14" fill="#1f2937" xml:space="preserve">• кальциноз (серое),</text>
 <text x="795" y="489" font-size="14" fill="#1f2937" xml:space="preserve">  кровоизлияние (красное)</text>
 <text x="795" y="510" font-size="14" fill="#1f2937" xml:space="preserve">• инфаркт, инсульт</text>

@@ -21,7 +21,7 @@
 <text x="272" y="215" font-size="13" fill="#15803d">переносчик</text>
 <circle cx="245" cy="135" r="10" fill="#f97316" stroke="#9a3412"/>
 <text x="262" y="140" font-size="14" fill="#9a3412">АК</text>
-<text x="200" y="168" font-size="14" fill="#1f2937">Na⁺</text>
+<text x="234" y="168" font-size="13" text-anchor="end" fill="#1f2937">часто вместе с Na⁺</text>
 <line x1="245" y1="146" x2="245" y2="250" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/>
 <circle cx="245" cy="262" r="10" fill="#f97316" stroke="#9a3412"/>
 <line x1="245" y1="274" x2="245" y2="362" stroke="#374151" stroke-width="2.2" marker-end="url(#ar)"/>
