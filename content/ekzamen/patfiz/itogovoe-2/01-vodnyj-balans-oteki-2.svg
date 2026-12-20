@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fecaca"/>
+<stop offset="1" stop-color="#bfdbfe"/>
+</linearGradient>
+<marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker>
+<marker id="mp" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Обмен жидкости в капилляре по Старлингу</text>
+<text x="480" y="56" text-anchor="middle" font-size="14" fill="#4b5563">давления — в мм рт. ст., цифры — по материалу кафедры; красная стрелка выталкивает воду, фиолетовая — тянет обратно</text>
+
+<!-- interstitium -->
+<rect x="30" y="72" width="900" height="350" rx="12" fill="#fefce8" stroke="#a8a29e"/>
+<text x="50" y="96" font-size="14" fill="#57534e">Межклеточное пространство: давление ткани −6 (присасывает), онкотическое давление 5</text>
+
+<!-- capillary -->
+<rect x="110" y="205" width="740" height="76" rx="38" fill="url(#cap)" stroke="#374151" stroke-width="2.5"/>
+<text x="150" y="236" font-size="14" font-weight="bold" fill="#991b1b">артериальный конец</text>
+<text x="150" y="256" font-size="14" fill="#991b1b">давление крови 32</text>
+<text x="810" y="236" text-anchor="end" font-size="14" font-weight="bold" fill="#1e3a8a">венозный конец</text>
+<text x="810" y="256" text-anchor="end" font-size="14" fill="#1e3a8a">давление крови 8</text>
+<text x="480" y="236" text-anchor="middle" font-size="14" fill="#1f2937">белки плазмы (альбумин) не проходят стенку</text>
+<text x="480" y="256" text-anchor="middle" font-size="14" fill="#1f2937">онкотическое давление плазмы 28</text>
+<g fill="#7c3aed">
+<circle cx="350" cy="268" r="4"/><circle cx="390" cy="271" r="4"/><circle cx="430" cy="268" r="4"/><circle cx="470" cy="271" r="4"/><circle cx="510" cy="268" r="4"/><circle cx="550" cy="271" r="4"/><circle cx="590" cy="268" r="4"/>
+<circle cx="370" cy="218" r="4"/><circle cx="590" cy="218" r="4"/>
+</g>
+
+<!-- arterial end forces -->
+<line x1="230" y1="200" x2="230" y2="118" stroke="#dc2626" stroke-width="5" marker-end="url(#mr)"/>
+<text x="220" y="140" text-anchor="end" font-size="15" font-weight="bold" fill="#dc2626">ЭГД 38</text>
+<text x="220" y="158" text-anchor="end" font-size="13" fill="#dc2626">32 − (−6)</text>
+<line x1="270" y1="120" x2="270" y2="198" stroke="#7c3aed" stroke-width="5" marker-end="url(#mp)"/>
+<text x="282" y="140" font-size="15" font-weight="bold" fill="#7c3aed">ЭОВС 23</text>
+<text x="282" y="158" font-size="13" fill="#7c3aed">28 − 5</text>
+
+<!-- venous end forces -->
+<line x1="690" y1="200" x2="690" y2="168" stroke="#dc2626" stroke-width="5" marker-end="url(#mr)"/>
+<text x="680" y="176" text-anchor="end" font-size="15" font-weight="bold" fill="#dc2626">ЭГД 14</text>
+<text x="680" y="194" text-anchor="end" font-size="13" fill="#dc2626">8 − (−6)</text>
+<line x1="730" y1="120" x2="730" y2="198" stroke="#7c3aed" stroke-width="5" marker-end="url(#mp)"/>
+<text x="742" y="140" font-size="15" font-weight="bold" fill="#7c3aed">ЭОВС 23</text>
+<text x="742" y="158" font-size="13" fill="#7c3aed">28 − 5</text>
+
+<!-- filtration -->
+<line x1="200" y1="288" x2="185" y2="350" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="240" y1="288" x2="240" y2="356" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="280" y1="288" x2="295" y2="350" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+<text x="240" y="380" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d4ed8">фильтрация</text>
+<text x="240" y="400" text-anchor="middle" font-size="14" fill="#1d4ed8">38 − 23 = +15 (в столбике: 13)</text>
+
+<!-- reabsorption -->
+<line x1="675" y1="352" x2="690" y2="292" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="715" y1="358" x2="715" y2="292" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+<line x1="755" y1="352" x2="740" y2="292" stroke="#1d4ed8" stroke-width="4" marker-end="url(#mb)"/>
+<text x="715" y="380" text-anchor="middle" font-size="15" font-weight="bold" fill="#1d4ed8">резорбция</text>
+<text x="715" y="400" text-anchor="middle" font-size="14" fill="#1d4ed8">14 − 23 = −9</text>
+
+<!-- lymph capillary -->
+<path d="M420,330 Q420,312 440,312 L520,312 Q540,312 540,330 L540,345 L560,345 L560,365 L420,365 Z" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+<line x1="560" y1="355" x2="618" y2="355" stroke="#15803d" stroke-width="4" marker-end="url(#mg)"/>
+<text x="480" y="345" text-anchor="middle" font-size="13" fill="#14532d">лимфатический</text>
+<text x="480" y="360" text-anchor="middle" font-size="13" fill="#14532d">капилляр</text>
+<text x="490" y="400" text-anchor="middle" font-size="14" font-weight="bold" fill="#15803d">лимфа уносит остаток</text>
+
+<!-- daily balance -->
+<rect x="30" y="436" width="900" height="44" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="480" y="464" text-anchor="middle" font-size="15" fill="#1f2937">За сутки: из крови в ткань фильтруется до <tspan font-weight="bold">20 л</tspan> → обратно всасывается <tspan font-weight="bold">17 л</tspan> → около <tspan font-weight="bold">3 л</tspan> возвращает лимфа</text>
+
+<!-- failures -->
+<text x="30" y="510" font-size="16" font-weight="bold" fill="#1f2937">Отёк возникает, когда ломается одно из звеньев:</text>
+<g font-size="14" fill="#1f2937">
+<rect x="30" y="522" width="210" height="122" rx="8" fill="#fee2e2" stroke="#dc2626"/>
+<text x="45" y="546" font-weight="bold" font-size="15" fill="#991b1b">↑ ЭГД</text>
+<text x="45" y="570">венозный застой,</text>
+<text x="45" y="590">гиперволемия</text>
+<text x="45" y="614" fill="#4b5563">сердечный отёк</text>
+
+<rect x="260" y="522" width="210" height="122" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="275" y="546" font-weight="bold" font-size="15" fill="#5b21b6">↓ ЭОВС</text>
+<text x="275" y="570">мало белка в плазме</text>
+<text x="275" y="590">(гипопротеинемия)</text>
+<text x="275" y="614" fill="#4b5563">нефротический,</text>
+<text x="275" y="632" fill="#4b5563">печёночный отёк</text>
+
+<rect x="490" y="522" width="210" height="122" rx="8" fill="#ffedd5" stroke="#ea580c"/>
+<text x="505" y="546" font-weight="bold" font-size="15" fill="#9a3412">↑ проницаемость</text>
+<text x="505" y="570">белок уходит в ткань</text>
+<text x="505" y="590">и тянет воду за собой</text>
+<text x="505" y="614" fill="#4b5563">воспаление, аллергия,</text>
+<text x="505" y="632" fill="#4b5563">токсины</text>
+
+<rect x="720" y="522" width="210" height="122" rx="8" fill="#dcfce7" stroke="#15803d"/>
+<text x="735" y="546" font-weight="bold" font-size="15" fill="#14532d">Блок лимфооттока</text>
+<text x="735" y="570">жидкость и белок</text>
+<text x="735" y="590">не уносятся из ткани</text>
+<text x="735" y="614" fill="#4b5563">лимфедема,</text>
+<text x="735" y="632" fill="#4b5563">«слоновость»</text>
+</g>
+</svg>

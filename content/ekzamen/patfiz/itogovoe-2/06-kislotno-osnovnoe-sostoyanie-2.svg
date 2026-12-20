@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a16207"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- заголовки колонок -->
+  <text x="148" y="34" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">ПРОСВЕТ КАНАЛЬЦА (моча)</text>
+  <text x="490" y="34" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">КЛЕТКА КАНАЛЬЦА</text>
+  <text x="842" y="34" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">КРОВЬ (капилляр)</text>
+
+  <!-- зоны -->
+  <rect x="15" y="50" width="265" height="510" rx="10" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+  <rect x="290" y="50" width="400" height="510" rx="16" fill="#fdf2f8" stroke="#9d174d" stroke-width="3"/>
+  <rect x="700" y="50" width="285" height="510" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+
+  <!-- генератор H+ и HCO3- -->
+  <rect x="360" y="262" width="280" height="76" rx="10" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+  <text x="500" y="291" font-size="15" fill="#1f2937" text-anchor="middle">CO₂ + H₂O → H₂CO₃ (КА)</text>
+  <text x="500" y="321" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">H₂CO₃ → H⁺ + HCO₃⁻</text>
+
+  <!-- шина H+ -->
+  <line x1="360" y1="300" x2="332" y2="300" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="332" y1="120" x2="332" y2="430" stroke="#b91c1c" stroke-width="3"/>
+  <line x1="332" y1="120" x2="262" y2="120" stroke="#b91c1c" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="332" y1="262" x2="262" y2="262" stroke="#b91c1c" stroke-width="3" marker-end="url(#ar)"/>
+  <line x1="332" y1="430" x2="262" y2="430" stroke="#b91c1c" stroke-width="3" marker-end="url(#ar)"/>
+  <circle cx="290" cy="120" r="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="290" cy="262" r="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="290" cy="430" r="8" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+  <text x="304" y="112" font-size="14" font-weight="bold" fill="#b91c1c">H⁺</text>
+  <text x="304" y="254" font-size="14" font-weight="bold" fill="#b91c1c">H⁺</text>
+  <text x="304" y="422" font-size="14" font-weight="bold" fill="#b91c1c">H⁺</text>
+
+  <!-- Na+ внутрь клетки -->
+  <line x1="250" y1="152" x2="322" y2="152" stroke="#a16207" stroke-width="2" marker-end="url(#ao)"/>
+  <text x="296" y="172" font-size="13" font-weight="bold" fill="#a16207">Na⁺</text>
+  <line x1="250" y1="294" x2="322" y2="294" stroke="#a16207" stroke-width="2" marker-end="url(#ao)"/>
+  <text x="296" y="314" font-size="13" font-weight="bold" fill="#a16207">Na⁺</text>
+
+  <!-- А. реабсорбция бикарбоната -->
+  <text x="28" y="82" font-size="15" font-weight="bold" fill="#1f2937">А. Реабсорбция HCO₃⁻</text>
+  <text x="28" y="114" font-size="15" fill="#1f2937">HCO₃⁻ + H⁺ → H₂CO₃</text>
+  <text x="28" y="140" font-size="15" fill="#1f2937">H₂CO₃ → CO₂ + H₂O</text>
+  <text x="28" y="164" font-size="13" fill="#4b5563">проксимальный каналец</text>
+  <polyline points="212,128 212,62 470,62 470,258" fill="none" stroke="#374151" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ad)"/>
+  <text x="480" y="96" font-size="13" fill="#374151">CO₂ диффундирует</text>
+  <text x="480" y="114" font-size="13" fill="#374151">обратно в клетку</text>
+
+  <!-- Б. ацидогенез -->
+  <text x="28" y="230" font-size="15" font-weight="bold" fill="#1f2937">Б. Ацидогенез</text>
+  <text x="28" y="258" font-size="15" fill="#1f2937">Na₂HPO₄ + H⁺ →</text>
+  <text x="28" y="284" font-size="15" fill="#1f2937">NaH₂PO₄ + Na⁺</text>
+  <text x="28" y="310" font-size="13" fill="#4b5563">титруемые кислоты мочи</text>
+  <text x="28" y="330" font-size="13" fill="#4b5563">(дистальный отдел, собир. трубочки)</text>
+
+  <!-- В. аммониогенез -->
+  <text x="28" y="398" font-size="15" font-weight="bold" fill="#1f2937">В. Аммониогенез</text>
+  <text x="28" y="436" font-size="15" fill="#1f2937">NH₃ + H⁺ → NH₄⁺</text>
+  <text x="28" y="462" font-size="15" fill="#1f2937">NH₄⁺ + Cl⁻ → NH₄Cl</text>
+  <text x="28" y="508" font-size="13" fill="#4b5563">выводится с мочой</text>
+  <rect x="380" y="455" width="240" height="58" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="500" y="480" font-size="15" font-weight="bold" fill="#1d4ed8" text-anchor="middle">Глутамин → NH₃</text>
+  <text x="500" y="501" font-size="13" fill="#1f2937" text-anchor="middle">(глутаминаза)</text>
+  <line x1="380" y1="486" x2="230" y2="486" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#ab)"/>
+  <text x="330" y="478" font-size="14" font-weight="bold" fill="#1d4ed8">NH₃</text>
+
+  <!-- выход HCO3- в кровь -->
+  <line x1="640" y1="300" x2="790" y2="300" stroke="#374151" stroke-width="3" marker-end="url(#ad)"/>
+  <circle cx="690" cy="300" r="8" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+  <text x="800" y="306" font-size="16" font-weight="bold" fill="#1f2937">HCO₃⁻ + Na⁺</text>
+  <text x="716" y="346" font-size="14" fill="#1f2937">А — возврат профильтрованного</text>
+  <text x="716" y="368" font-size="14" fill="#1f2937">бикарбоната;</text>
+  <text x="716" y="392" font-size="14" fill="#1f2937">Б и В — образование нового</text>
+  <text x="716" y="414" font-size="14" fill="#1f2937">бикарбоната</text>
+  <text x="716" y="446" font-size="14" font-weight="bold" fill="#b91c1c">→ восполнение</text>
+  <text x="716" y="468" font-size="14" font-weight="bold" fill="#b91c1c">бикарбонатного буфера крови</text>
+
+  <text x="500" y="592" font-size="14" fill="#374151" text-anchor="middle">КА — карбоангидраза. Каждый H⁺, выведенный с титруемыми кислотами или NH₄⁺, даёт крови один новый HCO₃⁻.</text>
+</svg>

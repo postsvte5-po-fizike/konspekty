@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+<marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+<marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="aGr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+<marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b91c1c"/></marker>
+</defs>
+<text x="480" y="32.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f2937">Инсулин и клетка-мишень (мышца, жировая ткань): что ломается при СД</text>
+<rect x="20" y="50" width="290" height="470" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="165" y="78.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#15803d">НОРМА</text>
+<rect x="28" y="92" width="274" height="150" rx="8" fill="#fef2f2" stroke="none" stroke-width="0"/>
+<text x="40" y="112.0" font-size="13.5" font-weight="normal" text-anchor="start" fill="#6b7280">кровь</text>
+<rect x="28" y="243" width="274" height="14" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<text x="294" y="280.0" font-size="13.5" font-weight="normal" text-anchor="end" fill="#6b7280">клетка</text>
+<rect x="91" y="212" width="10" height="80" rx="4" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/><rect x="109" y="212" width="10" height="80" rx="4" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/>
+<text x="105" y="312.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">рецептор</text>
+<circle cx="105" cy="198" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="105" y="203" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
+<polygon points="185,130 190,121 200,121 205,130 200,139 190,139" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="195" y="135" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="250,150 255,141 265,141 270,150 265,159 255,159" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="260" y="155" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<rect x="209" y="236" width="11" height="42" rx="3" fill="#fdba74" stroke="#9a3412" stroke-width="2"/><rect x="230" y="236" width="11" height="42" rx="3" fill="#fdba74" stroke="#9a3412" stroke-width="2"/>
+<text x="225" y="222.0" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#9a3412">GLUT4</text>
+<line x1="225" y1="165" x2="225" y2="210" stroke="#c2410c" stroke-width="2.5" marker-end="url(#aO)"/>
+<line x1="225" y1="280" x2="225" y2="372" stroke="#c2410c" stroke-width="2.5" marker-end="url(#aO)"/>
+<polygon points="215,392 220,383 230,383 235,392 230,401 220,401" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="225" y="397" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<line x1="105" y1="320" x2="105" y2="342" stroke="#3730a3" stroke-width="2.5" marker-end="url(#aG)"/>
+<text x="105" y="362.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">сигнал:</text>
+<text x="105" y="379.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">IRS → PI3K</text>
+<line x1="150" y1="362" x2="201" y2="286" stroke="#3730a3" stroke-width="2.5" marker-end="url(#aG)"/>
+<text x="165" y="440.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">GLUT4 встроен в мембрану</text>
+<text x="165" y="459.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">глюкоза входит → гликоген,</text>
+<text x="165" y="478.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">энергия</text>
+<rect x="335" y="50" width="290" height="470" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="480" y="78.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#b91c1c">СД 1 типа (ИЗСД)</text>
+<rect x="343" y="92" width="274" height="150" rx="8" fill="#fef2f2" stroke="none" stroke-width="0"/>
+<text x="355" y="112.0" font-size="13.5" font-weight="normal" text-anchor="start" fill="#6b7280">кровь</text>
+<rect x="343" y="243" width="274" height="14" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<text x="609" y="280.0" font-size="13.5" font-weight="normal" text-anchor="end" fill="#6b7280">клетка</text>
+<rect x="406" y="212" width="10" height="80" rx="4" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/><rect x="424" y="212" width="10" height="80" rx="4" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/>
+<text x="420" y="312.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">рецептор</text>
+<text x="420" y="138.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">β-клетки</text>
+<text x="420" y="156.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">разрушены:</text>
+<text x="420" y="174.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">инсулина нет</text>
+<polygon points="490,120 495,111 505,111 510,120 505,129 495,129" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="500" y="125" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="540,118 545,109 555,109 560,118 555,127 545,127" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="550" y="123" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="587,130 592,121 602,121 607,130 602,139 592,139" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="597" y="135" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="505,170 510,161 520,161 525,170 520,179 510,179" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="515" y="175" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="560,180 565,171 575,171 580,180 575,189 565,189" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="570" y="185" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="585,215 590,206 600,206 605,215 600,224 590,224" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="595" y="220" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="475,212 480,203 490,203 495,212 490,221 480,221" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="485" y="217" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<circle cx="540" cy="330" r="24" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/><rect x="528" y="319" width="8" height="22" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="544" y="319" width="8" height="22" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/>
+<text x="540" y="372.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">GLUT4 остался</text>
+<text x="540" y="389.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">в пузырьках</text>
+<line x1="409" y1="184" x2="431" y2="206" stroke="#dc2626" stroke-width="4"/><line x1="409" y1="206" x2="431" y2="184" stroke="#dc2626" stroke-width="4"/>
+<text x="480" y="440.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Абсолютная</text>
+<text x="480" y="459.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">недостаточность инсулина</text>
+<text x="480" y="478.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">глюкоза остаётся в крови</text>
+<rect x="650" y="50" width="290" height="470" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="795" y="78.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45309">СД 2 типа (ИНСД)</text>
+<rect x="658" y="92" width="274" height="150" rx="8" fill="#fef2f2" stroke="none" stroke-width="0"/>
+<text x="670" y="112.0" font-size="13.5" font-weight="normal" text-anchor="start" fill="#6b7280">кровь</text>
+<rect x="658" y="243" width="274" height="14" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<text x="924" y="280.0" font-size="13.5" font-weight="normal" text-anchor="end" fill="#6b7280">клетка</text>
+<rect x="721" y="212" width="10" height="80" rx="4" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/><rect x="739" y="212" width="10" height="80" rx="4" fill="#a5b4fc" stroke="#3730a3" stroke-width="2"/>
+<text x="735" y="312.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">рецептор</text>
+<circle cx="705" cy="130" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="705" y="135" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
+<circle cx="755" cy="120" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="755" y="125" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
+<circle cx="735" cy="165" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="735" y="170" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
+<circle cx="735" cy="198" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="735" y="203" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
+<polygon points="820,118 825,109 835,109 840,118 835,127 825,127" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="830" y="123" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="875,125 880,116 890,116 895,125 890,134 880,134" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="885" y="130" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="905,170 910,161 920,161 925,170 920,179 910,179" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="915" y="175" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="830,175 835,166 845,166 850,175 845,184 835,184" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="840" y="180" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<polygon points="880,212 885,203 895,203 900,212 895,221 885,221" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="890" y="217" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<line x1="722" y1="249" x2="748" y2="275" stroke="#dc2626" stroke-width="4"/><line x1="722" y1="275" x2="748" y2="249" stroke="#dc2626" stroke-width="4"/>
+<circle cx="855" cy="330" r="24" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/><rect x="843" y="319" width="8" height="22" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="859" y="319" width="8" height="22" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/>
+<text x="855" y="372.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">GLUT4 не</text>
+<text x="855" y="389.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">встраивается</text>
+<text x="735" y="340.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">рецепторный /</text>
+<text x="735" y="357.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">пострецепторный</text>
+<text x="735" y="374.0" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#1f2937">дефект</text>
+<text x="795" y="440.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">Относительная</text>
+<text x="795" y="459.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1f2937">недостаточность:</text>
+<text x="795" y="478.0" font-size="14" font-weight="normal" text-anchor="middle" fill="#1f2937">инсулин есть, эффекта нет</text>
+<circle cx="330" cy="560" r="11" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/><text x="330" y="565" font-size="13" font-weight="bold" text-anchor="middle" fill="#14532d">И</text>
+<text x="350" y="565.0" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">— инсулин</text>
+<polygon points="470,560 475,551 485,551 490,560 485,569 475,569" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/><text x="480" y="565" font-size="13" font-weight="bold" text-anchor="middle" fill="#7c2d12">Г</text>
+<text x="500" y="565.0" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">— глюкоза</text>
+<rect x="620" y="546" width="9" height="28" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/><rect x="633" y="546" width="9" height="28" rx="2" fill="#fdba74" stroke="#9a3412" stroke-width="1.5"/>
+<text x="652" y="565.0" font-size="14" font-weight="normal" text-anchor="start" fill="#1f2937">— переносчик GLUT4</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<text x="500" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Метастатический каскад: этапы и пути</text>
+<text x="105" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">1. Отрыв клетки</text>
+<text x="105" y="80" text-anchor="middle" font-size="14" fill="#1f2937">↓ адгезии (Е-кадгерин)</text>
+<text x="252" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">2. Инвазия БМ</text>
+<text x="252" y="80" text-anchor="middle" font-size="14" fill="#1f2937">протеазы (ММП)</text>
+<text x="440" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">3. Интравазация</text>
+<text x="440" y="80" text-anchor="middle" font-size="14" fill="#1f2937">вход в сосуд</text>
+<text x="720" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">5. Экстравазация</text>
+<text x="720" y="80" text-anchor="middle" font-size="14" fill="#1f2937">адгезия к эндотелию</text>
+<text x="905" y="62" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">6. Колонизация</text>
+<text x="905" y="80" text-anchor="middle" font-size="14" fill="#1f2937">метастаз, ангиогенез</text>
+<rect x="275" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="289" cy="158" r="5" fill="#9d174d"/>
+<rect x="303" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="317" cy="158" r="5" fill="#9d174d"/>
+<rect x="331" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="345" cy="158" r="5" fill="#9d174d"/>
+<rect x="359" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="373" cy="158" r="5" fill="#9d174d"/>
+<rect x="387" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="401" cy="158" r="5" fill="#9d174d"/>
+<rect x="415" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="429" cy="158" r="5" fill="#9d174d"/>
+<rect x="443" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="457" cy="158" r="5" fill="#9d174d"/>
+<rect x="471" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="485" cy="158" r="5" fill="#9d174d"/>
+<rect x="499" y="132" width="28" height="38" rx="3" fill="#fce7f3" stroke="#9d174d" stroke-width="1.4"/>
+<circle cx="513" cy="158" r="5" fill="#9d174d"/>
+<text x="400" y="124" text-anchor="middle" font-size="13" font-style="italic" fill="#6b7280">эпителий</text>
+<circle cx="60" cy="152" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="84" cy="152" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="108" cy="152" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="132" cy="152" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="156" cy="152" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="180" cy="152" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="72" cy="130" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="96" cy="130" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="120" cy="130" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="144" cy="130" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="168" cy="130" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="84" cy="108" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="108" cy="108" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="132" cy="108" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="156" cy="108" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<text x="120" y="192" text-anchor="middle" font-size="13" fill="#1f2937">первичная опухоль</text>
+<circle cx="214" cy="140" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<line x1="30" y1="170" x2="230" y2="170" stroke="#374151" stroke-width="4"/>
+<line x1="262" y1="170" x2="530" y2="170" stroke="#374151" stroke-width="4"/>
+<text x="470" y="190" text-anchor="middle" font-size="13" fill="#374151">базальная мембрана</text>
+<circle cx="246" cy="172" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<text x="440" y="240" text-anchor="middle" font-size="13" font-style="italic" fill="#6b7280">строма</text>
+<circle cx="330" cy="238" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<path d="M224,150 Q240,158 244,160" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+<path d="M256,184 Q290,215 318,232" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+<path d="M342,246 Q400,270 432,292" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+<rect x="380" y="300" width="605" height="60" fill="#fee2e2"/>
+<line x1="380" y1="300" x2="985" y2="300" stroke="#dc2626" stroke-width="3"/>
+<line x1="380" y1="360" x2="985" y2="360" stroke="#dc2626" stroke-width="3"/>
+<text x="390" y="348" font-size="13" fill="#991b1b">кровоток →</text>
+<circle cx="445" cy="300" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="575" cy="330" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="560" cy="324" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="563" cy="339" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="575" cy="345" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="588" cy="340" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="590" cy="325" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="578" cy="315" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="569" cy="316" r="4" fill="#f59e0b" stroke="#b45309" stroke-width="0.8"/>
+<circle cx="665" cy="330" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="0.55"/>
+<circle cx="693" cy="330" r="12" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+<text x="693" y="335" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">NK</text>
+<text x="665" y="336" text-anchor="middle" font-size="16" font-weight="bold" fill="#ffffff">✕</text>
+<text x="625" y="384" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2937">4. В кровотоке</text>
+<text x="625" y="402" text-anchor="middle" font-size="14" fill="#1f2937">часть клеток гибнет (NK),</text>
+<text x="625" y="420" text-anchor="middle" font-size="14" fill="#1f2937">часть укрыта «плащом» из</text>
+<text x="625" y="438" text-anchor="middle" font-size="14" fill="#1f2937">тромбоцитов и фибрина</text>
+<circle cx="720" cy="300" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<path d="M720,286 L720,258" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+<circle cx="720" cy="244" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="890" cy="190" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="914" cy="190" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="878" cy="212" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="902" cy="212" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="926" cy="212" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="890" cy="234" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="914" cy="234" r="11" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<path d="M850,300 C850,270 860,250 872,236" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M950,300 C950,270 942,250 932,236" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<path d="M900,300 L900,250" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text x="905" y="160" text-anchor="middle" font-size="13" fill="#374151">вторичный узел</text>
+<path d="M160,200 L160,458 L184,458 L184,200 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<path d="M240,182 Q205,190 186,206" fill="none" stroke="#374151" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+<circle cx="172" cy="315" r="9" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<text x="150" y="320" text-anchor="end" font-size="13" fill="#15803d">лимфатический</text>
+<text x="150" y="337" text-anchor="end" font-size="13" fill="#15803d">сосуд</text>
+<ellipse cx="172" cy="490" rx="62" ry="34" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="160" cy="490" r="9" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<circle cx="180" cy="484" r="9" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5" opacity="1.0"/>
+<text x="250" y="478" text-anchor="start" font-size="14" font-weight="bold" fill="#1f2937">Лимфогенный путь:</text>
+<text x="250" y="496" text-anchor="start" font-size="14" fill="#1f2937">регионарный лимфоузел</text>
+<text x="250" y="514" text-anchor="start" font-size="14" fill="#1f2937">(чаще карциномы)</text>
+<line x1="30" y1="548" x2="970" y2="548" stroke="#e5e7eb" stroke-width="2"/>
+<text x="30" y="575" font-size="14" fill="#1f2937"><tspan fill="#dc2626" font-weight="bold">Гематогенный</tspan> путь — чаще саркомы; <tspan fill="#15803d" font-weight="bold">лимфогенный</tspan> — чаще карциномы; нередко оба (гемато-лимфогенный).</text>
+<text x="30" y="598" font-size="14" fill="#1f2937"><tspan font-weight="bold">Имплантационный (контактный)</tspan> и <tspan font-weight="bold">полостной</tspan> — по серозным оболочкам и с жидкостью полостей (на схеме нет).</text>
+</svg>

@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" width="1000" height="800" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Шесть форм нарушений водного баланса (дисгидрий)</text>
+<text x="500" y="58" text-anchor="middle" font-size="14" fill="#4b5563">голубое поле — внеклеточная жидкость, круг — клетка, точки — Na⁺ (осмоляльность), пунктир — как было в норме</text>
+<rect x="154" y="72" width="417" height="32" rx="6" fill="#fef3c7" stroke="#9ca3af"/>
+<text x="362.5" y="94" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">ГИПОГИДРАТАЦИЯ (воды меньше)</text>
+<rect x="579" y="72" width="417" height="32" rx="6" fill="#dbeafe" stroke="#9ca3af"/>
+<text x="787.5" y="94" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">ГИПЕРГИДРАТАЦИЯ (воды больше)</text>
+<rect x="6" y="114" width="138" height="197" rx="8" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="75.0" y="190" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">Изо-</text>
+<text x="75.0" y="212" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">осмолярная</text>
+<text x="75.0" y="238" text-anchor="middle" font-size="13" fill="#4b5563">осмоляльность</text>
+<text x="75.0" y="256" text-anchor="middle" font-size="13" fill="#4b5563">в норме</text>
+<rect x="154" y="114" width="417" height="197" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="177.0" y="147.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="194.0" y="160.5" width="136" height="104" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="177.0" y="147.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="262" cy="212.5" r="30" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="262" cy="212.5" r="30" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="280.1" cy="174.9" r="3.5" fill="#1e3a8a"/>
+<circle cx="209.0" cy="213.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="210.4" cy="176.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="216.9" cy="188.1" r="3.5" fill="#1e3a8a"/>
+<circle cx="277.3" cy="251.9" r="3.5" fill="#1e3a8a"/>
+<circle cx="319.2" cy="172.6" r="3.5" fill="#1e3a8a"/>
+<circle cx="305.0" cy="194.0" r="3.5" fill="#1e3a8a"/>
+<text x="378" y="180" font-size="15" font-weight="bold" fill="#1f2937">Внеклеточный объём ↓</text>
+<text x="378" y="204" font-size="15" fill="#1f2937">Клетки не меняются</text>
+<text x="378" y="228" font-size="15" fill="#1f2937">Итог: гиповолемия,</text>
+<text x="378" y="252" font-size="15" fill="#1f2937">↓ АД, шок</text>
+<rect x="579" y="114" width="417" height="197" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="602.0" y="147.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="588.0" y="132.5" width="198" height="160" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="602.0" y="147.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="687" cy="212.5" r="30" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="687" cy="212.5" r="30" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="622.3" cy="157.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="652.1" cy="258.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="628.9" cy="224.3" r="3.5" fill="#1e3a8a"/>
+<circle cx="695.7" cy="149.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="606.8" cy="170.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="740.6" cy="241.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="691.6" cy="266.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="728.8" cy="182.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="774.4" cy="157.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="672.1" cy="249.5" r="3.5" fill="#1e3a8a"/>
+<text x="803" y="180" font-size="15" font-weight="bold" fill="#1f2937">Внеклеточный объём ↑</text>
+<text x="803" y="204" font-size="15" fill="#1f2937">Клетки не меняются</text>
+<text x="803" y="228" font-size="15" fill="#1f2937">Итог: отёки, ↑ ОЦК,</text>
+<text x="803" y="252" font-size="15" fill="#1f2937">↑ АД</text>
+<rect x="6" y="319" width="138" height="197" rx="8" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="75.0" y="395" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">Гипер-</text>
+<text x="75.0" y="417" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">осмолярная</text>
+<text x="75.0" y="443" text-anchor="middle" font-size="13" fill="#4b5563">Na⁺ ↑,</text>
+<text x="75.0" y="461" text-anchor="middle" font-size="13" fill="#4b5563">осмоляльность ↑</text>
+<rect x="154" y="319" width="417" height="197" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="177.0" y="352.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="189.0" y="361.5" width="146" height="112" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="177.0" y="352.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="262" cy="417.5" r="20" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="262" cy="417.5" r="30" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="216.8" cy="416.4" r="3.5" fill="#1e3a8a"/>
+<circle cx="202.1" cy="433.6" r="3.5" fill="#1e3a8a"/>
+<circle cx="310.8" cy="399.6" r="3.5" fill="#1e3a8a"/>
+<circle cx="306.2" cy="460.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="281.1" cy="464.8" r="3.5" fill="#1e3a8a"/>
+<circle cx="199.9" cy="413.8" r="3.5" fill="#1e3a8a"/>
+<circle cx="218.8" cy="380.7" r="3.5" fill="#1e3a8a"/>
+<circle cx="213.8" cy="393.3" r="3.5" fill="#1e3a8a"/>
+<circle cx="321.5" cy="384.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="320.9" cy="435.8" r="3.5" fill="#1e3a8a"/>
+<circle cx="284.9" cy="374.7" r="3.5" fill="#1e3a8a"/>
+<circle cx="310.7" cy="446.1" r="3.5" fill="#1e3a8a"/>
+<circle cx="205.1" cy="376.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="241.2" cy="374.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="200.3" cy="453.4" r="3.5" fill="#1e3a8a"/>
+<circle cx="304.8" cy="385.0" r="3.5" fill="#1e3a8a"/>
+<line x1="284.0" y1="417.5" x2="302.0" y2="417.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="262.0" y1="439.5" x2="262.0" y2="457.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="240.0" y1="417.5" x2="222.0" y2="417.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="262.0" y1="395.5" x2="262.0" y2="377.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<text x="378" y="385" font-size="15" font-weight="bold" fill="#1f2937">Вода выходит из клеток</text>
+<text x="378" y="409" font-size="15" fill="#1f2937">Клетки сморщены</text>
+<text x="378" y="433" font-size="15" fill="#1f2937">Итог: мучительная</text>
+<text x="378" y="457" font-size="15" fill="#1f2937">жажда, лихорадка, ЦНС</text>
+<rect x="579" y="319" width="417" height="197" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="602.0" y="352.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="583.0" y="332.5" width="208" height="170" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="602.0" y="352.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="687" cy="417.5" r="20" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="687" cy="417.5" r="30" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="595.4" cy="487.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="692.4" cy="363.1" r="3.5" fill="#1e3a8a"/>
+<circle cx="695.3" cy="344.7" r="3.5" fill="#1e3a8a"/>
+<circle cx="692.4" cy="491.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="756.8" cy="447.7" r="3.5" fill="#1e3a8a"/>
+<circle cx="641.1" cy="397.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="623.1" cy="459.4" r="3.5" fill="#1e3a8a"/>
+<circle cx="693.3" cy="460.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="654.3" cy="374.8" r="3.5" fill="#1e3a8a"/>
+<circle cx="746.8" cy="492.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="754.7" cy="464.6" r="3.5" fill="#1e3a8a"/>
+<circle cx="634.5" cy="420.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="659.3" cy="345.0" r="3.5" fill="#1e3a8a"/>
+<circle cx="596.4" cy="383.5" r="3.5" fill="#1e3a8a"/>
+<circle cx="640.8" cy="447.1" r="3.5" fill="#1e3a8a"/>
+<circle cx="774.7" cy="409.4" r="3.5" fill="#1e3a8a"/>
+<circle cx="770.9" cy="492.7" r="3.5" fill="#1e3a8a"/>
+<circle cx="633.3" cy="375.4" r="3.5" fill="#1e3a8a"/>
+<circle cx="710.8" cy="479.1" r="3.5" fill="#1e3a8a"/>
+<circle cx="752.4" cy="414.3" r="3.5" fill="#1e3a8a"/>
+<circle cx="716.4" cy="463.6" r="3.5" fill="#1e3a8a"/>
+<circle cx="607.3" cy="442.2" r="3.5" fill="#1e3a8a"/>
+<line x1="709.0" y1="417.5" x2="727.0" y2="417.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="687.0" y1="439.5" x2="687.0" y2="457.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="665.0" y1="417.5" x2="647.0" y2="417.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="687.0" y1="395.5" x2="687.0" y2="377.5" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<text x="803" y="385" font-size="15" font-weight="bold" fill="#1f2937">Вода выходит из клеток</text>
+<text x="803" y="409" font-size="15" fill="#1f2937">Отёки + сморщенные</text>
+<text x="803" y="433" font-size="15" fill="#1f2937">клетки. Итог: отёки</text>
+<text x="803" y="457" font-size="15" fill="#1f2937">и сильная жажда</text>
+<rect x="6" y="524" width="138" height="197" rx="8" fill="#f3f4f6" stroke="#9ca3af"/>
+<text x="75.0" y="600" text-anchor="middle" font-size="18" font-weight="bold" fill="#1f2937">Гипо-</text>
+<text x="75.0" y="622" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937">осмолярная</text>
+<text x="75.0" y="648" text-anchor="middle" font-size="13" fill="#4b5563">Na⁺ ↓,</text>
+<text x="75.0" y="666" text-anchor="middle" font-size="13" fill="#4b5563">осмоляльность ↓</text>
+<rect x="154" y="524" width="417" height="197" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="177.0" y="557.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="199.0" y="572.5" width="126" height="100" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="177.0" y="557.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="262" cy="622.5" r="38" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="262" cy="622.5" r="30" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="307.1" cy="646.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="313.9" cy="613.8" r="3.5" fill="#1e3a8a"/>
+<circle cx="221.0" cy="593.2" r="3.5" fill="#1e3a8a"/>
+<line x1="302.3" y1="662.8" x2="290.3" y2="650.8" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="221.7" y1="662.8" x2="233.7" y2="650.8" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="221.7" y1="582.2" x2="233.7" y2="594.2" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="302.3" y1="582.2" x2="290.3" y2="594.2" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<text x="378" y="590" font-size="15" font-weight="bold" fill="#1f2937">Вода входит в клетки</text>
+<text x="378" y="614" font-size="15" fill="#1f2937">ОЦК ↓ сильнее всего</text>
+<text x="378" y="638" font-size="15" fill="#1f2937">Итог: жажды нет,</text>
+<text x="378" y="662" font-size="15" fill="#1f2937">коллапс, судороги</text>
+<rect x="579" y="524" width="417" height="197" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="602.0" y="557.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="593.0" y="546.5" width="188" height="152" rx="10" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="602.0" y="557.5" width="170" height="130" rx="10" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="687" cy="622.5" r="38" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<circle cx="687" cy="622.5" r="30" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="756.6" cy="664.2" r="3.5" fill="#1e3a8a"/>
+<circle cx="626.1" cy="666.9" r="3.5" fill="#1e3a8a"/>
+<circle cx="769.6" cy="643.9" r="3.5" fill="#1e3a8a"/>
+<circle cx="623.5" cy="556.4" r="3.5" fill="#1e3a8a"/>
+<line x1="727.3" y1="662.8" x2="715.3" y2="650.8" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="646.7" y1="662.8" x2="658.7" y2="650.8" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="646.7" y1="582.2" x2="658.7" y2="594.2" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="727.3" y1="582.2" x2="715.3" y2="594.2" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<text x="803" y="590" font-size="15" font-weight="bold" fill="#1f2937">Вода входит в клетки</text>
+<text x="803" y="614" font-size="15" fill="#1f2937">Набухание клеток мозга</text>
+<text x="803" y="638" font-size="15" fill="#1f2937">Итог: «водное</text>
+<text x="803" y="662" font-size="15" fill="#1f2937">отравление», судороги</text>
+<rect x="20" y="741" width="960" height="52" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+<rect x="36" y="753" width="34" height="22" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="78" y="770" font-size="14" fill="#1f2937">внеклеточная жидкость</text>
+<circle cx="262" cy="764" r="12" fill="#fde7c7" stroke="#b45309" stroke-width="2"/>
+<text x="282" y="770" font-size="14" fill="#1f2937">клетка</text>
+<circle cx="358" cy="764" r="4" fill="#1e3a8a"/><circle cx="372" cy="764" r="4" fill="#1e3a8a"/>
+<text x="386" y="770" font-size="14" fill="#1f2937">Na⁺: гуще — выше осмоляльность</text>
+<line x1="630" y1="764" x2="668" y2="764" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ar)"/>
+<text x="676" y="770" font-size="14" fill="#1f2937">ток воды</text>
+<rect x="770" y="753" width="34" height="22" rx="4" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="812" y="770" font-size="14" fill="#1f2937">норма</text>
+</svg>

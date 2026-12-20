@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arB" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L14,7 L0,14 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arR" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L14,7 L0,14 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arG" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L14,7 L0,14 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="480" y="32" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">Калий: внутри клетки, натрий: снаружи. Куда сдвигается K⁺</text>
+
+  <!-- внеклеточная жидкость -->
+  <text x="480" y="62" text-anchor="middle" font-size="15" fill="#374151">Внеклеточная жидкость (плазма): Na⁺ 135–150, K⁺ 3,5–5,0 ммоль/л</text>
+
+  <!-- клетка -->
+  <ellipse cx="480" cy="320" rx="170" ry="170" fill="#fef3c7" stroke="#92400e" stroke-width="4"/>
+  <text x="480" y="300" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Клетка</text>
+  <text x="480" y="328" text-anchor="middle" font-size="16" fill="#1f2937">K⁺ ≈ 150 ммоль/л</text>
+  <text x="480" y="352" text-anchor="middle" font-size="16" fill="#1f2937">Na⁺ ≈ 10 ммоль/л</text>
+  <text x="480" y="386" text-anchor="middle" font-size="14" fill="#4b5563">здесь ~90% всего K⁺</text>
+  <text x="480" y="406" text-anchor="middle" font-size="14" fill="#4b5563">организма</text>
+
+  <!-- насос на мембране сверху -->
+  <circle cx="480" cy="150" r="26" fill="#d1d5db" stroke="#374151" stroke-width="3"/>
+  <text x="480" y="155" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">АТФ</text>
+  <line x1="462" y1="130" x2="440" y2="92" stroke="#374151" stroke-width="2.5" marker-end="url(#arG)"/>
+  <text x="436" y="96" text-anchor="end" font-size="14" fill="#1f2937">3 Na⁺ наружу</text>
+  <line x1="520" y1="92" x2="498" y2="130" stroke="#374151" stroke-width="2.5" marker-end="url(#arG)"/>
+  <text x="526" y="96" text-anchor="start" font-size="14" fill="#1f2937">2 K⁺ внутрь</text>
+  <text x="480" y="208" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">Na⁺/K⁺-АТФаза</text>
+
+  <!-- левая колонка: в клетку -->
+  <rect x="16" y="150" width="270" height="330" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="151" y="178" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">K⁺ уходит В КЛЕТКИ</text>
+  <text x="151" y="200" text-anchor="middle" font-size="14" fill="#1e3a8a">→ гипокалиемия</text>
+  <text x="32" y="234" font-size="14" fill="#1f2937">• инсулин (с глюкозой)</text>
+  <text x="32" y="262" font-size="14" fill="#1f2937">• катехоламины</text>
+  <text x="44" y="282" font-size="14" fill="#1f2937">(адреналин, феохромоцитома)</text>
+  <text x="32" y="310" font-size="14" fill="#1f2937">• алкалоз: H⁺ выходит</text>
+  <text x="44" y="330" font-size="14" fill="#1f2937">из клетки, K⁺ входит</text>
+  <text x="32" y="358" font-size="14" fill="#1f2937">• бурный рост клеток</text>
+  <text x="44" y="378" font-size="14" fill="#1f2937">(лечение B₁₂ / фолиевой</text>
+  <text x="44" y="398" font-size="14" fill="#1f2937">кислотой)</text>
+  <text x="32" y="438" font-size="13" font-style="italic" fill="#1e3a8a">Калия в организме не меньше,</text>
+  <text x="32" y="458" font-size="13" font-style="italic" fill="#1e3a8a">он просто «спрятался» в клетки</text>
+  <line x1="288" y1="300" x2="334" y2="300" stroke="#1d4ed8" stroke-width="4" marker-end="url(#arB)"/>
+
+  <!-- правая колонка: из клетки -->
+  <rect x="674" y="150" width="270" height="330" rx="12" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="809" y="178" text-anchor="middle" font-size="16" font-weight="bold" fill="#7f1d1d">K⁺ выходит ИЗ КЛЕТОК</text>
+  <text x="809" y="200" text-anchor="middle" font-size="14" fill="#7f1d1d">→ гиперкалиемия</text>
+  <text x="690" y="234" font-size="14" fill="#1f2937">• ацидоз: H⁺ входит</text>
+  <text x="702" y="254" font-size="14" fill="#1f2937">в клетку, K⁺ выходит</text>
+  <text x="690" y="282" font-size="14" fill="#1f2937">• дефицит инсулина</text>
+  <text x="690" y="310" font-size="14" fill="#1f2937">• разрушение клеток:</text>
+  <text x="702" y="330" font-size="14" fill="#1f2937">гемолиз, некроз, ожоги,</text>
+  <text x="702" y="350" font-size="14" fill="#1f2937">синдром длительного</text>
+  <text x="702" y="370" font-size="14" fill="#1f2937">сдавления, травма</text>
+  <text x="690" y="398" font-size="14" fill="#1f2937">• гипоксия (насосу мало АТФ)</text>
+  <text x="690" y="438" font-size="13" font-style="italic" fill="#7f1d1d">Опасно даже без избытка K⁺</text>
+  <text x="690" y="458" font-size="13" font-style="italic" fill="#7f1d1d">в организме: важна плазма</text>
+  <line x1="628" y1="300" x2="672" y2="300" stroke="#b91c1c" stroke-width="4" marker-end="url(#arR)"/>
+
+  <text x="480" y="530" text-anchor="middle" font-size="15" fill="#1f2937">Внутри клетки K⁺ в ~30–40 раз больше, чем в плазме: малый сдвиг из клетки</text>
+  <text x="480" y="552" text-anchor="middle" font-size="15" fill="#1f2937">резко меняет уровень K⁺ в крови, а большая потеря из клеток видна в плазме слабо.</text>
+</svg>

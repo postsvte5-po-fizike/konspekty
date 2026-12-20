@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" width="980" height="640" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<marker id="mb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+<marker id="mk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="490" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Откуда асцит при циррозе печени</text>
+<text x="490" y="56" text-anchor="middle" font-size="14" fill="#4b5563">три источника жидкости в брюшной полости + почки, которые задерживают натрий и воду</text>
+
+<!-- abdominal cavity -->
+<rect x="30" y="74" width="600" height="540" rx="26" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+<text x="50" y="100" font-size="14" fill="#4b5563">брюшная полость</text>
+
+<!-- ascites pool -->
+<path d="M32,500 Q180,486 330,498 Q480,510 628,494 L628,588 Q628,612 604,612 L56,612 Q32,612 32,588 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="330" y="560" text-anchor="middle" font-size="22" font-weight="bold" fill="#1e3a8a">АСЦИТ (транссудат)</text>
+<text x="330" y="586" text-anchor="middle" font-size="14" fill="#1e3a8a">появляется раньше и выражен сильнее, чем отёки ног</text>
+
+<!-- liver -->
+<path d="M330,118 Q470,96 600,120 Q612,170 580,212 Q520,250 430,240 Q360,232 330,200 Q316,160 330,118 Z" fill="#e7c49c" stroke="#92400e" stroke-width="2.5"/>
+<g fill="#c2410c" fill-opacity="0.55" stroke="#9a3412">
+<circle cx="380" cy="146" r="10"/><circle cx="425" cy="130" r="9"/><circle cx="470" cy="142" r="11"/><circle cx="515" cy="128" r="9"/><circle cx="560" cy="146" r="10"/>
+<circle cx="360" cy="188" r="8"/><circle cx="582" cy="180" r="8"/>
+</g>
+<text x="470" y="180" text-anchor="middle" font-size="15" font-weight="bold" fill="#7c2d12">цирроз печени</text>
+<text x="470" y="202" text-anchor="middle" font-size="13" fill="#7c2d12">узлы, фиброз —</text>
+<text x="470" y="219" text-anchor="middle" font-size="13" fill="#7c2d12">кровь не проходит</text>
+
+<!-- spleen -->
+<ellipse cx="110" cy="160" rx="52" ry="32" fill="#e9d5ff" stroke="#7c3aed" stroke-width="2"/>
+<text x="110" y="165" text-anchor="middle" font-size="14" fill="#4c1d95">селезёнка</text>
+
+<!-- intestine loops -->
+<g fill="#fde68a" stroke="#b45309" stroke-width="2">
+<rect x="140" y="350" width="330" height="34" rx="17"/>
+<rect x="160" y="392" width="290" height="34" rx="17"/>
+<rect x="180" y="434" width="250" height="32" rx="16"/>
+</g>
+<text x="305" y="372" text-anchor="middle" font-size="14" fill="#78350f">кишечник</text>
+
+<!-- veins -->
+<path d="M160,170 Q230,215 300,250" fill="none" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M300,346 L300,250" fill="none" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/>
+<path d="M300,250 Q330,228 352,212" fill="none" stroke="#2563eb" stroke-width="14" stroke-linecap="round"/>
+<text x="150" y="232" font-size="13" fill="#1e3a8a">селезёночная</text>
+<text x="150" y="248" font-size="13" fill="#1e3a8a">вена</text>
+<text x="312" y="318" font-size="13" fill="#1e3a8a">брыжеечные вены</text>
+<text x="320" y="264" font-size="13" font-weight="bold" fill="#1e3a8a">воротная вена</text>
+<!-- block mark -->
+<g stroke="#dc2626" stroke-width="4" stroke-linecap="round">
+<line x1="338" y1="196" x2="358" y2="216"/><line x1="358" y1="196" x2="338" y2="216"/>
+</g>
+
+<!-- filtration from gut capillaries -->
+<line x1="160" y1="470" x2="150" y2="500" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#mb)"/>
+<line x1="250" y1="470" x2="250" y2="500" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#mb)"/>
+<line x1="350" y1="470" x2="350" y2="500" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#mb)"/>
+<line x1="450" y1="470" x2="470" y2="500" stroke="#1d4ed8" stroke-width="3.5" marker-end="url(#mb)"/>
+<text x="56" y="330" font-size="13" fill="#1d4ed8">↑ давление</text>
+<text x="56" y="346" font-size="13" fill="#1d4ed8">в капиллярах</text>
+<text x="56" y="362" font-size="13" fill="#1d4ed8">кишечника →</text>
+<text x="56" y="378" font-size="13" fill="#1d4ed8">фильтрация</text>
+
+<!-- lymph from liver surface -->
+<line x1="510" y1="250" x2="510" y2="300" stroke="#15803d" stroke-width="3.5" marker-end="url(#mg)"/>
+<line x1="560" y1="232" x2="575" y2="290" stroke="#15803d" stroke-width="3.5" marker-end="url(#mg)"/>
+<circle cx="512" cy="322" r="5" fill="#22c55e"/><circle cx="578" cy="312" r="5" fill="#22c55e"/>
+<circle cx="540" cy="350" r="5" fill="#22c55e"/><circle cx="560" cy="420" r="5" fill="#22c55e"/>
+<text x="560" y="456" text-anchor="middle" font-size="13" fill="#15803d">печёночная лимфа</text>
+<text x="560" y="472" text-anchor="middle" font-size="13" fill="#15803d">«пропотевает»</text>
+
+<!-- right panel -->
+<g font-size="14" fill="#1f2937">
+<rect x="650" y="74" width="310" height="118" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+<text x="664" y="98" font-weight="bold" font-size="15" fill="#1e3a8a">1. Портальная гипертензия</text>
+<text x="664" y="122">давление в воротной вене</text>
+<text x="664" y="142">выше нормы (4–8 мм рт. ст.) →</text>
+<text x="664" y="162">застой в брыжеечных и</text>
+<text x="664" y="182">селезёночной венах</text>
+<rect x="650" y="202" width="310" height="100" rx="10" fill="#dcfce7" stroke="#15803d"/>
+<text x="664" y="226" font-weight="bold" font-size="15" fill="#14532d">2. Нарушен отток лимфы</text>
+<text x="664" y="250">лимфы в печени больше, чем</text>
+<text x="664" y="270">успевает отвести</text>
+<text x="664" y="290">грудной проток</text>
+<rect x="650" y="312" width="310" height="100" rx="10" fill="#ede9fe" stroke="#7c3aed"/>
+<text x="664" y="336" font-weight="bold" font-size="15" fill="#5b21b6">3. Гипоальбуминемия</text>
+<text x="664" y="360">альбумин ниже 35–50 г/л →</text>
+<text x="664" y="380">ЭОВС ↓, воду нечем</text>
+<text x="664" y="400">удержать в сосудах</text>
+<rect x="650" y="422" width="310" height="140" rx="10" fill="#fee2e2" stroke="#dc2626"/>
+<text x="664" y="446" font-weight="bold" font-size="15" fill="#991b1b">4. Почки задерживают Na⁺</text>
+<text x="664" y="470">жидкость ушла в полость →</text>
+<text x="664" y="490">гиповолемия → вторичный</text>
+<text x="664" y="510">гиперальдостеронизм + АДГ →</text>
+<text x="664" y="530">задержка натрия и воды,</text>
+<text x="664" y="550">асцит пополняется</text>
+<line x1="805" y1="566" x2="805" y2="584" stroke="#374151" stroke-width="2.5" marker-end="url(#mk)"/>
+<rect x="650" y="588" width="310" height="34" rx="8" fill="#f3f4f6" stroke="#6b7280"/>
+<text x="805" y="611" text-anchor="middle" font-weight="bold">порочный круг: асцит растёт</text>
+</g>
+</svg>

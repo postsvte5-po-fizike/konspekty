@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text x="500.0" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">Возбудимость зависит от разрыва между МП и КУД</text>
+<text x="500.0" y="54" text-anchor="middle" font-size="14" fill="#4b5563">МП — мембранный потенциал покоя (его задаёт K⁺); КУД — критический уровень деполяризации, порог (его сдвигает Ca²⁺).</text>
+<text x="500.0" y="74" text-anchor="middle" font-size="14" fill="#4b5563">Чем меньше разрыв, тем слабее стимул, нужный для возбуждения, — тем выше возбудимость.</text>
+<rect x="24" y="86" width="184" height="424" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="116.0" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#374151">Норма</text>
+<line x1="36" y1="170" x2="196" y2="170" stroke="#374151" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="36" y="163" font-size="13" font-weight="bold" fill="#374151">КУД</text>
+<line x1="36" y1="280" x2="196" y2="280" stroke="#374151" stroke-width="3.5"/>
+<text x="36" y="298" font-size="13" font-weight="bold" fill="#374151">МП</text>
+<line x1="146.0" y1="175" x2="146.0" y2="275" stroke="#1f2937" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="138.0" y="230.0" text-anchor="end" font-size="13" fill="#1f2937">разрыв</text>
+<text x="34" y="385" font-size="13" fill="#1f2937">Разрыв обычный:</text>
+<text x="34" y="405" font-size="13" fill="#1f2937">нужен стимул</text>
+<text x="34" y="425" font-size="13" fill="#1f2937">средней силы</text>
+<rect x="216" y="86" width="184" height="424" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="308.0" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Гиперкалиемия</text>
+<text x="308.0" y="128" text-anchor="middle" font-size="13" fill="#4b5563">K⁺ ↑ снаружи</text>
+<line x1="228" y1="280" x2="388" y2="280" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="228" y1="170" x2="388" y2="170" stroke="#374151" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="228" y="163" font-size="13" font-weight="bold" fill="#374151">КУД</text>
+<line x1="228" y1="228" x2="388" y2="228" stroke="#b91c1c" stroke-width="3.5"/>
+<text x="228" y="246" font-size="13" font-weight="bold" fill="#b91c1c">МП</text>
+<line x1="338.0" y1="175" x2="338.0" y2="223" stroke="#1f2937" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="330.0" y="204.0" text-anchor="end" font-size="13" fill="#1f2937">разрыв</text>
+<text x="226" y="385" font-size="13" fill="#1f2937">МП ↑ (менее «минус»),</text>
+<text x="226" y="405" font-size="13" fill="#1f2937">разрыв ↓ → возбуди-</text>
+<text x="226" y="425" font-size="13" fill="#1f2937">мость сначала ↑, затем</text>
+<text x="226" y="445" font-size="13" fill="#1f2937">блок (Na⁺-каналы</text>
+<text x="226" y="465" font-size="13" fill="#1f2937">инактивированы)</text>
+<rect x="408" y="86" width="184" height="424" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="500.0" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#1d4ed8">Гипокалиемия</text>
+<text x="500.0" y="128" text-anchor="middle" font-size="13" fill="#4b5563">K⁺ ↓ снаружи</text>
+<line x1="420" y1="280" x2="580" y2="280" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="420" y1="170" x2="580" y2="170" stroke="#374151" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="420" y="163" font-size="13" font-weight="bold" fill="#374151">КУД</text>
+<line x1="420" y1="322" x2="580" y2="322" stroke="#1d4ed8" stroke-width="3.5"/>
+<text x="420" y="340" font-size="13" font-weight="bold" fill="#1d4ed8">МП</text>
+<line x1="530.0" y1="175" x2="530.0" y2="317" stroke="#1f2937" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="522.0" y="251.0" text-anchor="end" font-size="13" fill="#1f2937">разрыв</text>
+<text x="418" y="385" font-size="13" fill="#1f2937">Гиперполяризация:</text>
+<text x="418" y="405" font-size="13" fill="#1f2937">МП ↓, разрыв ↑ →</text>
+<text x="418" y="425" font-size="13" fill="#1f2937">возбудимость ↓:</text>
+<text x="418" y="445" font-size="13" fill="#1f2937">слабость, парезы</text>
+<rect x="600" y="86" width="184" height="424" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="692.0" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#b45309">Гипокальциемия</text>
+<text x="692.0" y="128" text-anchor="middle" font-size="13" fill="#4b5563">Ca²⁺ ↓ (и Mg²⁺ ↓)</text>
+<line x1="612" y1="170" x2="772" y2="170" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="612" y1="220" x2="772" y2="220" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="612" y="213" font-size="13" font-weight="bold" fill="#b45309">КУД</text>
+<line x1="612" y1="280" x2="772" y2="280" stroke="#374151" stroke-width="3.5"/>
+<text x="612" y="298" font-size="13" font-weight="bold" fill="#374151">МП</text>
+<line x1="722.0" y1="225" x2="722.0" y2="275" stroke="#1f2937" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="714.0" y="255.0" text-anchor="end" font-size="13" fill="#1f2937">разрыв</text>
+<text x="610" y="385" font-size="13" fill="#1f2937">КУД ↓ — ближе к МП,</text>
+<text x="610" y="405" font-size="13" fill="#1f2937">разрыв ↓ → возбуди-</text>
+<text x="610" y="425" font-size="13" fill="#1f2937">мость ↑: судороги,</text>
+<text x="610" y="445" font-size="13" fill="#1f2937">тетания</text>
+<rect x="792" y="86" width="184" height="424" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="884.0" y="110" text-anchor="middle" font-size="16" font-weight="bold" fill="#047857">Гиперкальциемия</text>
+<text x="884.0" y="128" text-anchor="middle" font-size="13" fill="#4b5563">Ca²⁺ ↑ (и Mg²⁺ ↑)</text>
+<line x1="804" y1="170" x2="964" y2="170" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="804" y1="158" x2="964" y2="158" stroke="#047857" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="804" y="151" font-size="13" font-weight="bold" fill="#047857">КУД</text>
+<line x1="804" y1="280" x2="964" y2="280" stroke="#374151" stroke-width="3.5"/>
+<text x="804" y="298" font-size="13" font-weight="bold" fill="#374151">МП</text>
+<line x1="914.0" y1="163" x2="914.0" y2="275" stroke="#1f2937" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="906.0" y="224.0" text-anchor="end" font-size="13" fill="#1f2937">разрыв</text>
+<text x="802" y="385" font-size="13" fill="#1f2937">КУД ↑ — дальше от МП,</text>
+<text x="802" y="405" font-size="13" fill="#1f2937">разрыв ↑ → возбуди-</text>
+<text x="802" y="425" font-size="13" fill="#1f2937">мость ↓: слабость,</text>
+<text x="802" y="445" font-size="13" fill="#1f2937">гипорефлексия</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" font-family="Arial, Helvetica, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="mR" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 z" fill="#b91c1c"/></marker>
+    <marker id="mO" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 z" fill="#c2410c"/></marker>
+    <marker id="mB" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 z" fill="#1d4ed8"/></marker>
+    <marker id="mG" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker>
+  </defs>
+
+  <text x="500" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">Регуляция кальция и фосфата: три гормона — три органа</text>
+
+  <!-- гормоны -->
+  <rect x="30" y="55" width="280" height="80" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2.5"/>
+  <text x="170" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#9a3412">Кальцитриол</text>
+  <text x="170" y="102" text-anchor="middle" font-size="13" fill="#1f2937">1,25(OH)₂D₃ — активный</text>
+  <text x="170" y="120" text-anchor="middle" font-size="13" fill="#1f2937">метаболит витамина D</text>
+
+  <rect x="360" y="55" width="280" height="80" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2.5"/>
+  <text x="500" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#7f1d1d">ПТГ (паратгормон)</text>
+  <text x="500" y="102" text-anchor="middle" font-size="13" fill="#1f2937">паращитовидные железы;</text>
+  <text x="500" y="120" text-anchor="middle" font-size="13" fill="#1f2937">стимул: Ca²⁺ ↓ (нужен Mg²⁺)</text>
+
+  <rect x="690" y="55" width="280" height="80" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="830" y="82" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e3a8a">Кальцитонин</text>
+  <text x="830" y="102" text-anchor="middle" font-size="13" fill="#1f2937">C-клетки щитовидной железы;</text>
+  <text x="830" y="120" text-anchor="middle" font-size="13" fill="#1f2937">стимул: Ca²⁺ ↑</text>
+
+  <!-- стрелки гормон → орган -->
+  <line x1="170" y1="137" x2="170" y2="213" stroke="#c2410c" stroke-width="3" marker-end="url(#mO)"/>
+  <line x1="500" y1="137" x2="500" y2="213" stroke="#b91c1c" stroke-width="3" marker-end="url(#mR)"/>
+  <line x1="610" y1="137" x2="728" y2="213" stroke="#b91c1c" stroke-width="3" marker-end="url(#mR)"/>
+  <line x1="830" y1="137" x2="830" y2="213" stroke="#1d4ed8" stroke-width="3" marker-end="url(#mB)"/>
+  <line x1="390" y1="215" x2="280" y2="139" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#mG)"/>
+  <text x="376" y="176" font-size="13" fill="#374151">почка образует</text>
+  <text x="376" y="193" font-size="13" fill="#374151">кальцитриол</text>
+
+  <!-- органы -->
+  <rect x="30" y="215" width="280" height="160" rx="10" fill="#fff7ed" stroke="#374151" stroke-width="2"/>
+  <text x="170" y="243" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Тонкая кишка</text>
+  <text x="46" y="275" font-size="14" fill="#9a3412">Кальцитриол:</text>
+  <text x="46" y="296" font-size="14" fill="#1f2937">всасывание Ca²⁺ ↑</text>
+  <text x="46" y="317" font-size="14" fill="#1f2937">и фосфата ↑</text>
+  <text x="46" y="352" font-size="13" font-style="italic" fill="#4b5563">нужна жёлчь (витамин D)</text>
+
+  <rect x="360" y="215" width="280" height="160" rx="10" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <text x="500" y="243" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Почка</text>
+  <text x="376" y="275" font-size="14" fill="#7f1d1d">ПТГ:</text>
+  <text x="376" y="296" font-size="14" fill="#1f2937">реабсорбция Ca²⁺ ↑</text>
+  <text x="376" y="317" font-size="14" fill="#1f2937">реабсорбция фосфата ↓</text>
+  <text x="376" y="338" font-size="14" fill="#1f2937">(фосфатурия)</text>
+  <text x="376" y="359" font-size="14" fill="#1f2937">синтез кальцитриола ↑</text>
+
+  <rect x="690" y="215" width="280" height="160" rx="10" fill="#f9fafb" stroke="#374151" stroke-width="2"/>
+  <text x="830" y="243" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Кость (депо 99% Ca)</text>
+  <text x="706" y="275" font-size="14" fill="#7f1d1d">ПТГ:</text>
+  <text x="706" y="296" font-size="14" fill="#1f2937">резорбция ↑ (остеокласты) →</text>
+  <text x="706" y="317" font-size="14" fill="#1f2937">Ca²⁺ и фосфат в кровь</text>
+  <text x="706" y="342" font-size="14" fill="#1e3a8a">Кальцитонин:</text>
+  <text x="706" y="363" font-size="14" fill="#1f2937">резорбция ↓</text>
+
+  <!-- органы → кровь -->
+  <line x1="170" y1="377" x2="170" y2="433" stroke="#374151" stroke-width="3" marker-end="url(#mG)"/>
+  <text x="182" y="410" font-size="13" fill="#374151">Ca, P в кровь</text>
+  <line x1="470" y1="377" x2="470" y2="433" stroke="#374151" stroke-width="3" marker-end="url(#mG)"/>
+  <text x="458" y="410" text-anchor="end" font-size="13" fill="#374151">Ca сохраняется</text>
+  <line x1="530" y1="433" x2="530" y2="377" stroke="#374151" stroke-width="3" marker-end="url(#mG)"/>
+  <text x="542" y="410" font-size="13" fill="#374151">P с мочой</text>
+  <line x1="800" y1="377" x2="800" y2="433" stroke="#374151" stroke-width="3" marker-end="url(#mG)"/>
+  <line x1="860" y1="433" x2="860" y2="377" stroke="#374151" stroke-width="3" marker-end="url(#mG)"/>
+  <text x="872" y="410" font-size="13" fill="#374151">обмен</text>
+
+  <!-- кровь -->
+  <rect x="30" y="435" width="940" height="70" rx="12" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+  <text x="500" y="463" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">КРОВЬ: Ca общий 2,23–2,57 ммоль/л (≈ половина ионизирована) · фосфат 0,8–1,45 ммоль/л</text>
+  <text x="500" y="489" text-anchor="middle" font-size="14" fill="#1f2937">Обратная связь: Ca²⁺ ↓ → секреция ПТГ ↑;  Ca²⁺ ↑ → ПТГ ↓, кальцитонин ↑</text>
+
+  <!-- итог -->
+  <rect x="30" y="525" width="300" height="80" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <text x="180" y="556" text-anchor="middle" font-size="15" font-weight="bold" fill="#7f1d1d">ПТГ</text>
+  <text x="180" y="584" text-anchor="middle" font-size="15" fill="#1f2937">Ca²⁺ ↑, фосфат ↓</text>
+  <rect x="350" y="525" width="300" height="80" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="500" y="556" text-anchor="middle" font-size="15" font-weight="bold" fill="#9a3412">Кальцитриол</text>
+  <text x="500" y="584" text-anchor="middle" font-size="15" fill="#1f2937">Ca²⁺ ↑, фосфат ↑</text>
+  <rect x="670" y="525" width="300" height="80" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="820" y="556" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e3a8a">Кальцитонин</text>
+  <text x="820" y="584" text-anchor="middle" font-size="15" fill="#1f2937">Ca²⁺ ↓</text>
+
+  <text x="500" y="640" text-anchor="middle" font-size="15" fill="#1f2937">Ca и фосфат — «качели»: при гиперкальциемии фосфат обычно снижен, при гипокальциемии — повышен</text>
+  <text x="500" y="664" text-anchor="middle" font-size="15" fill="#1f2937">(частая причина — ПТГ: он повышает Ca²⁺ и одновременно выводит фосфат с мочой).</text>
+</svg>

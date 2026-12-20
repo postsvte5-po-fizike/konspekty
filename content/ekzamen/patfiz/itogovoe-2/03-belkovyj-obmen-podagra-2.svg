@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="480" y="32" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f2937">Блок фермента: фенилкетонурия и соседние блоки тирозинового пути</text>
+<!-- arrows (behind boxes) -->
+<line x1="240" y1="208" x2="418" y2="208" stroke="#374151" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="590" y1="200" x2="688" y2="90" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="590" y1="204" x2="688" y2="163" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="590" y1="214" x2="688" y2="238" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="590" y1="222" x2="688" y2="326" stroke="#374151" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="145" y1="236" x2="145" y2="298" stroke="#374151" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="220" y1="380" x2="220" y2="418" stroke="#374151" stroke-width="2.5" marker-end="url(#ar)"/>
+<!-- Phe, Tyr -->
+<rect x="50" y="180" width="190" height="56" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="145" y="204" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e3a8a">Фенилаланин</text>
+<text x="145" y="224" text-anchor="middle" font-size="13" fill="#1e3a8a">незаменимая АК</text>
+<rect x="420" y="180" width="170" height="56" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="505" y="214" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e3a8a">Тирозин</text>
+<text x="330" y="170" text-anchor="middle" font-size="14" fill="#1f2937">фенилаланин-</text>
+<text x="330" y="187" text-anchor="middle" font-size="14" fill="#1f2937">гидроксилаза</text>
+<text x="330" y="242" text-anchor="middle" font-size="13" fill="#4b5563">кофактор BH4</text>
+<line x1="316" y1="194" x2="344" y2="222" stroke="#dc2626" stroke-width="5"/>
+<line x1="344" y1="194" x2="316" y2="222" stroke="#dc2626" stroke-width="5"/>
+<text x="330" y="270" text-anchor="middle" font-size="16" font-weight="bold" fill="#dc2626">блок → ФКУ</text>
+<!-- right column -->
+<rect x="690" y="60" width="250" height="56" rx="8" fill="#ecfdf5" stroke="#15803d" stroke-width="2"/>
+<text x="702" y="83" font-size="15" fill="#14532d">ДОФА → дофамин →</text>
+<text x="702" y="104" font-size="15" fill="#14532d">норадреналин, адреналин</text>
+<rect x="690" y="140" width="250" height="46" rx="8" fill="#ecfdf5" stroke="#15803d" stroke-width="2"/>
+<text x="702" y="169" font-size="15" fill="#14532d">Тиреоидные гормоны (Т3, Т4)</text>
+<rect x="690" y="210" width="250" height="56" rx="8" fill="#ecfdf5" stroke="#15803d" stroke-width="2"/>
+<text x="702" y="233" font-size="15" font-weight="bold" fill="#14532d">Меланин</text>
+<text x="702" y="254" font-size="13" fill="#6b7280">блок тирозиназы → альбинизм</text>
+<rect x="690" y="290" width="250" height="76" rx="8" fill="#ecfdf5" stroke="#15803d" stroke-width="2"/>
+<text x="702" y="312" font-size="15" fill="#14532d">Гомогентизиновая кислота</text>
+<text x="702" y="332" font-size="15" fill="#14532d">→ фумарат + ацетоацетат</text>
+<text x="702" y="354" font-size="13" fill="#6b7280">блок оксидазы ГГК → алкаптонурия</text>
+<g stroke="#6b7280" stroke-width="3">
+<line x1="660" y1="223" x2="674" y2="237"/><line x1="674" y1="223" x2="660" y2="237"/>
+<line x1="662" y1="290" x2="676" y2="304"/><line x1="676" y1="290" x2="662" y2="304"/>
+</g>
+<!-- accumulation -->
+<rect x="40" y="300" width="400" height="80" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="54" y="324" font-size="15" font-weight="bold" fill="#7c2d12">Фенилаланин накапливается</text>
+<text x="54" y="345" font-size="14" fill="#7c2d12">→ обходной путь: фенилпируват, фениллактат,</text>
+<text x="54" y="366" font-size="14" fill="#7c2d12">фенилацетат — выводятся с мочой («фенилкетоны»)</text>
+<!-- consequences -->
+<rect x="40" y="420" width="620" height="130" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="54" y="445" font-size="15" font-weight="bold" fill="#7f1d1d">Последствия без ранней диеты</text>
+<text x="54" y="470" font-size="14" fill="#1f2937">• мозг: задержка развития, умственная отсталость, судороги, микроцефалия</text>
+<text x="54" y="494" font-size="14" fill="#1f2937">• меланина меньше: светлые кожа, волосы, радужка;</text>
+<text x="66" y="514" font-size="14" fill="#1f2937">снижен синтез катехоламинов и серотонина в мозге</text>
+<text x="54" y="538" font-size="14" fill="#1f2937">• экзема; «мышиный» запах мочи и пота</text>
+<text x="40" y="590" font-size="13" fill="#4b5563">Красный крест — блок при ФКУ; серые кресты — другие наследственные блоки того же пути.</text>
+</svg>

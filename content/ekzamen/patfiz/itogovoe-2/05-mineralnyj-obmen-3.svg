@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="p" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,4.5 L0,9 z" fill="#1f2937"/></marker></defs>
+<text x="500.0" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1f2937">ЭКГ при гипер- и гипокалиемии (схема одного комплекса)</text>
+<rect x="14" y="48" width="237" height="410" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="132.5" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#374151">Норма</text>
+<text x="132.5" y="94" text-anchor="middle" font-size="13" fill="#4b5563">K⁺ 3,5–5,0 ммоль/л</text>
+<line x1="22" y1="250" x2="243" y2="250" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M8,0 L30,0 Q42,-22 54,0 L74,0 L78,8 L86,-110 L94,22 L100,0 L124,0 Q146,-42 168,0 L225,0" transform="translate(16,250)" fill="none" stroke="#374151" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58" y="220" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">P</text>
+<text x="102" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">R</text>
+<text x="162" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">T</text>
+<text x="110" y="292" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">S</text>
+<text x="92" y="280" text-anchor="middle" font-size="14" font-weight="bold" fill="#374151">Q</text>
+<text x="128" y="320" text-anchor="middle" font-size="13" fill="#374151">ST — на изолинии</text>
+<text x="26" y="350" font-size="13" fill="#1f2937">Зубцы и сегменты</text>
+<text x="26" y="370" font-size="13" fill="#1f2937">обычной формы;</text>
+<text x="26" y="390" font-size="13" fill="#1f2937">T пологий,</text>
+<text x="26" y="410" font-size="13" fill="#1f2937">асимметричный</text>
+<rect x="259" y="48" width="237" height="410" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="377.5" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Гиперкалиемия</text>
+<text x="377.5" y="94" text-anchor="middle" font-size="13" fill="#4b5563">ранние изменения</text>
+<line x1="267" y1="250" x2="488" y2="250" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M8,0 L30,0 Q42,-16 54,0 L74,0 L78,8 L86,-110 L94,22 L100,0 L118,0 L138,-112 L156,0 L225,0" transform="translate(261,250)" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="411" y="122" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">высокий острый T</text>
+<text x="271" y="350" font-size="13" fill="#1f2937">T высокий, узкий,</text>
+<text x="271" y="370" font-size="13" fill="#1f2937">симметричный</text>
+<text x="271" y="390" font-size="13" fill="#1f2937">(«шатёр»): ускорена</text>
+<text x="271" y="410" font-size="13" fill="#1f2937">реполяризация</text>
+<rect x="504" y="48" width="237" height="410" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="622.5" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Гиперкалиемия</text>
+<text x="622.5" y="94" text-anchor="middle" font-size="13" fill="#4b5563">нарастает</text>
+<line x1="512" y1="250" x2="733" y2="250" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M8,0 L30,0 Q42,-5 54,0 L84,0 L92,10 L108,-70 L128,28 L142,0 L148,0 L166,-92 L184,0 L225,0" transform="translate(506,250)" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="230" text-anchor="middle" font-size="13" fill="#1f2937">P ↓</text>
+<line x1="598" y1="302" x2="648" y2="302" stroke="#1f2937" stroke-width="1.5" marker-start="url(#p)" marker-end="url(#p)"/>
+<text x="623" y="322" text-anchor="middle" font-size="13" fill="#1f2937">QRS широкий</text>
+<line x1="536" y1="280" x2="590" y2="280" stroke="#1f2937" stroke-width="1.5" marker-start="url(#p)" marker-end="url(#p)"/>
+<text x="563" y="298" text-anchor="middle" font-size="13" fill="#1f2937">PQ ↑</text>
+<text x="516" y="350" font-size="13" fill="#1f2937">P снижен, PQ удлинён,</text>
+<text x="516" y="370" font-size="13" fill="#1f2937">QRS расширен →</text>
+<text x="516" y="390" font-size="13" fill="#1f2937">блокады; при очень</text>
+<text x="516" y="410" font-size="13" fill="#1f2937">высоком K⁺ —</text>
+<text x="516" y="430" font-size="13" fill="#1f2937">остановка в диастоле</text>
+<rect x="749" y="48" width="237" height="410" rx="10" fill="#f9fafb" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="867.5" y="74" text-anchor="middle" font-size="16" font-weight="bold" fill="#1d4ed8">Гипокалиемия</text>
+<line x1="757" y1="250" x2="978" y2="250" stroke="#9ca3af" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M8,0 L30,0 Q42,-24 54,0 L74,0 L78,8 L86,-110 L94,22 L100,0 L104,12 L128,16 Q144,6 160,0 Q178,-24 196,0 L225,0" transform="translate(751,250)" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="865" y1="300" x2="865" y2="270" stroke="#1f2937" stroke-width="1.5" marker-end="url(#p)"/>
+<text x="865" y="316" text-anchor="middle" font-size="13" fill="#1f2937">ST ↓</text>
+<text x="895" y="220" text-anchor="middle" font-size="13" fill="#1f2937">T ↓</text>
+<text x="941" y="216" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">U</text>
+<text x="761" y="350" font-size="13" fill="#1f2937">ST снижен, T уплощён</text>
+<text x="761" y="370" font-size="13" fill="#1f2937">(или отрицательный),</text>
+<text x="761" y="390" font-size="13" fill="#1f2937">появляется волна U;</text>
+<text x="761" y="410" font-size="13" fill="#1f2937">QT (QU) удлинён;</text>
+<text x="761" y="430" font-size="13" fill="#1f2937">аритмии</text>
+</svg>
