@@ -40,7 +40,7 @@
 <line x1="604" y1="282" x2="656" y2="282" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#aB)"/>
 <rect x="660" y="330" width="280" height="64" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 4"/>
 <text x="800" y="356.0" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1f2937">Почки: глюкозурия</text>
-<text x="800" y="377.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#1f2937">только выше порога ≈10 ммоль/л</text>
+<text x="800" y="377.0" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#1f2937">в норме — выше порога ≈10 ммоль/л</text>
 <line x1="604" y1="315" x2="656" y2="362" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#aB)" stroke-dasharray="6 4"/>
 <rect x="330" y="58" width="300" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
 <text x="480" y="86.0" font-size="14.5" font-weight="bold" text-anchor="middle" fill="#1f2937">ИНСУЛИН</text>

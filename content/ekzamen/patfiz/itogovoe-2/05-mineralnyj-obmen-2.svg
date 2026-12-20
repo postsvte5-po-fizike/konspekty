@@ -22,7 +22,7 @@
   <text x="480" y="300" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f2937">Клетка</text>
   <text x="480" y="328" text-anchor="middle" font-size="16" fill="#1f2937">K⁺ ≈ 150 ммоль/л</text>
   <text x="480" y="352" text-anchor="middle" font-size="16" fill="#1f2937">Na⁺ ≈ 10 ммоль/л</text>
-  <text x="480" y="386" text-anchor="middle" font-size="14" fill="#4b5563">здесь ~90% всего K⁺</text>
+  <text x="480" y="386" text-anchor="middle" font-size="14" fill="#4b5563">здесь ~98% всего K⁺</text>
   <text x="480" y="406" text-anchor="middle" font-size="14" fill="#4b5563">организма</text>
 
   <!-- насос на мембране сверху -->
