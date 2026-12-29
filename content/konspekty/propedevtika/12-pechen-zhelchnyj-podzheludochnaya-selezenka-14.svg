@@ -60,7 +60,7 @@
 <path d="M505,140 L505,213" fill="none" stroke="#e8bfa3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M530,140 L530,213" fill="none" stroke="#b98a6a" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M530,140 L530,213" fill="none" stroke="#e8bfa3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="560.0" y="118.0" font-size="10" font-weight="400" fill="#7a4a2a" text-anchor="start">правая рука</text>
+<text x="560.0" y="130.0" font-size="10" font-weight="400" fill="#7a4a2a" text-anchor="start">правая рука</text>
 <circle cx="420.0" cy="172.0" r="11.5" fill="#c0392b" stroke="#fff" stroke-width="2" />
 <text x="420.0" y="176.8" font-size="13.0" font-weight="800" fill="#fff" text-anchor="middle">1</text>
 <text x="230.0" y="110.0" font-size="10.3" font-weight="400" fill="#333" text-anchor="start">1 — пальцы горизонтально,</text>

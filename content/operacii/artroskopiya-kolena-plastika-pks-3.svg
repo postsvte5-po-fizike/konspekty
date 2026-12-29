@@ -15,8 +15,8 @@
   <path d="M262 60 L306 60 L300 228 L256 222 Z" fill="#f3efe4" stroke="#a89f88"/>
   <!-- наднадколенниковая сумка / верхний заворот -->
   <path d="M308 120 C330 118 342 140 340 190 C338 222 326 236 312 236 L300 228 Z" fill="#dbe9f5" stroke="#7aa6c9" stroke-dasharray="4 3"/>
-  <text x="352" y="150" font-size="10" fill="#3a6f99">bursa suprapatellaris /</text>
-  <text x="352" y="162" font-size="10" fill="#3a6f99">верхний заворот</text>
+  <text x="352" y="136" font-size="10" fill="#3a6f99">bursa suprapatellaris /</text>
+  <text x="352" y="148" font-size="10" fill="#3a6f99">верхний заворот</text>
 
   <!-- бедренная кость (сагиттальный срез, мыщелок) -->
   <path d="M352 60 L352 236 C346 262 336 292 336 322 C336 372 362 414 410 432 C452 448 504 440 534 408

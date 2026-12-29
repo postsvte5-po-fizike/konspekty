@@ -69,7 +69,7 @@
 <circle cx="236.3" cy="196.2" r="2" fill="#6a6a6a" stroke="none" stroke-width="0" />
 <text x="274.3" y="167.4" font-size="12" font-weight="400" fill="#444" text-anchor="start" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" >мечевидный</text>
 <text x="274.3" y="181.8" font-size="12" font-weight="400" fill="#444" text-anchor="start" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" >отросток</text>
-<text x="137.1" y="257.8" font-size="12" font-weight="400" fill="#6b5a2a" text-anchor="middle" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" transform="rotate(54 137.1 257.8)">рёберная дуга</text>
+<text x="130.1" y="248.1" font-size="12" font-weight="400" fill="#6b5a2a" text-anchor="middle" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" transform="rotate(54 130.1 248.1)">рёберная дуга</text>
 <text x="246.3" y="395.8" font-size="12" font-weight="400" fill="#444" text-anchor="start" stroke="#fff" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" >пупок</text>
 <line x1="115.7" y1="557.4" x2="91.9" y2="465.9" stroke="#6a6a6a" stroke-width="0.9" stroke-linecap="round" />
 <circle cx="91.9" cy="465.9" r="2" fill="#6a6a6a" stroke="none" stroke-width="0" />

@@ -74,8 +74,8 @@
 <path d="M40 529 L 304.0 564.0" stroke="#222" stroke-width="1.1"/><circle cx="304.0" cy="564.0" r="2.8" fill="#222" stroke="#fff" stroke-width="1"/>
 <text x="44" y="534" font-size="13.5" font-weight="700" fill="#8a6a1a" text-anchor="start" class="halo">конский хвост в ликворе</text>
 <text x="44" y="550" font-size="12.5" fill="#555" text-anchor="start" class="halo">корешки отходят от иглы</text>
-<path d="M40 727 L 180.0 782.0" stroke="#222" stroke-width="1.1"/><circle cx="180.0" cy="782.0" r="2.8" fill="#222" stroke="#fff" stroke-width="1"/>
-<text x="44" y="732" font-size="13.5" font-weight="700" fill="#5a7a8a" text-anchor="start" class="halo">межпозвонковый диск</text>
+<path d="M40 745 L 180.0 782.0" stroke="#222" stroke-width="1.1"/><circle cx="180.0" cy="782.0" r="2.8" fill="#222" stroke="#fff" stroke-width="1"/>
+<text x="44" y="750" font-size="13.5" font-weight="700" fill="#5a7a8a" text-anchor="start" class="halo">межпозвонковый диск</text>
 <path d="M708 496 V 517" stroke="#1f1f1f" stroke-width="1.2"/>
 <circle cx="708" cy="530" r="12" fill="#1f1f1f" stroke="#fff" stroke-width="2"/><text x="708" y="535" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">1</text>
 <path d="M634 499 V 478" stroke="#1f1f1f" stroke-width="1.2"/>

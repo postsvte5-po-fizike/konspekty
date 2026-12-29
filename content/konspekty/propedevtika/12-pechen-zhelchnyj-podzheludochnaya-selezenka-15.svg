@@ -55,7 +55,7 @@
 <ellipse cx="402" cy="434" rx="96" ry="56" fill="#b56a8a" fill-opacity="0.42" stroke="#6e2f4d" stroke-width="2" transform="rotate(9.3 402 434)"/>
 <path d="M308.3,418.6 L495.7,449.4" fill="none" stroke="#333" stroke-width="1.8" marker-start="url(#ar)" marker-end="url(#ar)" stroke-linecap="round"/>
 <path d="M410.9,379.7 L393.1,488.3" fill="none" stroke="#333" stroke-width="1.8" marker-start="url(#ar)" marker-end="url(#ar)" stroke-linecap="round"/>
-<text x="503.7" y="467.4" font-size="10" font-weight="400" fill="#333" text-anchor="start" class="halo">передний полюс</text>
+<text x="503.7" y="477.0" font-size="10" font-weight="400" fill="#333" text-anchor="start" class="halo">передний полюс</text>
 <text x="304.3" y="444.6" font-size="10" font-weight="400" fill="#333" text-anchor="end" class="halo">задний полюс</text>
 <text x="494.0" y="362.0" font-size="10.8" font-weight="700" fill="#333" text-anchor="start" class="halo">длинник: 6–8 см (норма)</text>
 <text x="429.1" y="492.3" font-size="10.5" font-weight="700" fill="#333" text-anchor="start" class="halo">поперечник:</text>

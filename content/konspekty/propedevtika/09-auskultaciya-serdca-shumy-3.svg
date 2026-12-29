@@ -85,7 +85,7 @@
 <path d="M405.2 332.8 L 444.7 341.4" stroke="#7b4aa6" stroke-width="1.2"/>
 <path d="M616.7 337.9 L 549.7 358.6" stroke="#7b4aa6" stroke-width="1.2"/>
 <path d="M587.5 418.8 L 563.4 432.5" stroke="#7b4aa6" stroke-width="1.2"/>
-<text x="239.2" y="859.1" font-size="12.5" fill="#2f6db5" font-weight="600" text-anchor="middle" class="h">правая срединно-ключичная</text>
+<text x="262.0" y="859.1" font-size="12.5" fill="#2f6db5" font-weight="600" text-anchor="end" class="h">правая срединно-ключичная</text>
 <text x="720.8" y="859.1" font-size="12.5" fill="#2f6db5" font-weight="600" text-anchor="middle" class="h">левая срединно-ключичная</text>
 <text x="480.0" y="836.7" font-size="12.5" fill="#666" text-anchor="middle" font-style="italic" class="h">передняя срединная</text>
 <text x="430.7" y="118.6" font-size="12.5" fill="#C0303A" font-weight="700" text-anchor="end" class="h">сонные</text>

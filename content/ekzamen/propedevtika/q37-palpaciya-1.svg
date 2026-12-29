@@ -50,7 +50,7 @@
 <text x="964.0" y="154.0" font-size="9" font-weight="400" fill="#666" text-anchor="end">голова ←   → ноги</text>
 <path d="M478,174 L791.2,174 C802.2,189 820.2,189 831.2,174 L968,174" fill="none" stroke="#c9a68c" stroke-width="3" />
 <rect x="478.0" y="165.0" width="490.0" height="9.0" rx="0" fill="#fbf1e8" stroke="none" stroke-width="1" />
-<text x="482.0" y="160.0" font-size="9" font-weight="400" fill="#666" text-anchor="start">передняя брюшная стенка</text>
+<text x="540.0" y="160.0" font-size="9" font-weight="400" fill="#666" text-anchor="start">передняя брюшная стенка</text>
 <line x1="698.5" y1="165.0" x2="698.5" y2="180.0" stroke="#a8977a" stroke-width="3"/>
 <text x="698.5" y="160.0" font-size="8.8" font-weight="400" fill="#666" text-anchor="middle">рёберная дуга</text>
 <path d="M486,180 C507.4,164 556.4,176 605.4,250 C625.0,278 664.2,294 713.2,292 C638.0,294 664.0,258 672.0,196 C675.0,188 676.0,184 674.0,180 L486,180 Z" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.6" />
@@ -68,7 +68,7 @@
 <text x="964.0" y="362.0" font-size="9" font-weight="400" fill="#666" text-anchor="end">голова ←   → ноги</text>
 <path d="M478,382 L791.2,382 C802.2,397 820.2,397 831.2,382 L968,382" fill="none" stroke="#c9a68c" stroke-width="3" />
 <rect x="478.0" y="373.0" width="490.0" height="9.0" rx="0" fill="#fbf1e8" stroke="none" stroke-width="1" />
-<text x="482.0" y="368.0" font-size="9" font-weight="400" fill="#666" text-anchor="start">передняя брюшная стенка</text>
+<text x="540.0" y="368.0" font-size="9" font-weight="400" fill="#666" text-anchor="start">передняя брюшная стенка</text>
 <line x1="698.5" y1="373.0" x2="698.5" y2="388.0" stroke="#a8977a" stroke-width="3"/>
 <text x="698.5" y="368.0" font-size="8.8" font-weight="400" fill="#666" text-anchor="middle">рёберная дуга</text>
 <path d="M486,388 C507.4,372 556.4,384 605.4,458 C625.0,486 664.2,502 713.2,500 C785.0,502 811.0,466 819.0,404 C822.0,396 823.0,392 821.0,388 L486,388 Z" fill="#d9a98a" stroke="#8a4b2c" stroke-width="1.6" />

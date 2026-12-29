@@ -15,7 +15,7 @@
 <circle cx="180.0" cy="204.0" r="4.0" fill="#a0622a" stroke="none" stroke-width="1" />
 <circle cx="194.0" cy="196.0" r="4.0" fill="#a0622a" stroke="none" stroke-width="1" />
 <path d="M156,200 L316,200" fill="none" stroke="#a0622a" stroke-width="3" marker-end="url(#ar)" stroke-linecap="round"/>
-<text x="226.0" y="178.0" font-size="12.5" font-weight="700" fill="#a0622a" text-anchor="middle" class="halo">паратгормон</text>
+<text x="238.0" y="178.0" font-size="12.5" font-weight="700" fill="#a0622a" text-anchor="middle" class="halo">паратгормон</text>
 <rect x="346.0" y="160.0" width="110.0" height="160.0" rx="14" fill="#fde8e8" stroke="#c0392b" stroke-width="2" />
 <rect x="350.0" y="247.8" width="102.0" height="70.2" rx="10" fill="#f6c3c3" stroke="none" stroke-width="1" />
 <circle cx="362.0" cy="310.0" r="4.0" fill="#fff" stroke="#c0392b" stroke-width="1.2" />
