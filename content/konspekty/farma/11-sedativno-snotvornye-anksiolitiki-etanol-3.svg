@@ -13,7 +13,7 @@
 <text x="238.0" y="188.0" font-size="12.5" fill="#64748b" font-family="Onest" font-weight="500" text-anchor="start">наркотическая широта мала: от сна до угнетения дыхания — один шаг</text>
 <text x="30.0" y="256.0" font-size="13.5" fill="#8a5a1b" font-family="Onest" font-weight="700" text-anchor="start">Этанол</text>
 <rect x="238.0" y="230" width="262.8" height="42" fill="#e8f3ec" stroke="#1f7a4d" stroke-width="1.4"/>
-<text x="369.4" y="256.0" font-size="13" fill="#1f7a4d" font-family="Onest" font-weight="600" text-anchor="middle">седативное</text>
+<text x="369.4" y="256.0" font-size="13" fill="#1f7a4d" font-family="Onest" font-weight="600" text-anchor="middle">седативное</text><text x="712.5" y="256.0" font-size="13" fill="#6d3fa0" font-family="Onest" font-weight="600" text-anchor="middle">наркоз</text>
 <rect x="500.8" y="230" width="160.6" height="42" fill="#dbe7f6" stroke="#1d4f91" stroke-width="1.4"/>
 <text x="581.1" y="256.0" font-size="13" fill="#1d4f91" font-family="Onest" font-weight="600" text-anchor="middle">снотворное</text>
 <rect x="661.4" y="230" width="102.2" height="42" fill="#efe6f8" stroke="#6d3fa0" stroke-width="1.4"/>
