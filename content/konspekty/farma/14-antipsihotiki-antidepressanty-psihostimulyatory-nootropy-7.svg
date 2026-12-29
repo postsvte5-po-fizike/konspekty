@@ -16,18 +16,19 @@
 <rect x="158" y="194" width="52" height="18" rx="9" fill="#b9770e"/>
 <text x="184.0" y="207.0" font-size="10" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО-А</text>
 <path d="M112,192 L134,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
-<circle cx="146" cy="174" r="3" fill="#d35400"/>
-<path d="M143,171 L149,177 M149,171 L143,177" stroke="#222222" stroke-width="1.2"/>
-<circle cx="156" cy="174" r="3" fill="#d35400"/>
-<path d="M153,171 L159,177 M159,171 L153,177" stroke="#222222" stroke-width="1.2"/>
-<circle cx="166" cy="174" r="3" fill="#d35400"/>
-<path d="M163,171 L169,177 M169,171 L163,177" stroke="#222222" stroke-width="1.2"/>
-<circle cx="146" cy="184" r="3" fill="#d35400"/>
-<path d="M143,181 L149,187 M149,181 L143,187" stroke="#222222" stroke-width="1.2"/>
-<circle cx="156" cy="184" r="3" fill="#d35400"/>
+<circle cx="164" cy="220" r="3" fill="#d35400"/>
+<path d="M161,217 L167,223 M167,217 L161,223" stroke="#222222" stroke-width="1.2"/>
+<circle cx="174" cy="220" r="3" fill="#d35400"/>
+<path d="M171,217 L177,223 M177,217 L171,223" stroke="#222222" stroke-width="1.2"/>
+<circle cx="184" cy="220" r="3" fill="#d35400"/>
+<path d="M181,217 L187,223 M187,217 L181,223" stroke="#222222" stroke-width="1.2"/>
+<circle cx="194" cy="220" r="3" fill="#d35400"/>
+<path d="M191,217 L197,223 M197,217 L191,223" stroke="#222222" stroke-width="1.2"/>
+<circle cx="204" cy="220" r="3" fill="#d35400"/>
 <path d="M234,192 L270,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
 <circle cx="240" cy="184" r="3" fill="#d35400"/>
-<text x="252.0" y="210.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">почти ничего</text>
+<text x="254.0" y="209.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">почти</text>
+<text x="254.0" y="220.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">ничего</text>
 <ellipse cx="340" cy="202" rx="62" ry="46" fill="#fff6ec" stroke="#c9a68c" stroke-width="1.6"/>
 <text x="340.0" y="172.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">адренергическое окончание</text>
 <circle cx="310" cy="196" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="306" cy="193" r="2.2" fill="#c0392b"/><circle cx="314" cy="192" r="2.2" fill="#c0392b"/><circle cx="310" cy="200" r="2.2" fill="#c0392b"/>
@@ -35,7 +36,7 @@
 <circle cx="368" cy="198" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="364" cy="195" r="2.2" fill="#c0392b"/><circle cx="372" cy="194" r="2.2" fill="#c0392b"/><circle cx="368" cy="202" r="2.2" fill="#c0392b"/>
 <rect x="320" y="226" width="40" height="14" rx="7" fill="#b9770e"/>
 <text x="340.0" y="236.0" font-size="9" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО</text>
-<text x="340.0" y="252.0" font-size="8.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">лишний НА разрушается</text>
+<text x="374.0" y="258.0" font-size="8.5" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">лишний НА разрушается</text>
 <path d="M272,192 L276,196" stroke="#d35400" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m0)"/>
 <circle cx="310" cy="268" r="3" fill="#c0392b"/>
 <circle cx="324" cy="268" r="3" fill="#c0392b"/>
@@ -69,18 +70,18 @@
 <text x="664.0" y="207.0" font-size="10" fill="#ffffff" font-weight="bold" text-anchor="middle">МАО-А</text>
 <rect x="684" y="188" width="12" height="12" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
 <path d="M592,192 L614,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
-<circle cx="626" cy="174" r="3" fill="#d35400"/>
-<circle cx="636" cy="174" r="3" fill="#d35400"/>
-<circle cx="646" cy="174" r="3" fill="#d35400"/>
-<circle cx="626" cy="184" r="3" fill="#d35400"/>
-<circle cx="636" cy="184" r="3" fill="#d35400"/>
+<circle cx="644" cy="220" r="3" fill="#d35400"/>
+<circle cx="654" cy="220" r="3" fill="#d35400"/>
+<circle cx="664" cy="220" r="3" fill="#d35400"/>
+<circle cx="674" cy="220" r="3" fill="#d35400"/>
+<circle cx="684" cy="220" r="3" fill="#d35400"/>
 <path d="M714,192 L750,192" stroke="#d35400" stroke-width="2" marker-end="url(#m0)"/>
 <circle cx="720" cy="184" r="3" fill="#d35400"/>
 <circle cx="727" cy="184" r="3" fill="#d35400"/>
 <circle cx="734" cy="184" r="3" fill="#d35400"/>
 <circle cx="741" cy="184" r="3" fill="#d35400"/>
 <circle cx="748" cy="184" r="3" fill="#d35400"/>
-<text x="732.0" y="210.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">в кровь</text>
+<text x="734.0" y="209.0" font-size="9.5" fill="#d35400" font-weight="normal" text-anchor="middle" font-style="italic">в кровь</text>
 <ellipse cx="820" cy="202" rx="62" ry="46" fill="#fff6ec" stroke="#c9a68c" stroke-width="1.6"/>
 <text x="820.0" y="172.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">адренергическое окончание</text>
 <circle cx="790" cy="196" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="786" cy="193" r="2.2" fill="#c0392b"/><circle cx="794" cy="192" r="2.2" fill="#c0392b"/><circle cx="790" cy="200" r="2.2" fill="#c0392b"/>

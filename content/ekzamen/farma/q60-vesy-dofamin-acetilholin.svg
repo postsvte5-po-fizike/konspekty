@@ -108,7 +108,7 @@
 <circle cx="941.9" cy="218.1" r="4" fill="#5d7fa6"/>
 <circle cx="951.9" cy="218.1" r="4" fill="#5d7fa6"/>
 <text x="946.9" y="242.1" font-size="11" fill="#5d7fa6" font-weight="bold" text-anchor="middle">АХ</text>
-<path d="M790,238 C786,222 790,206 794,192" fill="none" stroke="#6b3fa0" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m0)"/>
+<path d="M790,240 C788,230 790,218 793,207" fill="none" stroke="#6b3fa0" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#m0)"/>
 <text x="772.0" y="254.0" font-size="9.5" fill="#6b3fa0" font-weight="bold" text-anchor="start">леводопа → ДА</text>
 <text x="774.0" y="270.0" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">Дофамина мало (гибель нейронов</text>
 <text x="774.0" y="285.5" font-size="12" fill="#222222" font-weight="normal" text-anchor="start">чёрной субстанции) → тот же перевес</text>
