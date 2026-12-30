@@ -8,7 +8,7 @@
 <text x="880.0" y="112.0" font-size="16" fill="#4b5563" font-weight="bold" text-anchor="middle">через 5–7 дней</text>
 <text x="880.0" y="132.0" font-size="16" fill="#4b5563" font-weight="bold" text-anchor="middle">подряд</text>
 <text x="24.0" y="182.0" font-size="18" fill="#1d4f91" font-weight="bold" text-anchor="start">Короткого действия</text>
-<text x="24.0" y="206.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">мидазолам, залеплон</text>
+<text x="24.0" y="206.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">мидазолам</text>
 <text x="24.0" y="226.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">(t½ меньше 6 ч)</text>
 <path d="M284.0,160 L392.0,160 L378.0,272 L298.0,272 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2.2"/>
 <path d="M291.0,216.0 L385.0,216.0 L378.0,272 L298.0,272 Z" fill="#1d4f91" opacity="0.5"/>
@@ -37,10 +37,11 @@
 <path d="M466.0,216.0 l-10,-6 v12 Z" fill="#94a3b8"/>
 <text x="434.0" y="206.0" font-size="16" fill="#4b5563" font-weight="bold" text-anchor="middle">ночь, 8 ч</text>
 <text x="24.0" y="336.0" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="start">Наутро чисто — последействия нет; зато феномен «отдачи» самый выраженный</text>
-<text x="24.0" y="400.0" font-size="18" fill="#1f7a4d" font-weight="bold" text-anchor="start">Средней длительности</text>
-<text x="24.0" y="424.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">оксазепам, лоразепам,</text>
-<text x="24.0" y="444.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">темазепам, нитразепам</text>
-<text x="24.0" y="464.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">(t½ 6–24 ч)</text>
+<text x="24.0" y="400.0" font-size="18" fill="#1f7a4d" font-weight="bold" text-anchor="start">Средней</text>
+<text x="24.0" y="422.0" font-size="18" fill="#1f7a4d" font-weight="bold" text-anchor="start">продолжительности</text>
+<text x="24.0" y="446.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">оксазепам, лоразепам,</text>
+<text x="24.0" y="466.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">альпразолам, нитразепам</text>
+<text x="24.0" y="486.0" font-size="16" fill="#4b5563" font-weight="normal" text-anchor="start">(t½ 6–24 ч)</text>
 <path d="M284.0,378 L392.0,378 L378.0,490 L298.0,490 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2.2"/>
 <path d="M291.0,434.0 L385.0,434.0 L378.0,490 L298.0,490 Z" fill="#1f7a4d" opacity="0.5"/>
 <line x1="291.0" y1="434.0" x2="385.0" y2="434.0" stroke="#1f7a4d" stroke-width="2.6"/>
@@ -89,5 +90,5 @@
 <path d="M334,715 Q270,713 264,715" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 3"/>
 <ellipse cx="264" cy="722" rx="4.6" ry="6.4" fill="#8a5a1b" opacity="0.8"/>
 <text x="24.0" y="772.0" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="start">Последействие днём и кумуляция, особенно у пожилых</text>
-<text x="500.0" y="812.0" font-size="18" fill="#6b4a07" font-weight="bold" text-anchor="middle">Как снотворное лучше препарат, который к утру уже вышел:</text>
-<text x="500.0" y="836.0" font-size="18" fill="#6b4a07" font-weight="bold" text-anchor="middle">оксазепам, лоразепам, темазепам</text></svg>
+<text x="500.0" y="812.0" font-size="18" fill="#6b4a07" font-weight="bold" text-anchor="middle">Как снотворное лучше препарат средней продолжительности:</text>
+<text x="500.0" y="836.0" font-size="18" fill="#6b4a07" font-weight="bold" text-anchor="middle">к утру его остаётся мало, последействие меньше</text></svg>
