@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 760" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
-<rect x="0" y="0" width="1000" height="760" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 770" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="770" fill="#ffffff"/>
 <defs><marker id="m0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f5fa7"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e8449"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a6a6a"/></marker></defs>
-<text x="40.0" y="36.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">Литий в организме: почему его уровень зависит от натрия и что он задевает по пути</text>
-<text x="40.0" y="60.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Слева — два нефрона на разрезе почки (корковый и юкстамедуллярный) и четыре места, где решается судьба иона лития;</text>
-<text x="40.0" y="76.9" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">в центре — где этот участок в почке и что происходит в каждом месте; справа — шкала концентраций и периферические мишени.</text>
+<text x="40.0" y="38.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">Литий в организме: почему его уровень зависит от натрия и что он задевает по пути</text>
+<text x="40.0" y="66.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start">Слева — нефрон и четыре места, где решается судьба лития; справа — шкала концентраций и мишени.</text>
 <g transform="translate(26,92) scale(3.0)"><defs id="kn_defs2">
     <linearGradient id="kn_linearGradient1132">
       <stop style="stop-color:#d09583;stop-opacity:1;" offset="0" id="kn_stop1128" />
@@ -120,137 +119,115 @@
     </g>
   </g>
 
-<text x="3.0" y="20.0" font-size="3.8" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.14" stroke-linejoin="round" paint-order="stroke" font-style="italic">корковое</text>
-<text x="3.0" y="24.5" font-size="3.8" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.14" stroke-linejoin="round" paint-order="stroke" font-style="italic">вещество</text>
-<text x="3.0" y="84.0" font-size="3.8" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.14" stroke-linejoin="round" paint-order="stroke" font-style="italic">мозговое</text>
-<text x="3.0" y="88.5" font-size="3.8" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.14" stroke-linejoin="round" paint-order="stroke" font-style="italic">вещество</text>
-<text x="3.0" y="93.0" font-size="3.8" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.14" stroke-linejoin="round" paint-order="stroke" font-style="italic">(пирамида)</text>
-<text x="86.0" y="176.0" font-size="3.6" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.08" stroke-linejoin="round" paint-order="stroke" font-style="italic">сосочек →</text>
-<text x="86.0" y="180.5" font-size="3.6" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.08" stroke-linejoin="round" paint-order="stroke" font-style="italic">малая чашечка</text>
-<text x="62.0" y="8.0" font-size="3.4" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="1.02" stroke-linejoin="round" paint-order="stroke" font-style="italic">капсула почки</text>
-<circle cx="80.5" cy="17" r="2.3" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/><text x="80.5" y="17.95" font-size="2.2" fill="#ffffff" font-weight="bold" text-anchor="middle">Li</text>
-<circle cx="78" cy="44" r="2.3" fill="#2f5fa7" stroke="#ffffff" stroke-width="0.4"/><text x="78" y="44.95" font-size="2.2" fill="#ffffff" font-weight="bold" text-anchor="middle">Na</text>
+<circle cx="80.5" cy="17" r="2.3" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/>
+<circle cx="78" cy="44" r="2.3" fill="#2f5fa7" stroke="#ffffff" stroke-width="0.4"/>
 <path d="M80.6,44 L86.5,44" stroke="#2f5fa7" stroke-width="0.7" marker-end="url(#m0)"/>
-<circle cx="78" cy="52" r="2.3" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/><text x="78" y="52.95" font-size="2.2" fill="#ffffff" font-weight="bold" text-anchor="middle">Li</text>
+<circle cx="78" cy="52" r="2.3" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/>
 <path d="M80.6,52 L86.5,52" stroke="#1e8449" stroke-width="0.7" marker-end="url(#m1)"/>
-<circle cx="78" cy="60" r="2.3" fill="#2f5fa7" stroke="#ffffff" stroke-width="0.4"/><text x="78" y="60.95" font-size="2.2" fill="#ffffff" font-weight="bold" text-anchor="middle">Na</text>
+<circle cx="78" cy="60" r="2.3" fill="#2f5fa7" stroke="#ffffff" stroke-width="0.4"/>
 <path d="M80.6,60 L86.5,60" stroke="#2f5fa7" stroke-width="0.7" marker-end="url(#m0)"/>
-<circle cx="78" cy="68" r="2.3" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/><text x="78" y="68.95" font-size="2.2" fill="#ffffff" font-weight="bold" text-anchor="middle">Li</text>
+<circle cx="78" cy="68" r="2.3" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/>
 <path d="M80.6,68 L86.5,68" stroke="#1e8449" stroke-width="0.7" marker-end="url(#m1)"/>
 <rect x="60.6" y="104" width="3.2" height="6.5" rx="1" fill="#2f5fa7"/>
 <rect x="60.5" y="99.89999999999999" width="3.4" height="3.4" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
-<circle cx="57.6" cy="114" r="2.0" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/><text x="57.6" y="114.95" font-size="2.2" fill="#ffffff" font-weight="bold" text-anchor="middle">Li</text>
+<circle cx="57.6" cy="114" r="2.0" fill="#1e8449" stroke="#ffffff" stroke-width="0.4"/>
 <path d="M57.6,124 L57.6,140" stroke="#2f5fa7" stroke-width="0.9" stroke-dasharray="1.6 1" marker-end="url(#m0)"/>
-<text x="52.5" y="134.0" font-size="3.2" fill="#2f5fa7" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="0.96" stroke-linejoin="round" paint-order="stroke">H₂O</text>
-<rect x="63.3" y="26.8" width="3.4" height="3.4" rx="2" fill="#b9770e" stroke="#ffffff" stroke-width="1"/>
-<line x1="102.4" y1="14" x2="83" y2="18" stroke="#8a8a8a" stroke-width="0.35"/>
-<circle cx="106" cy="14" r="3.4" fill="#ffffff" stroke="#6a6a6a" stroke-width="2.4"/><text x="106.0" y="15.4" font-size="3.8" fill="#6a6a6a" font-weight="bold" text-anchor="middle">A</text>
-<line x1="102.4" y1="56" x2="88" y2="56" stroke="#8a8a8a" stroke-width="0.35"/>
-<circle cx="106" cy="56" r="3.4" fill="#ffffff" stroke="#1e8449" stroke-width="2.4"/><text x="106.0" y="57.4" font-size="3.8" fill="#1e8449" font-weight="bold" text-anchor="middle">B</text>
-<line x1="102.4" y1="34" x2="67" y2="29" stroke="#8a8a8a" stroke-width="0.35"/>
-<circle cx="106" cy="34" r="3.4" fill="#ffffff" stroke="#b9770e" stroke-width="2.4"/><text x="106.0" y="35.4" font-size="3.8" fill="#b9770e" font-weight="bold" text-anchor="middle">D</text>
-<line x1="102.4" y1="108" x2="65" y2="106" stroke="#8a8a8a" stroke-width="0.35"/>
-<circle cx="106" cy="108" r="3.4" fill="#ffffff" stroke="#2f5fa7" stroke-width="2.4"/><text x="106.0" y="109.4" font-size="3.8" fill="#2f5fa7" font-weight="bold" text-anchor="middle">C</text></g>
-<text x="410.0" y="98.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">Где этот участок в почке</text>
-<path d="M520.0,100.0 C532.3,99.7 552.0,101.3 564.0,108.0 C576.0,114.7 586.0,127.0 592.0,140.0 C598.0,153.0 600.0,170.0 600.0,186.0 C600.0,202.0 597.3,220.3 592.0,236.0 C586.7,251.7 578.7,270.3 568.0,280.0 C557.3,289.7 540.3,293.3 528.0,294.0 C515.7,294.7 502.7,290.3 494.0,284.0 C485.3,277.7 478.0,265.7 476.0,256.0 C474.0,246.3 478.3,233.3 482.0,226.0 C485.7,218.7 495.3,219.3 498.0,212.0 C500.7,204.7 501.0,190.3 498.0,182.0 C495.0,173.7 484.0,170.0 480.0,162.0 C476.0,154.0 472.3,142.7 474.0,134.0 C475.7,125.3 482.3,115.7 490.0,110.0 C497.7,104.3 507.7,100.3 520.0,100.0 Z" fill="#e7b9a6" stroke="#9c5a44" stroke-width="1.6"/>
-<path d="M526.0,119.2 C535.9,118.9 551.6,120.3 561.2,125.6 C570.8,130.9 578.8,140.8 583.6,151.2 C588.4,161.6 590.0,175.2 590.0,188.0 C590.0,200.8 587.9,215.5 583.6,228.0 C579.3,240.5 572.9,255.5 564.4,263.2 C555.9,270.9 542.3,273.9 532.4,274.4 C522.5,274.9 512.1,271.5 505.2,266.4 C498.3,261.3 492.4,251.7 490.8,244.0 C489.2,236.3 492.7,225.9 495.6,220.0 C498.5,214.1 506.3,214.7 508.4,208.8 C510.5,202.9 510.8,191.5 508.4,184.8 C506.0,178.1 497.2,175.2 494.0,168.8 C490.8,162.4 487.9,153.3 489.2,146.4 C490.5,139.5 495.9,131.7 502.0,127.2 C508.1,122.7 516.1,119.5 526.0,119.2 Z" fill="#d99a85" stroke="none"/>
-<path d="M558.6,141.2 Q550.8,130.3 532.1,127.2 L526.6,169.5 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
-<path d="M574.3,174.0 Q573.5,160.6 559.3,148.0 L532.1,181.0 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
-<path d="M574.0,211.0 Q580.0,199.0 574.0,181.0 L534.0,196.0 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
-<path d="M559.3,244.0 Q570.5,236.6 574.3,218.0 L532.1,211.0 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
-<path d="M532.1,264.8 Q545.5,264.5 558.6,250.8 L526.6,222.5 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
-<path d="M514,156 C540,166 542,226 514,240 C498,226 492,206 486,204 C492,192 498,168 514,156 Z" fill="#f4e6b8" stroke="#a88a3a" stroke-width="1"/>
-<path d="M490,204 C474,236 480,276 476,314" fill="none" stroke="#a88a3a" stroke-width="6" stroke-linecap="round"/>
-<path d="M490,204 C474,236 480,276 476,314" fill="none" stroke="#f4e6b8" stroke-width="3.6" stroke-linecap="round"/>
-<path d="M494,190 C468,186 450,182 434,184" fill="none" stroke="#c0392b" stroke-width="4.5" stroke-linecap="round"/>
-<path d="M494,198 C468,200 450,204 434,202" fill="none" stroke="#2f5fa7" stroke-width="5" stroke-linecap="round"/>
-<rect x="560" y="122" width="30" height="58" fill="none" stroke="#222222" stroke-width="1.4" stroke-dasharray="4 2" transform="rotate(-38 575 151)"/>
-<text x="414.0" y="330.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">артерия, вена, мочеточник; рамка —</text>
-<text x="414.0" y="342.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">участок слева (кора → сосочек)</text>
-<circle cx="420" cy="368" r="9" fill="#ffffff" stroke="#6a6a6a" stroke-width="2.4"/><text x="420.0" y="372.0" font-size="11" fill="#6a6a6a" font-weight="bold" text-anchor="middle">A</text>
-<text x="436.0" y="372.0" font-size="12" fill="#6a6a6a" font-weight="bold" text-anchor="start">Клубочек</text>
-<text x="436.0" y="388.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">Li⁺ не связан с белками —</text>
-<text x="436.0" y="401.5" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">фильтруется свободно.</text>
-<circle cx="420" cy="421.0" r="9" fill="#ffffff" stroke="#1e8449" stroke-width="2.4"/><text x="420.0" y="425.0" font-size="11" fill="#1e8449" font-weight="bold" text-anchor="middle">B</text>
-<text x="436.0" y="425.0" font-size="12" fill="#1e8449" font-weight="bold" text-anchor="start">Проксимальный каналец</text>
-<text x="436.0" y="441.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">Около 4/5 Li⁺ реабсорбируется вместе</text>
-<text x="436.0" y="454.5" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">с Na⁺. Мало натрия → почка</text>
-<text x="436.0" y="468.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">возвращает больше Na⁺ — и Li⁺ →</text>
-<text x="436.0" y="481.5" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">уровень растёт.</text>
-<circle cx="420" cy="501.0" r="9" fill="#ffffff" stroke="#b9770e" stroke-width="2.4"/><text x="420.0" y="505.0" font-size="11" fill="#b9770e" font-weight="bold" text-anchor="middle">D</text>
-<text x="436.0" y="505.0" font-size="12" fill="#b9770e" font-weight="bold" text-anchor="start">Дистальный каналец</text>
-<text x="436.0" y="521.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">Тиазиды блокируют</text>
-<text x="436.0" y="534.5" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">Na⁺Cl⁻-котранспортёр → потеря натрия</text>
-<text x="436.0" y="548.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">→ компенсаторно растёт реабсорбция в</text>
-<text x="436.0" y="561.5" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">B → литий задерживается.</text>
-<circle cx="420" cy="581.0" r="9" fill="#ffffff" stroke="#2f5fa7" stroke-width="2.4"/><text x="420.0" y="585.0" font-size="11" fill="#2f5fa7" font-weight="bold" text-anchor="middle">C</text>
-<text x="436.0" y="585.0" font-size="12" fill="#2f5fa7" font-weight="bold" text-anchor="start">Собирательная трубочка</text>
-<text x="436.0" y="601.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">Li⁺ ослабляет ответ на АДГ → вода не</text>
-<text x="436.0" y="614.5" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">возвращается → полиурия, жажда</text>
-<text x="436.0" y="628.0" font-size="10.8" fill="#222222" font-weight="normal" text-anchor="start">(нефрогенный несахарный диабет).</text>
-<text x="640.0" y="92.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">Концентрация лития в плазме</text>
-<rect x="652" y="315.7" width="40" height="62.3" fill="#e6e6e6" stroke="#bbbbbb" stroke-width="0.8"/>
-<text x="702.0" y="350.8" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">ниже цели</text>
-<rect x="652" y="294.9" width="40" height="20.8" fill="#cfe9d8" stroke="#bbbbbb" stroke-width="0.8"/>
-<text x="702.0" y="309.3" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">цель поддерживающей терапии</text>
-<rect x="652" y="253.4" width="40" height="41.5" fill="#eef6d8" stroke="#bbbbbb" stroke-width="0.8"/>
-<text x="702.0" y="278.2" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">при острой мании — может быть выше</text>
-<rect x="652" y="108.0" width="40" height="145.4" fill="#f6d5d0" stroke="#bbbbbb" stroke-width="0.8"/>
-<text x="702.0" y="128.8" font-size="11" fill="#222222" font-weight="bold" text-anchor="start">риск интоксикации растёт</text>
-<text x="646.0" y="319.7" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">0,6</text>
-<text x="646.0" y="298.9" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">0,8</text>
-<text x="646.0" y="257.4" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">1,2</text>
-<text x="646.0" y="118.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">ммоль/л</text>
-<text x="702.0" y="149.5" font-size="10" fill="#b03a2e" font-weight="normal" text-anchor="start">понос, рвота, крупный тремор,</text>
-<text x="702.0" y="161.5" font-size="10" fill="#b03a2e" font-weight="normal" text-anchor="start">слабость, атаксия, дизартрия →</text>
-<text x="702.0" y="173.5" font-size="10" fill="#b03a2e" font-weight="normal" text-anchor="start">судороги, кома, аритмии.</text>
-<text x="702.0" y="323.3" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">кровь — через 12 ч после приёма</text>
-<text x="702.0" y="334.8" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">(КР РФ 2025, NICE CG185)</text>
-<text x="702.0" y="215.8" font-size="9.5" fill="#b03a2e" font-weight="normal" text-anchor="start">учебник кафедры: не выше 1,6 мэкв/л;</text>
-<text x="702.0" y="227.3" font-size="9.5" fill="#b03a2e" font-weight="normal" text-anchor="start">осторожнее: при атаксии, крупном треморе,</text>
-<text x="702.0" y="238.8" font-size="9.5" fill="#b03a2e" font-weight="normal" text-anchor="start">спутанности — уровень срочно, токсичность</text>
-<text x="702.0" y="250.3" font-size="9.5" fill="#b03a2e" font-weight="normal" text-anchor="start">бывает и при «нормальном» результате</text>
-<text x="640.0" y="418.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">Периферические мишени</text>
-<rect x="659" y="434" width="10" height="52" rx="4" fill="#f1e6dc" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="438" x2="669" y2="438" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="445" x2="669" y2="445" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="452" x2="669" y2="452" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="459" x2="669" y2="459" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="466" x2="669" y2="466" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="473" x2="669" y2="473" stroke="#9c8a7a" stroke-width="1"/>
-<line x1="659" y1="480" x2="669" y2="480" stroke="#9c8a7a" stroke-width="1"/>
-<path d="M660.0,440.0 C658.5,438.0 651.5,440.7 649.0,444.0 C646.5,447.3 645.0,454.3 645.0,460.0 C645.0,465.7 646.8,475.7 649.0,478.0 C651.2,480.3 656.5,477.7 658.0,474.0 C659.5,470.3 657.7,461.7 658.0,456.0 C658.3,450.3 661.5,442.0 660.0,440.0 Z" fill="#e98a8a" stroke="#c0392b" stroke-width="1.1" opacity="0.92"/>
-<path d="M668.0,440.0 C669.5,438.0 676.5,440.7 679.0,444.0 C681.5,447.3 683.0,454.3 683.0,460.0 C683.0,465.7 681.2,475.7 679.0,478.0 C676.8,480.3 671.5,477.7 670.0,474.0 C668.5,470.3 670.3,461.7 670.0,456.0 C669.7,450.3 666.5,442.0 668.0,440.0 Z" fill="#e98a8a" stroke="#c0392b" stroke-width="1.1" opacity="0.92"/>
-<rect x="657" y="462" width="14" height="8" rx="3" fill="#e98a8a" stroke="#c0392b" stroke-width="1"/>
-<text x="700.0" y="452.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">Щитовидная железа: ↓ йодирование</text>
-<text x="700.0" y="465.5" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">тирозина → гипотиреоз, зоб.</text>
-<circle cx="664" cy="522" r="15" fill="#f6eaf3" stroke="#b48f7e" stroke-width="1.1"/>
-<circle cx="657" cy="519" r="3" fill="#6b3fa0" opacity="0.9"/>
-<circle cx="664" cy="526" r="3" fill="#6b3fa0" opacity="0.9"/>
-<circle cx="671" cy="519" r="3" fill="#6b3fa0" opacity="0.9"/>
-<circle cx="666" cy="514" r="3" fill="#6b3fa0" opacity="0.9"/>
-<circle cx="654" cy="513" r="0.8" fill="#c79bc0"/>
-<circle cx="661" cy="518" r="0.8" fill="#c79bc0"/>
-<circle cx="668" cy="523" r="0.8" fill="#c79bc0"/>
-<circle cx="655" cy="528" r="0.8" fill="#c79bc0"/>
-<circle cx="662" cy="515" r="0.8" fill="#c79bc0"/>
-<circle cx="669" cy="520" r="0.8" fill="#c79bc0"/>
-<circle cx="656" cy="525" r="0.8" fill="#c79bc0"/>
-<circle cx="663" cy="530" r="0.8" fill="#c79bc0"/>
-<circle cx="670" cy="517" r="0.8" fill="#c79bc0"/>
-<circle cx="657" cy="522" r="0.8" fill="#c79bc0"/>
-<path d="M657,519 L666,514 L671,519 M664,526 L657,519" stroke="#6b3fa0" stroke-width="1.2" fill="none"/>
-<text x="700.0" y="516.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">Костный мозг: стимуляция гранулоцитарного</text>
-<text x="700.0" y="529.5" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">ростка → нейтрофилёз (не инфекция).</text>
-<path d="M664,556 C654,570 656,580 664,580 C672,580 674,570 664,556 Z" fill="#eef4fb" stroke="#2f5fa7" stroke-width="1.2"/>
-<text x="700.0" y="568.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">Молоко: литий выделяется с ним →</text>
-<text x="700.0" y="581.5" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">интоксикация ребёнка при кормлении.</text>
-<rect x="640" y="598" width="345" height="60" rx="8" fill="#eef7f0" stroke="#2e7d5b" stroke-width="1"/>
-<text x="652.0" y="616.0" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="start">Интоксикация: отменить, определить уровень, NaCl в/в</text>
-<text x="652.0" y="629.5" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="start">(натрий вытесняет литий из реабсорбции), при тяжёлой —</text>
-<text x="652.0" y="643.0" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="start">гемодиализ: ион мал и не связан с белками.</text>
-<text x="40.0" y="712.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">Основа нефрона — Holly Fischer, «Kidney Nephron», Wikimedia Commons, CC BY 3.0 (английские подписи убраны; ионы, места действия и подписи добавлены).</text>
-<text x="40.0" y="726.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">Почка, щитовидная железа и нейтрофил — свои схемы. Сверить: Харкевич Д.А. «Основы фармакологии», гл. 11.3.1 (с. 75–76); строение нефрона и почки —</text>
-<text x="40.0" y="740.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">атлас Неттера. Механизм в собирательной трубочке, действие тиазидов, целевые концентрации (КР РФ «Биполярное аффективное расстройство», 2025; NICE</text>
-<text x="40.0" y="754.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">CG185) и гемодиализ — внешний источник.</text>
+<rect x="63.3" y="26.8" width="3.4" height="3.4" rx="2" fill="#b9770e" stroke="#ffffff" stroke-width="1"/></g>
+<text x="36.0" y="152.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">корковое</text>
+<text x="36.0" y="171.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">вещество</text>
+<text x="36.0" y="346.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">мозговое</text>
+<text x="36.0" y="365.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">вещество</text>
+<text x="36.0" y="384.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">(пирамида)</text>
+<text x="183.5" y="499.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">H₂O</text>
+<circle cx="418" cy="95" r="6" fill="#1e8449"/><text x="430.0" y="100.0" font-size="16" fill="#1e8449" font-weight="bold" text-anchor="start">Li⁺</text><circle cx="478" cy="95" r="6" fill="#2f5fa7"/><text x="490.0" y="100.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="start">Na⁺</text>
+<line x1="406" y1="119" x2="263.0" y2="156.5" stroke="#8a8a8a" stroke-width="1.1"/>
+<circle cx="263.0" cy="156.5" r="1.8" fill="#8a8a8a"/>
+<text x="412.0" y="124.0" font-size="16" fill="#6a6a6a" font-weight="bold" text-anchor="start">клубочек:</text>
+<text x="412.0" y="144.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">Li⁺ не связан с белками —</text>
+<text x="412.0" y="164.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">фильтруется свободно</text>
+<line x1="406" y1="201" x2="224.0" y2="177.5" stroke="#8a8a8a" stroke-width="1.1"/>
+<circle cx="224.0" cy="177.5" r="1.8" fill="#8a8a8a"/>
+<text x="412.0" y="206.0" font-size="16" fill="#b9770e" font-weight="bold" text-anchor="start">дистальный каналец:</text>
+<text x="412.0" y="226.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">тиазиды → потеря натрия →</text>
+<text x="412.0" y="246.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">литий задерживается</text>
+<line x1="406" y1="283" x2="281.0" y2="260.0" stroke="#8a8a8a" stroke-width="1.1"/>
+<circle cx="281.0" cy="260.0" r="1.8" fill="#8a8a8a"/>
+<text x="412.0" y="288.0" font-size="16" fill="#1e8449" font-weight="bold" text-anchor="start">проксимальный каналец:</text>
+<text x="412.0" y="308.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">около 4/5 Li⁺ реабсорбируется</text>
+<text x="412.0" y="328.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">вместе с Na⁺; мало натрия →</text>
+<text x="412.0" y="348.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">уровень Li⁺ растёт</text>
+<line x1="406" y1="399" x2="218.0" y2="410.0" stroke="#8a8a8a" stroke-width="1.1"/>
+<circle cx="218.0" cy="410.0" r="1.8" fill="#8a8a8a"/>
+<text x="412.0" y="404.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="start">собирательная трубочка:</text>
+<text x="412.0" y="424.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">Li⁺ ослабляет ответ на АДГ →</text>
+<text x="412.0" y="444.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">полиурия, жажда</text>
+<text x="412.0" y="512.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="start">Где этот участок в почке</text>
+<g transform="translate(524,612) scale(0.68)"><path d="M0.0,-96.0 C12.3,-96.3 32.0,-94.7 44.0,-88.0 C56.0,-81.3 66.0,-69.0 72.0,-56.0 C78.0,-43.0 80.0,-26.0 80.0,-10.0 C80.0,6.0 77.3,24.3 72.0,40.0 C66.7,55.7 58.7,74.3 48.0,84.0 C37.3,93.7 20.3,97.3 8.0,98.0 C-4.3,98.7 -17.3,94.3 -26.0,88.0 C-34.7,81.7 -42.0,69.7 -44.0,60.0 C-46.0,50.3 -41.7,37.3 -38.0,30.0 C-34.3,22.7 -24.7,23.3 -22.0,16.0 C-19.3,8.7 -19.0,-5.7 -22.0,-14.0 C-25.0,-22.3 -36.0,-26.0 -40.0,-34.0 C-44.0,-42.0 -47.7,-53.3 -46.0,-62.0 C-44.3,-70.7 -37.7,-80.3 -30.0,-86.0 C-22.3,-91.7 -12.3,-95.7 0.0,-96.0 Z" fill="#e7b9a6" stroke="#9c5a44" stroke-width="1.6"/>
+<path d="M6.0,-76.8 C15.9,-77.1 31.6,-75.7 41.2,-70.4 C50.8,-65.1 58.8,-55.2 63.6,-44.8 C68.4,-34.4 70.0,-20.8 70.0,-8.0 C70.0,4.8 67.9,19.5 63.6,32.0 C59.3,44.5 52.9,59.5 44.4,67.2 C35.9,74.9 22.3,77.9 12.4,78.4 C2.5,78.9 -7.9,75.5 -14.8,70.4 C-21.7,65.3 -27.6,55.7 -29.2,48.0 C-30.8,40.3 -27.3,29.9 -24.4,24.0 C-21.5,18.1 -13.7,18.7 -11.6,12.8 C-9.5,6.9 -9.2,-4.5 -11.6,-11.2 C-14.0,-17.9 -22.8,-20.8 -26.0,-27.2 C-29.2,-33.6 -32.1,-42.7 -30.8,-49.6 C-29.5,-56.5 -24.1,-64.3 -18.0,-68.8 C-11.9,-73.3 -3.9,-76.5 6.0,-76.8 Z" fill="#d99a85" stroke="none"/>
+<path d="M38.6,-54.8 Q30.8,-65.7 12.1,-68.8 L6.6,-26.5 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
+<path d="M54.3,-22.0 Q53.5,-35.4 39.3,-48.0 L12.1,-15.0 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
+<path d="M54.0,15.0 Q60.0,3.0 54.0,-15.0 L14.0,0.0 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
+<path d="M39.3,48.0 Q50.5,40.6 54.3,22.0 L12.1,15.0 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
+<path d="M12.1,68.8 Q25.5,68.5 38.6,54.8 L6.6,26.5 Z" fill="#c07b6a" stroke="#9c5a44" stroke-width="0.8"/>
+<path d="M-6,-40 C20,-30 22,30 -6,44 C-22,30 -28,10 -34,8 C-28,-4 -22,-28 -6,-40 Z" fill="#f4e6b8" stroke="#a88a3a" stroke-width="1"/>
+<path d="M-30,8 C-46,40 -40,80 -44,118" fill="none" stroke="#a88a3a" stroke-width="6" stroke-linecap="round"/>
+<path d="M-30,8 C-46,40 -40,80 -44,118" fill="none" stroke="#f4e6b8" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M-26,-6 C-52,-10 -70,-14 -86,-12" fill="none" stroke="#c0392b" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M-26,2 C-52,4 -70,8 -86,6" fill="none" stroke="#2f5fa7" stroke-width="5" stroke-linecap="round"/>
+<rect x="40" y="-74" width="30" height="58" fill="none" stroke="#222222" stroke-width="1.4" stroke-dasharray="4 2" transform="rotate(-38 55 -45)"/></g>
+<text x="670.0" y="98.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="start">Концентрация лития в плазме</text>
+<text x="720.0" y="116.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle">ммоль/л</text>
+<rect x="700" y="360.0" width="40" height="102.0" fill="#e6e6e6" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="700" y="326.0" width="40" height="34.0" fill="#cfe9d8" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="700" y="258.0" width="40" height="68.0" fill="#eef6d8" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="700" y="122.0" width="40" height="136.0" fill="#f6d5d0" stroke="#bbbbbb" stroke-width="0.8"/>
+<text x="692.0" y="365.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="end">0,6</text>
+<text x="692.0" y="331.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="end">0,8</text>
+<text x="692.0" y="263.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="end">1,2</text>
+<text x="750.0" y="186.0" font-size="16" fill="#b03a2e" font-weight="bold" text-anchor="start">выше 1,2 — риск</text>
+<text x="750.0" y="206.0" font-size="16" fill="#b03a2e" font-weight="bold" text-anchor="start">интоксикации растёт</text>
+<text x="750.0" y="288.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">при острой мании —</text>
+<text x="750.0" y="308.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">может быть выше</text>
+<text x="750.0" y="340.0" font-size="16" fill="#1e6b45" font-weight="bold" text-anchor="start">0,6–0,8 — цель</text>
+<text x="750.0" y="358.0" font-size="16" fill="#1e6b45" font-weight="bold" text-anchor="start">поддерживающей терапии</text>
+<text x="750.0" y="416.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">ниже цели</text>
+<text x="650.0" y="512.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="start">Периферические мишени</text>
+<rect x="669" y="530" width="10" height="52" rx="4" fill="#f1e6dc" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="534" x2="679" y2="534" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="541" x2="679" y2="541" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="548" x2="679" y2="548" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="555" x2="679" y2="555" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="562" x2="679" y2="562" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="569" x2="679" y2="569" stroke="#9c8a7a" stroke-width="1"/>
+<line x1="669" y1="576" x2="679" y2="576" stroke="#9c8a7a" stroke-width="1"/>
+<path d="M670.0,536.0 C668.5,534.0 661.5,536.7 659.0,540.0 C656.5,543.3 655.0,550.3 655.0,556.0 C655.0,561.7 656.8,571.7 659.0,574.0 C661.2,576.3 666.5,573.7 668.0,570.0 C669.5,566.3 667.7,557.7 668.0,552.0 C668.3,546.3 671.5,538.0 670.0,536.0 Z" fill="#e98a8a" stroke="#c0392b" stroke-width="1.1" opacity="0.92"/>
+<path d="M678.0,536.0 C679.5,534.0 686.5,536.7 689.0,540.0 C691.5,543.3 693.0,550.3 693.0,556.0 C693.0,561.7 691.2,571.7 689.0,574.0 C686.8,576.3 681.5,573.7 680.0,570.0 C678.5,566.3 680.3,557.7 680.0,552.0 C679.7,546.3 676.5,538.0 678.0,536.0 Z" fill="#e98a8a" stroke="#c0392b" stroke-width="1.1" opacity="0.92"/>
+<rect x="667" y="558" width="14" height="8" rx="3" fill="#e98a8a" stroke="#c0392b" stroke-width="1"/>
+<text x="710.0" y="550.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">щитовидная железа:</text>
+<text x="710.0" y="570.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">гипотиреоз, зоб</text>
+<circle cx="674" cy="618" r="15" fill="#f6eaf3" stroke="#b48f7e" stroke-width="1.1"/>
+<circle cx="667" cy="615" r="3" fill="#6b3fa0" opacity="0.9"/>
+<circle cx="674" cy="622" r="3" fill="#6b3fa0" opacity="0.9"/>
+<circle cx="681" cy="615" r="3" fill="#6b3fa0" opacity="0.9"/>
+<circle cx="676" cy="610" r="3" fill="#6b3fa0" opacity="0.9"/>
+<circle cx="664" cy="609" r="0.8" fill="#c79bc0"/>
+<circle cx="671" cy="614" r="0.8" fill="#c79bc0"/>
+<circle cx="678" cy="619" r="0.8" fill="#c79bc0"/>
+<circle cx="665" cy="624" r="0.8" fill="#c79bc0"/>
+<circle cx="672" cy="611" r="0.8" fill="#c79bc0"/>
+<circle cx="679" cy="616" r="0.8" fill="#c79bc0"/>
+<circle cx="666" cy="621" r="0.8" fill="#c79bc0"/>
+<circle cx="673" cy="626" r="0.8" fill="#c79bc0"/>
+<circle cx="680" cy="613" r="0.8" fill="#c79bc0"/>
+<circle cx="667" cy="618" r="0.8" fill="#c79bc0"/>
+<path d="M667,615 L676,610 L681,615 M674,622 L667,615" stroke="#6b3fa0" stroke-width="1.2" fill="none"/>
+<text x="710.0" y="612.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">костный мозг:</text>
+<text x="710.0" y="632.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">нейтрофилёз (не инфекция)</text>
+<path d="M674,658 C663,673 665,684 674,684 C683,684 685,673 674,658 Z" fill="#eef4fb" stroke="#2f5fa7" stroke-width="1.3"/>
+<text x="710.0" y="672.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">молоко: литий</text>
+<text x="710.0" y="692.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">выделяется с ним</text>
+<text x="40.0" y="722.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">Основа нефрона — Holly Fischer, «Kidney Nephron», Wikimedia Commons, CC BY 3.0 (английские подписи убраны; ионы, места действия и подписи добавлены).</text>
+<text x="40.0" y="736.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">Почка, щитовидная железа и нейтрофил — свои схемы. Сверить: Харкевич Д.А. «Основы фармакологии», гл. 11.3.1 (с. 75–76); строение нефрона и почки —</text>
+<text x="40.0" y="750.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">атлас Неттера. Механизм в собирательной трубочке, действие тиазидов, целевые концентрации (КР РФ «Биполярное аффективное расстройство», 2025; NICE</text>
+<text x="40.0" y="764.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">CG185) и гемодиализ — внешний источник.</text>
 </svg>

@@ -1,50 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 476" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
-<rect x="0" y="0" width="1000" height="476" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 800" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="800" fill="#ffffff"/>
 <defs><marker id="m0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d5b"/></marker><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a6a6a"/></marker></defs>
-<text x="40.0" y="36.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">Арипипразол — частичный агонист D₂: почему он «стабилизирует» дофаминовую систему</text>
-<text x="40.0" y="60.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Слева — кривые «концентрация — эффект» трёх типов лигандов; справа — что частичный агонист делает там, где дофамина избыток, и там, где его мало.</text>
-<line x1="70" y1="380" x2="470" y2="380" stroke="#222222" stroke-width="1.5" marker-end="url(#m3)"/>
-<line x1="70" y1="380" x2="70" y2="100" stroke="#222222" stroke-width="1.5" marker-end="url(#m3)"/>
-<text x="270.0" y="400.0" font-size="11.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle">концентрация лиганда (лог. шкала)</text>
-<text x="30" y="240.0" font-size="11.5" fill="#6a6a6a" text-anchor="middle" transform="rotate(-90 30 240.0)">активация D₂-рецептора, %</text>
-<line x1="66" y1="380.0" x2="70" y2="380.0" stroke="#222222" stroke-width="1"/>
-<text x="62.0" y="384.0" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">0</text>
-<line x1="66" y1="296.0" x2="70" y2="296.0" stroke="#222222" stroke-width="1"/>
-<text x="62.0" y="300.0" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">30</text>
-<line x1="70" y1="296.0" x2="460" y2="296.0" stroke="#d0d0d0" stroke-width="0.8" stroke-dasharray="3 3"/>
-<line x1="66" y1="100.0" x2="70" y2="100.0" stroke="#222222" stroke-width="1"/>
-<text x="62.0" y="104.0" font-size="10.5" fill="#6a6a6a" font-weight="normal" text-anchor="end">100</text>
-<line x1="70" y1="100.0" x2="460" y2="100.0" stroke="#d0d0d0" stroke-width="0.8" stroke-dasharray="3 3"/>
-<path d="M80.0,376.2 L86.2,375.6 L92.3,375.0 L98.5,374.2 L104.7,373.3 L110.8,372.3 L117.0,371.2 L123.2,369.9 L129.3,368.4 L135.5,366.7 L141.7,364.8 L147.8,362.6 L154.0,360.1 L160.2,357.3 L166.3,354.2 L172.5,350.6 L178.7,346.6 L184.8,342.2 L191.0,337.3 L197.2,331.8 L203.3,325.9 L209.5,319.4 L215.7,312.3 L221.8,304.7 L228.0,296.6 L234.2,288.0 L240.3,278.9 L246.5,269.5 L252.7,259.9 L258.8,250.0 L265.0,240.0 L271.2,230.0 L277.3,220.1 L283.5,210.5 L289.7,201.1 L295.8,192.0 L302.0,183.4 L308.2,175.3 L314.3,167.7 L320.5,160.6 L326.7,154.1 L332.8,148.2 L339.0,142.7 L345.2,137.8 L351.3,133.4 L357.5,129.4 L363.7,125.8 L369.8,122.7 L376.0,119.9 L382.2,117.4 L388.3,115.2 L394.5,113.3 L400.7,111.6 L406.8,110.1 L413.0,108.8 L419.2,107.7 L425.3,106.7 L431.5,105.8 L437.7,105.0 L443.8,104.4 L450.0,103.8" fill="none" stroke="#6b3fa0" stroke-width="3"/>
-<text x="86.0" y="114.0" font-size="11.5" fill="#6b3fa0" font-weight="bold" text-anchor="start">полный агонист — дофамин, апоморфин</text>
-<path d="M80.0,378.9 L86.2,378.7 L92.3,378.5 L98.5,378.3 L104.7,378.0 L110.8,377.7 L117.0,377.4 L123.2,377.0 L129.3,376.5 L135.5,376.0 L141.7,375.4 L147.8,374.8 L154.0,374.0 L160.2,373.2 L166.3,372.2 L172.5,371.2 L178.7,370.0 L184.8,368.7 L191.0,367.2 L197.2,365.6 L203.3,363.8 L209.5,361.8 L215.7,359.7 L221.8,357.4 L228.0,355.0 L234.2,352.4 L240.3,349.7 L246.5,346.9 L252.7,344.0 L258.8,341.0 L265.0,338.0 L271.2,335.0 L277.3,332.0 L283.5,329.1 L289.7,326.3 L295.8,323.6 L302.0,321.0 L308.2,318.6 L314.3,316.3 L320.5,314.2 L326.7,312.2 L332.8,310.4 L339.0,308.8 L345.2,307.3 L351.3,306.0 L357.5,304.8 L363.7,303.8 L369.8,302.8 L376.0,302.0 L382.2,301.2 L388.3,300.6 L394.5,300.0 L400.7,299.5 L406.8,299.0 L413.0,298.6 L419.2,298.3 L425.3,298.0 L431.5,297.7 L437.7,297.5 L443.8,297.3 L450.0,297.1" fill="none" stroke="#2e7d5b" stroke-width="3"/>
-<text x="464.0" y="288.0" font-size="11.5" fill="#2e7d5b" font-weight="bold" text-anchor="end">частичный агонист — арипипразол</text>
-<path d="M80,379 L450,379" fill="none" stroke="#b03a2e" stroke-width="3"/>
-<text x="464.0" y="372.0" font-size="11.5" fill="#b03a2e" font-weight="bold" text-anchor="end">антагонист — галоперидол (0 %)</text>
-<rect x="520" y="96" width="460" height="300" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="520" y="96" width="460" height="5" rx="2" fill="#2e7d5b"/><text x="534.0" y="124.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">Один препарат — два противоположных действия</text>
-<line x1="540" y1="266.0" x2="960" y2="266.0" stroke="#2e7d5b" stroke-width="1.2" stroke-dasharray="5 3"/>
-<text x="960.0" y="259.0" font-size="9.5" fill="#2e7d5b" font-weight="normal" text-anchor="end">пунктир — уровень частичного агониста ≈ 30 %</text>
-<text x="630.0" y="150.0" font-size="12" fill="#6b3fa0" font-weight="bold" text-anchor="middle">Мезолимбический путь (психоз)</text>
-<rect x="580" y="161.0" width="46" height="150.0" rx="3" fill="#6b3fa0" opacity="0.85"/>
-<text x="603.0" y="325.0" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="middle">дофамин</text>
-<text x="603.0" y="337.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle">избыток</text>
-<rect x="650" y="266.0" width="46" height="45.0" rx="3" fill="#2e7d5b" opacity="0.85"/>
-<text x="673.0" y="325.0" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="middle">+ арипипразол</text>
-<path d="M632,171 C645,191 660,231 670,259" fill="none" stroke="#b03a2e" stroke-width="1.6" marker-end="url(#m1)"/>
-<text x="638.0" y="355.0" font-size="10.5" fill="#b03a2e" font-weight="normal" text-anchor="middle">вытесняет дофамин →</text>
-<text x="638.0" y="368.0" font-size="10.5" fill="#b03a2e" font-weight="normal" text-anchor="middle">сигнал ↓ = антагонист</text>
-<line x1="750" y1="136" x2="750" y2="376" stroke="#e0e0e0" stroke-width="1"/>
-<text x="865.0" y="150.0" font-size="12" fill="#b9770e" font-weight="bold" text-anchor="middle">Мезокортикальный путь (апатия)</text>
-<rect x="815" y="293.0" width="46" height="18.0" rx="3" fill="#b9770e" opacity="0.85"/>
-<text x="838.0" y="325.0" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="middle">дофамин</text>
-<text x="838.0" y="337.0" font-size="9.5" fill="#6a6a6a" font-weight="normal" text-anchor="middle">мало</text>
-<rect x="885" y="266.0" width="46" height="45.0" rx="3" fill="#2e7d5b" opacity="0.85"/>
-<text x="908.0" y="325.0" font-size="10.5" fill="#222222" font-weight="normal" text-anchor="middle">+ арипипразол</text>
-<path d="M842,287 C860,281 876,275 890,270" fill="none" stroke="#2e7d5b" stroke-width="1.6" marker-end="url(#m2)"/>
-<text x="865.0" y="355.0" font-size="10.5" fill="#2e7d5b" font-weight="normal" text-anchor="middle">занимает пустые рецепторы →</text>
-<text x="865.0" y="368.0" font-size="10.5" fill="#2e7d5b" font-weight="normal" text-anchor="middle">сигнал ↑ = агонист</text>
-<rect x="40" y="412" width="940" height="50" rx="8" fill="#eef7f0" stroke="#2e7d5b" stroke-width="1"/>
-<text x="54.0" y="430.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">Итог: частичный агонист «подтягивает» активность рецепторов к своему уровню с обеих сторон — отсюда мало ЭПР и гиперпролактинемии (путь не выключен</text>
-<text x="54.0" y="444.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">совсем) и мягче негативные симптомы. Частая цена — акатизия. Величина плато условна. Сверить: конспект 04 (фармакодинамика) — агонисты, частичные</text>
-<text x="54.0" y="458.0" font-size="11" fill="#222222" font-weight="normal" text-anchor="start">агонисты, антагонисты; клиника — внешний источник.</text>
+<text x="40.0" y="38.0" font-size="20" fill="#222222" font-weight="bold" text-anchor="start">Арипипразол — частичный агонист D₂: почему он «стабилизирует» дофаминовую систему</text>
+<text x="40.0" y="66.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start">Сверху — кривые «концентрация — эффект»; снизу — частичный агонист там, где дофамина избыток, и там, где его мало.</text>
+<line x1="120" y1="346" x2="920" y2="346" stroke="#222222" stroke-width="1.5" marker-end="url(#m3)"/>
+<line x1="120" y1="346" x2="120" y2="90" stroke="#222222" stroke-width="1.5" marker-end="url(#m3)"/>
+<text x="520.0" y="374.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle">концентрация лиганда (лог. шкала)</text>
+<text x="68" y="221.0" font-size="16" fill="#6a6a6a" text-anchor="middle" transform="rotate(-90 68 221.0)">активация D₂-рецептора, %</text>
+<line x1="115" y1="346.0" x2="120" y2="346.0" stroke="#222222" stroke-width="1"/>
+<text x="110.0" y="351.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="end">0</text>
+<line x1="115" y1="271.0" x2="120" y2="271.0" stroke="#222222" stroke-width="1"/>
+<text x="110.0" y="276.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="end">30</text>
+<line x1="120" y1="271.0" x2="910" y2="271.0" stroke="#d0d0d0" stroke-width="0.8" stroke-dasharray="3 3"/>
+<line x1="115" y1="96.0" x2="120" y2="96.0" stroke="#222222" stroke-width="1"/>
+<text x="110.0" y="101.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="end">100</text>
+<line x1="120" y1="96.0" x2="910" y2="96.0" stroke="#d0d0d0" stroke-width="0.8" stroke-dasharray="3 3"/>
+<path d="M130.0,342.6 L142.8,342.1 L155.7,341.5 L168.5,340.8 L181.3,340.1 L194.2,339.2 L207.0,338.1 L219.8,337.0 L232.7,335.7 L245.5,334.1 L258.3,332.4 L271.2,330.5 L284.0,328.2 L296.8,325.7 L309.7,322.9 L322.5,319.7 L335.3,316.2 L348.2,312.2 L361.0,307.8 L373.8,303.0 L386.7,297.7 L399.5,291.9 L412.3,285.6 L425.2,278.8 L438.0,271.5 L450.8,263.8 L463.7,255.8 L476.5,247.4 L489.3,238.7 L502.2,229.9 L515.0,221.0 L527.8,212.1 L540.7,203.3 L553.5,194.6 L566.3,186.2 L579.2,178.2 L592.0,170.5 L604.8,163.2 L617.7,156.4 L630.5,150.1 L643.3,144.3 L656.2,139.0 L669.0,134.2 L681.8,129.8 L694.7,125.8 L707.5,122.3 L720.3,119.1 L733.2,116.3 L746.0,113.8 L758.8,111.5 L771.7,109.6 L784.5,107.9 L797.3,106.3 L810.2,105.0 L823.0,103.9 L835.8,102.8 L848.7,101.9 L861.5,101.2 L874.3,100.5 L887.2,99.9 L900.0,99.4" fill="none" stroke="#6b3fa0" stroke-width="3.2"/>
+<text x="138.0" y="118.0" font-size="17" fill="#6b3fa0" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="5.10" stroke-linejoin="round" paint-order="stroke">полный агонист — дофамин, апоморфин</text>
+<path d="M130.0,345.0 L142.8,344.8 L155.7,344.7 L168.5,344.4 L181.3,344.2 L194.2,343.9 L207.0,343.6 L219.8,343.3 L232.7,342.9 L245.5,342.4 L258.3,341.9 L271.2,341.3 L284.0,340.7 L296.8,339.9 L309.7,339.1 L322.5,338.1 L335.3,337.1 L348.2,335.9 L361.0,334.6 L373.8,333.1 L386.7,331.5 L399.5,329.8 L412.3,327.9 L425.2,325.8 L438.0,323.7 L450.8,321.4 L463.7,318.9 L476.5,316.4 L489.3,313.8 L502.2,311.2 L515.0,308.5 L527.8,305.8 L540.7,303.2 L553.5,300.6 L566.3,298.1 L579.2,295.6 L592.0,293.3 L604.8,291.2 L617.7,289.1 L630.5,287.2 L643.3,285.5 L656.2,283.9 L669.0,282.4 L681.8,281.1 L694.7,279.9 L707.5,278.9 L720.3,277.9 L733.2,277.1 L746.0,276.3 L758.8,275.7 L771.7,275.1 L784.5,274.6 L797.3,274.1 L810.2,273.7 L823.0,273.4 L835.8,273.1 L848.7,272.8 L861.5,272.6 L874.3,272.3 L887.2,272.2 L900.0,272.0" fill="none" stroke="#2e7d5b" stroke-width="3.2"/>
+<text x="910.0" y="259.0" font-size="17" fill="#2e7d5b" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="5.10" stroke-linejoin="round" paint-order="stroke">частичный агонист — арипипразол</text>
+<path d="M130,344.5 L900,344.5" fill="none" stroke="#b03a2e" stroke-width="3.2"/>
+<text x="910.0" y="336.0" font-size="17" fill="#b03a2e" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="5.10" stroke-linejoin="round" paint-order="stroke">антагонист — галоперидол (0 %)</text>
+<rect x="40" y="400" width="920" height="318" rx="10" fill="#fbfaf7" stroke="#d6d6d6" stroke-width="1"/><rect x="40" y="400" width="920" height="5" rx="2" fill="#2e7d5b"/><text x="56.0" y="432.0" font-size="17" fill="#222222" font-weight="bold" text-anchor="start">Один препарат — два противоположных действия</text>
+<line x1="540" y1="450" x2="540" y2="700" stroke="#e0e0e0" stroke-width="1"/>
+<text x="70.0" y="466.0" font-size="17" fill="#6b3fa0" font-weight="bold" text-anchor="start">Мезолимбический путь (психоз)</text>
+<rect x="90" y="500.0" width="60" height="150.0" rx="3" fill="#6b3fa0" opacity="0.85"/>
+<text x="120.0" y="672.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">дофамин</text>
+<text x="120.0" y="692.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle">избыток</text>
+<rect x="210" y="605.0" width="60" height="45.0" rx="3" fill="#2e7d5b" opacity="0.85"/>
+<text x="240.0" y="672.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">+ арипипразол</text>
+<path d="M152,504 C190,520 226,554 238,596" fill="none" stroke="#b03a2e" stroke-width="1.8" marker-end="url(#m1)"/>
+<text x="300.0" y="530.0" font-size="16" fill="#b03a2e" font-weight="bold" text-anchor="start">вытесняет дофамин →</text>
+<text x="300.0" y="551.0" font-size="16" fill="#b03a2e" font-weight="bold" text-anchor="start">сигнал ↓ = антагонист</text>
+<text x="570.0" y="466.0" font-size="17" fill="#b9770e" font-weight="bold" text-anchor="start">Мезокортикальный путь (апатия)</text>
+<rect x="580" y="632.0" width="60" height="18.0" rx="3" fill="#b9770e" opacity="0.85"/>
+<text x="610.0" y="672.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">дофамин</text>
+<text x="610.0" y="692.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle">мало</text>
+<rect x="700" y="605.0" width="60" height="45.0" rx="3" fill="#2e7d5b" opacity="0.85"/>
+<text x="730.0" y="672.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">+ арипипразол</text>
+<path d="M614,626 C640,616 670,606 696,604" fill="none" stroke="#2e7d5b" stroke-width="1.8" marker-end="url(#m2)"/>
+<text x="790.0" y="510.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="start">занимает пустые</text>
+<text x="790.0" y="531.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="start">рецепторы →</text>
+<text x="790.0" y="552.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="start">сигнал ↑ = агонист</text>
+<line x1="60" y1="605.0" x2="940" y2="605.0" stroke="#2e7d5b" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="300.0" y="629.0" font-size="16" fill="#2e7d5b" font-weight="normal" text-anchor="start">пунктир — уровень</text>
+<text x="300.0" y="649.0" font-size="16" fill="#2e7d5b" font-weight="normal" text-anchor="start">частичного агониста ≈ 30 %</text>
+<rect x="40" y="734" width="920" height="40" rx="8" fill="#eef7f0" stroke="#2e7d5b" stroke-width="1"/>
+<text x="56.0" y="760.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">Частичный агонист «подтягивает» активность рецепторов к своему уровню с обеих сторон.</text>
+<text x="40.0" y="792.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">Схема, не в масштабе; величина плато условна.</text>
 </svg>

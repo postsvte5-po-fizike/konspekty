@@ -1,9 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 1190" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
-<rect x="0" y="0" width="1000" height="1190" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 998" font-family="'PT Sans','Segoe UI',Arial,sans-serif">
+<rect x="0" y="0" width="1000" height="998" fill="#ffffff"/>
 <defs><marker id="m0" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d35400"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker><marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d5b"/></marker><marker id="m4" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6a6a6a"/></marker></defs>
-<text x="40.0" y="36.0" font-size="21" fill="#222222" font-weight="bold" text-anchor="start">Дофаминовые пути мозга и эффекты их блокады нейролептиками</text>
-<text x="40.0" y="60.0" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">Слева — срединный сагиттальный разрез мозга с пятью мишенями нейролептика; справа — почему атипичные препараты щадят пути 2 и 3;</text>
-<text x="40.0" y="76.9" font-size="13" fill="#6a6a6a" font-weight="normal" text-anchor="start">внизу — что происходит в каждом пути в норме, при болезни и под действием типичного и атипичного нейролептика.</text>
+<text x="40.0" y="36.0" font-size="22" fill="#222222" font-weight="bold" text-anchor="start">Дофаминовые пути мозга — мишени нейролептиков</text>
+<text x="40.0" y="62.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start">Срединный сагиттальный разрез мозга с пятью мишенями нейролептика; внизу — почему атипичные щадят пути 2 и 3.</text>
 <g transform="translate(22,96) scale(2.05)"><defs><clipPath id="brainclip"><rect x="-2" y="-2" width="300" height="248"/></clipPath></defs>
 <g clip-path="url(#brainclip)"><defs id="lb_defs314" />
 <g id="lb_Color_Fields">
@@ -163,172 +162,85 @@
 
 </g>
 <path d="M9.0,96.0 C8.5,86.7 9.5,74.3 13.0,66.0 C16.5,57.7 23.5,50.7 30.0,46.0 C36.5,41.3 45.7,38.0 52.0,38.0 C58.3,38.0 65.0,41.3 68.0,46.0 C71.0,50.7 70.8,59.0 70.0,66.0 C69.2,73.0 66.3,81.0 63.0,88.0 C59.7,95.0 55.0,101.7 50.0,108.0 C45.0,114.3 38.7,123.7 33.0,126.0 C27.3,128.3 20.0,127.0 16.0,122.0 C12.0,117.0 9.5,105.3 9.0,96.0 Z" fill="#d35400" fill-opacity="0.16" stroke="#d35400" stroke-width="0.8" stroke-dasharray="3 2"/>
-<text x="38.0" y="80.0" font-size="5.6" fill="#d35400" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="1.68" stroke-linejoin="round" paint-order="stroke">префронтальная</text>
-<text x="38.0" y="86.6" font-size="5.6" fill="#d35400" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="1.68" stroke-linejoin="round" paint-order="stroke">кора</text>
 <ellipse cx="121" cy="98" rx="27" ry="9.5" fill="#6b3fa0" fill-opacity="0.16" stroke="#6b3fa0" stroke-width="0.8" stroke-dasharray="3 2"/>
-<text x="121.0" y="100.0" font-size="4.8" fill="#6b3fa0" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="1.44" stroke-linejoin="round" paint-order="stroke">полосатое тело</text>
 <ellipse cx="96" cy="128" rx="7" ry="4.5" fill="#c0392b" fill-opacity="0.35" stroke="#c0392b" stroke-width="0.8"/>
 <circle cx="139" cy="131" r="3.3" fill="#c0392b"/>
 <ellipse cx="151.5" cy="127" rx="5.5" ry="3.2" fill="#3b2a24" fill-opacity="0.75" stroke="#6b3fa0" stroke-width="0.7" stroke-dasharray="1.6 1"/>
-<text x="136.0" y="142.0" font-size="5.2" fill="#c0392b" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="1.56" stroke-linejoin="round" paint-order="stroke">ВОП</text>
-<text x="158.0" y="132.0" font-size="4.8" fill="#6b3fa0" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="1.44" stroke-linejoin="round" paint-order="stroke">чёрная субстанция</text>
 <circle cx="116" cy="150" r="2.2" fill="#2e7d5b"/>
 <circle cx="186" cy="207" r="2.8" fill="#2f5fa7"/>
-<text x="172.0" y="104.0" font-size="4.4" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="1.32" stroke-linejoin="round" paint-order="stroke" font-style="italic">таламус</text>
-<text x="150.0" y="69.0" font-size="4.4" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="1.32" stroke-linejoin="round" paint-order="stroke" font-style="italic">мозолистое тело</text>
-<text x="150.0" y="50.0" font-size="4.2" fill="#c0392b" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="1.26" stroke-linejoin="round" paint-order="stroke" font-style="italic">поясная извилина (лимбическая система)</text>
-<text x="156.0" y="172.0" font-size="4.4" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="1.32" stroke-linejoin="round" paint-order="stroke" font-style="italic">мост</text>
-<text x="232.0" y="190.0" font-size="4.6" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="1.38" stroke-linejoin="round" paint-order="stroke" font-style="italic">мозжечок</text>
-<text x="176.0" y="241.0" font-size="4.2" fill="#6a6a6a" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="1.26" stroke-linejoin="round" paint-order="stroke" font-style="italic">продолговатый мозг</text>
-<text x="84.0" y="170.0" font-size="5" fill="#c0392b" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="1.50" stroke-linejoin="round" paint-order="stroke">прилежащее ядро</text>
-<line x1="85" y1="168" x2="94" y2="132" stroke="#8a8a8a" stroke-width="0.4"/>
-<text x="84.0" y="184.0" font-size="5" fill="#2e7d5b" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="1.50" stroke-linejoin="round" paint-order="stroke">гипоталамус</text>
-<text x="84.0" y="189.8" font-size="5" fill="#2e7d5b" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="1.50" stroke-linejoin="round" paint-order="stroke">(дугообразное ядро)</text>
-<line x1="85" y1="182" x2="114" y2="152" stroke="#8a8a8a" stroke-width="0.4"/>
-<text x="84.0" y="206.0" font-size="5" fill="#2e7d5b" font-weight="bold" text-anchor="end" stroke="#ffffff" stroke-width="1.50" stroke-linejoin="round" paint-order="stroke">гипофиз</text>
-<line x1="85" y1="204" x2="104" y2="178" stroke="#8a8a8a" stroke-width="0.4"/>
-<text x="198.0" y="222.0" font-size="4.8" fill="#2f5fa7" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="1.44" stroke-linejoin="round" paint-order="stroke">пусковая (триггерная) зона</text>
-<text x="198.0" y="227.6" font-size="4.8" fill="#2f5fa7" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="1.44" stroke-linejoin="round" paint-order="stroke">рвотного центра — дно</text>
-<text x="198.0" y="233.2" font-size="4.8" fill="#2f5fa7" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="1.44" stroke-linejoin="round" paint-order="stroke">IV желудочка</text>
-<line x1="197" y1="220" x2="188" y2="210" stroke="#8a8a8a" stroke-width="0.4"/>
 <path d="M139,131 C126,136 112,134 104,130" fill="none" stroke="#c0392b" stroke-width="1.7" stroke-linecap="round" marker-end="url(#m0)"/>
 <path d="M138,128 C110,121 84,126 72,112" fill="none" stroke="#d35400" stroke-width="1.7" stroke-linecap="round"/>
 <path d="M72,112 C66,104 60,98 52,93" fill="none" stroke="#d35400" stroke-width="1.7" stroke-linecap="round" marker-end="url(#m1)"/>
 <path d="M151,124 C150,112 143,105 136,102" fill="none" stroke="#6b3fa0" stroke-width="1.7" stroke-linecap="round" marker-end="url(#m2)"/>
-<path d="M116,152 C114,158 111,163 108,167" fill="none" stroke="#2e7d5b" stroke-width="1.7" stroke-linecap="round" marker-end="url(#m3)"/>
-<circle cx="119.6" cy="140.4" r="3.9" fill="#ffffff" stroke="#c0392b" stroke-width="2.4"/><text x="119.6" y="142.1" font-size="4.8" fill="#c0392b" font-weight="bold" text-anchor="middle">1</text>
-<circle cx="97.0" cy="116.6" r="3.9" fill="#ffffff" stroke="#d35400" stroke-width="2.4"/><text x="97.0" y="118.3" font-size="4.8" fill="#d35400" font-weight="bold" text-anchor="middle">2</text>
-<circle cx="138.8" cy="109.6" r="3.9" fill="#ffffff" stroke="#6b3fa0" stroke-width="2.4"/><text x="138.8" y="111.3" font-size="4.8" fill="#6b3fa0" font-weight="bold" text-anchor="middle">3</text>
-<circle cx="105.4" cy="161.2" r="3.9" fill="#ffffff" stroke="#2e7d5b" stroke-width="2.4"/><text x="105.4" y="162.9" font-size="4.8" fill="#2e7d5b" font-weight="bold" text-anchor="middle">4</text>
-<circle cx="193" cy="202" r="3.9" fill="#ffffff" stroke="#2f5fa7" stroke-width="2.4"/><text x="193.0" y="203.7" font-size="4.8" fill="#2f5fa7" font-weight="bold" text-anchor="middle">5</text></g>
-<rect x="665" y="96" width="320" height="372" rx="10" fill="#fbfaf7" stroke="#cfcfcf" stroke-width="1"/>
-<text x="679.0" y="120.0" font-size="14" fill="#222222" font-weight="bold" text-anchor="start">Почему атипичные щадят пути 2 и 3</text>
-<text x="679.0" y="137.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">дофаминовый синапс в полосатом теле</text>
-<ellipse cx="757" cy="204" rx="58" ry="44" fill="#fff6ec" stroke="#c9a68c" stroke-width="1.6"/>
-<text x="757.0" y="176.0" font-size="10" fill="#6a6a6a" font-weight="normal" text-anchor="middle" font-style="italic">ДА-окончание</text>
-<circle cx="731" cy="200" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="727" cy="197" r="2.2" fill="#8e44ad"/><circle cx="735" cy="196" r="2.2" fill="#8e44ad"/><circle cx="731" cy="204" r="2.2" fill="#8e44ad"/>
-<circle cx="759" cy="194" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="755" cy="191" r="2.2" fill="#8e44ad"/><circle cx="763" cy="190" r="2.2" fill="#8e44ad"/><circle cx="759" cy="198" r="2.2" fill="#8e44ad"/>
-<circle cx="747" cy="222" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="743" cy="219" r="2.2" fill="#8e44ad"/><circle cx="751" cy="218" r="2.2" fill="#8e44ad"/><circle cx="747" cy="226" r="2.2" fill="#8e44ad"/>
-<circle cx="781" cy="220" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="777" cy="217" r="2.2" fill="#8e44ad"/><circle cx="785" cy="216" r="2.2" fill="#8e44ad"/><circle cx="781" cy="224" r="2.2" fill="#8e44ad"/>
-<circle cx="737" cy="258" r="2.6" fill="#8e44ad"/>
-<circle cx="753" cy="266" r="2.6" fill="#8e44ad"/>
-<circle cx="769" cy="256" r="2.6" fill="#8e44ad"/>
-<circle cx="781" cy="268" r="2.6" fill="#8e44ad"/>
-<circle cx="725" cy="270" r="2.6" fill="#8e44ad"/>
-<rect x="683" y="290" width="284" height="30" rx="4" fill="#eef4fb" stroke="#86a3c4" stroke-width="1.2"/>
-<text x="693.0" y="310.0" font-size="10" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">нейрон полосатого тела (АХ-интернейрон)</text>
-<path d="M726,290 L726,281 Q726,278 729,278 L732,278 L732,285 L738,285 L738,278 L741,278 Q744,278 744,281 L744,290 Z" fill="#6b3fa0" opacity="0.9"/>
-<path d="M770,290 L770,281 Q770,278 773,278 L776,278 L776,285 L782,285 L782,278 L785,278 Q788,278 788,281 L788,290 Z" fill="#6b3fa0" opacity="0.9"/>
-<text x="735.0" y="274.0" font-size="10" fill="#6b3fa0" font-weight="bold" text-anchor="middle">D₂</text>
-<rect x="773.5" y="277.5" width="11.0" height="11.0" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
-<text x="797.0" y="276.0" font-size="9.5" fill="#b03a2e" font-weight="bold" text-anchor="start">типичный и атипичный:</text>
-<text x="797.0" y="287.0" font-size="9.5" fill="#b03a2e" font-weight="normal" text-anchor="start">блок D₂</text>
-<ellipse cx="905" cy="174" rx="44" ry="30" fill="#eef7f0" stroke="#2e7d5b" stroke-width="1.4"/>
-<text x="905.0" y="162.0" font-size="10" fill="#2e7d5b" font-weight="normal" text-anchor="middle" font-style="italic">5-HT-окончание</text>
-<circle cx="891" cy="182" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="887" cy="179" r="2.2" fill="#2e7d5b"/><circle cx="895" cy="178" r="2.2" fill="#2e7d5b"/><circle cx="891" cy="186" r="2.2" fill="#2e7d5b"/>
-<circle cx="919" cy="180" r="9" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="915" cy="177" r="2.2" fill="#2e7d5b"/><circle cx="923" cy="176" r="2.2" fill="#2e7d5b"/><circle cx="919" cy="184" r="2.2" fill="#2e7d5b"/>
-<circle cx="867" cy="191" r="2.4" fill="#2e7d5b"/>
-<circle cx="853" cy="195" r="2.4" fill="#2e7d5b"/>
-<circle cx="840" cy="199" r="2.4" fill="#2e7d5b"/>
-<path d="M813,190 L822,190 L822,197 L816,197 L816,203 L822,203 L822,210 L813,210 Z" fill="#2e7d5b" opacity="0.9"/>
-<rect x="814.5" y="195.5" width="9.0" height="9.0" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
-<text x="805.0" y="244.0" font-size="9.5" fill="#b03a2e" font-weight="bold" text-anchor="start">5-HT₂A — атипичный</text>
-<text x="805.0" y="256.0" font-size="9.5" fill="#b03a2e" font-weight="bold" text-anchor="start">блокирует и его</text>
-<text x="897.0" y="218.0" font-size="9" fill="#2e7d5b" font-weight="normal" text-anchor="middle">серотонин через 5-HT₂A</text>
-<text x="897.0" y="228.5" font-size="9" fill="#2e7d5b" font-weight="normal" text-anchor="middle">тормозит выброс ДА</text>
-<path d="M811,200 C797,200 787,198 777,196" fill="none" stroke="#2e7d5b" stroke-width="1.6" stroke-dasharray="4 3"/>
-<line x1="775" y1="189" x2="775" y2="203" stroke="#2e7d5b" stroke-width="2.2"/>
-<circle cx="793" cy="188" r="6" fill="#ffffff" stroke="#2e7d5b" stroke-width="1.4"/>
-<text x="793.0" y="192.0" font-size="11" fill="#2e7d5b" font-weight="bold" text-anchor="middle">−</text>
-<text x="679.0" y="348.0" font-size="12" fill="#b03a2e" font-weight="bold" text-anchor="start">Типичный</text>
-<text x="679.0" y="364.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">блокирует D₂ во всех путях → в полосатом теле</text>
-<text x="679.0" y="378.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">дофаминовый тормоз снят, ацетилхолин преобладает →</text>
-<text x="679.0" y="393.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">экстрапирамидные расстройства.</text>
-<text x="679.0" y="414.0" font-size="12" fill="#2e7d5b" font-weight="bold" text-anchor="start">Атипичный</text>
-<text x="679.0" y="430.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ещё и блокирует 5-HT₂A на ДА-окончании →</text>
-<text x="679.0" y="444.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">серотониновый тормоз снят → дофамина в щели</text>
-<text x="679.0" y="459.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">больше, он вытесняет препарат с части D₂ →</text>
-<text x="679.0" y="473.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ЭПР и рост пролактина реже (пути 2–4).</text>
-<rect x="665" y="490" width="320" height="196" rx="10" fill="#ffffff" stroke="#e0e0e0" stroke-width="1"/>
-<text x="679.0" y="512.0" font-size="13" fill="#222222" font-weight="bold" text-anchor="start">Сокращения и оговорки</text>
-<text x="679.0" y="534.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ВОП — вентральная область покрышки среднего мозга</text>
-<text x="679.0" y="549.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ДА — дофамин; 5-HT — серотонин; АХ — ацетилхолин</text>
-<text x="679.0" y="565.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ЭПР — экстрапирамидные расстройства</text>
-<text x="679.0" y="580.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">D₂, 5-HT₂A — рецепторы дофамина и серотонина</text>
-<text x="679.0" y="596.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start"></text>
-<text x="679.0" y="611.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Полосатое тело, чёрная субстанция и прилежащее</text>
-<text x="679.0" y="627.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ядро лежат латеральнее срединной плоскости —</text>
-<text x="679.0" y="642.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">на разрезе показаны пунктиром и условно.</text>
-<text x="679.0" y="658.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Цифры на путях = строки таблицы внизу.</text>
-<rect x="40" y="715" width="922" height="26" fill="#eceff3"/>
-<text x="50.0" y="733.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">Путь</text>
-<text x="246.0" y="733.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">В норме / при болезни</text>
-<text x="486.0" y="733.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">Типичный нейролептик (блок D₂)</text>
-<text x="734.0" y="733.0" font-size="12.5" fill="#222222" font-weight="bold" text-anchor="start">Атипичный (D₂ + 5-HT₂A)</text>
-<rect x="40" y="741" width="922" height="74" fill="#f7f8fa"/>
-<rect x="40" y="741" width="5" height="74" fill="#c0392b"/>
-<text x="54.0" y="759.0" font-size="12.5" fill="#c0392b" font-weight="bold" text-anchor="start">1. Мезолимбический</text>
-<text x="54.0" y="775.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">ВОП → прилежащее ядро,</text>
-<text x="54.0" y="788.5" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">лимбическая система</text>
-<text x="246.0" y="758.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">При психозе дофамина избыток →</text>
-<text x="246.0" y="772.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">бред, галлюцинации, возбуждение.</text>
-<text x="486.0" y="758.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Блок D₂ → антипсихотический эффект,</text>
-<text x="486.0" y="772.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">эмоциональная индифферентность;</text>
-<text x="486.0" y="787.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ради этого и назначают.</text>
-<text x="734.0" y="758.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Антипсихотический эффект сохранён</text>
-<text x="734.0" y="772.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">— путь 1 нужно блокировать.</text>
-<rect x="40" y="815" width="5" height="74" fill="#d35400"/>
-<text x="54.0" y="833.0" font-size="12.5" fill="#d35400" font-weight="bold" text-anchor="start">2. Мезокортикальный</text>
-<text x="54.0" y="849.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">ВОП → префронтальная кора</text>
-<text x="246.0" y="832.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">При шизофрении активность снижена</text>
-<text x="246.0" y="846.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">→ негативные симптомы: апатия,</text>
-<text x="246.0" y="861.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">обеднение эмоций, нарушения</text>
-<text x="246.0" y="875.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">мышления.</text>
-<text x="486.0" y="832.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Блок усугубляет: вялость,</text>
-<text x="486.0" y="846.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">безразличие, «нейролептическая</text>
-<text x="486.0" y="861.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">депрессия».</text>
-<text x="734.0" y="832.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Блок 5-HT₂A растормаживает</text>
-<text x="734.0" y="846.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">дофамин → негативные симптомы</text>
-<text x="734.0" y="861.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">мягче.</text>
-<rect x="40" y="889" width="922" height="74" fill="#f7f8fa"/>
-<rect x="40" y="889" width="5" height="74" fill="#6b3fa0"/>
-<text x="54.0" y="907.0" font-size="12.5" fill="#6b3fa0" font-weight="bold" text-anchor="start">3. Нигростриарный</text>
-<text x="54.0" y="923.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">чёрная субстанция → полосатое</text>
-<text x="54.0" y="936.5" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">тело</text>
-<text x="246.0" y="906.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Регуляция движений: дофамин</text>
-<text x="246.0" y="920.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">(тормозит) и ацетилхолин</text>
-<text x="246.0" y="935.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">(возбуждает) уравновешены.</text>
-<text x="486.0" y="906.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ЭПР: острая дистония → акатизия →</text>
-<text x="486.0" y="920.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">паркинсонизм → поздняя дискинезия.</text>
-<text x="486.0" y="935.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Коррекция — тригексифенидил.</text>
-<text x="734.0" y="906.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">ЭПР редко: блок 5-HT₂A; у</text>
-<text x="734.0" y="920.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">клозапина — ещё и собственная</text>
-<text x="734.0" y="935.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">М-блокада.</text>
-<rect x="40" y="963" width="5" height="74" fill="#2e7d5b"/>
-<text x="54.0" y="981.0" font-size="12.5" fill="#2e7d5b" font-weight="bold" text-anchor="start">4. Тубероинфундибулярный</text>
-<text x="54.0" y="997.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">гипоталамус → гипофиз</text>
-<text x="246.0" y="980.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Дофамин тормозит секрецию</text>
-<text x="246.0" y="994.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">пролактина.</text>
-<text x="486.0" y="980.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Пролактин ↑: галакторея, аменорея,</text>
-<text x="486.0" y="994.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">гинекомастия, снижение либидо.</text>
-<text x="734.0" y="980.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Клозапин на пролактин не влияет;</text>
-<text x="734.0" y="994.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">рисперидон и сульпирид повышают.</text>
-<rect x="40" y="1037" width="922" height="74" fill="#f7f8fa"/>
-<rect x="40" y="1037" width="5" height="74" fill="#2f5fa7"/>
-<text x="54.0" y="1055.0" font-size="12.5" fill="#2f5fa7" font-weight="bold" text-anchor="start">5. Триггерная зона</text>
-<text x="54.0" y="1071.0" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">рвотный центр, дно IV</text>
-<text x="54.0" y="1084.5" font-size="11" fill="#6a6a6a" font-weight="normal" text-anchor="start">желудочка</text>
-<text x="246.0" y="1054.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">D₂-рецепторы запускают рвоту:</text>
-<text x="246.0" y="1068.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">апоморфин, морфин, цитостатики.</text>
-<text x="486.0" y="1054.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Противорвотный эффект:</text>
-<text x="486.0" y="1068.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">хлорпромазин, галоперидол,</text>
-<text x="486.0" y="1083.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">дроперидол; также при стойкой</text>
-<text x="486.0" y="1097.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">икоте.</text>
-<text x="734.0" y="1054.0" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">Сульпирид — характерно и</text>
-<text x="734.0" y="1068.5" font-size="11.5" fill="#222222" font-weight="normal" text-anchor="start">противорвотное действие.</text>
-<line x1="40" y1="1111" x2="962" y2="1111" stroke="#c8c8c8" stroke-width="1"/>
-<text x="40.0" y="1135.0" font-size="11.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">Основа — сагиттальный разрез мозга: Patrick J. Lynch, medical illustrator, Wikimedia Commons, CC BY 2.5 (обрезан ниже продолговатого</text>
-<text x="40.0" y="1150.0" font-size="11.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">мозга; ядра, пути и подписи добавлены). Пути — схема, не в масштабе. Сверить: Харкевич Д.А. «Основы фармакологии», табл. 11.2 (с. 69) и</text>
-<text x="40.0" y="1165.0" font-size="11.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">текст гл. 11.1; анатомия — атлас Неттера. Названия четырёх путей, связь мезокортикального пути с негативными симптомами и роль 5-HT₂A у</text>
-<text x="40.0" y="1180.0" font-size="11.5" fill="#6a6a6a" font-weight="normal" text-anchor="start">атипичных нейролептиков — внешний источник (руководства по психофармакологии).</text>
+<path d="M116,152 C114,158 111,163 108,167" fill="none" stroke="#2e7d5b" stroke-width="1.7" stroke-linecap="round" marker-end="url(#m3)"/></g>
+<text x="102.0" y="256.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">префронтальная</text>
+<text x="102.0" y="275.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">кора</text>
+<text x="270.0" y="302.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">полосатое тело</text>
+<text x="300.0" y="396.0" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">ВОП</text>
+<text x="368.0" y="368.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">чёрная субстанция</text>
+<path class="vynoska" d="M366.0,362.0 L338.0,357.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="410.0" y="313.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">таламус</text>
+<text x="342.0" y="470.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">мост</text>
+<text x="498.0" y="492.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">мозжечок</text>
+<circle cx="282" cy="388" r="12" fill="#ffffff" stroke="#c0392b" stroke-width="2.4"/><text x="282.0" y="393.8" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="228" cy="327" r="12" fill="#ffffff" stroke="#d35400" stroke-width="2.4"/><text x="228.0" y="332.8" font-size="16" fill="#d35400" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="348" cy="330" r="12" fill="#ffffff" stroke="#6b3fa0" stroke-width="2.4"/><text x="348.0" y="335.8" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="277" cy="430" r="12" fill="#ffffff" stroke="#2e7d5b" stroke-width="2.4"/><text x="277.0" y="435.8" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="420" cy="506" r="12" fill="#ffffff" stroke="#2f5fa7" stroke-width="2.4"/><text x="420.0" y="511.8" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="middle">5</text>
+<text x="46.0" y="486.0" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">1 мезолимбический:</text><text x="46.0" y="506.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">ВОП → прилежащее ядро</text>
+<path class="vynoska" d="M150.0,470.0 L214.0,365.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="46.0" y="540.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">4 тубероинфундибулярный:</text><text x="46.0" y="560.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">гипоталамус → гипофиз</text>
+<path class="vynoska" d="M262.0,524.0 L248.0,468.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="46.0" y="594.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">2 мезокортикальный:</text><text x="46.0" y="614.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">ВОП → префронтальная кора</text>
+<path class="vynoska" d="M42.0,588.0 L30.0,580.0 L30.0,380.0 L58.0,336.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="652.0" y="322.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">3 нигростриарный:</text><text x="652.0" y="342.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">чёрная субстанция → полосатое тело</text>
+<path class="vynoska" d="M648.0,330.0 L362.0,330.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="440.0" y="566.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">5 пусковая зона рвотного центра</text>
+<text x="440.0" y="586.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start" stroke="#ffffff" stroke-width="4.80" stroke-linejoin="round" paint-order="stroke">(дно IV желудочка)</text>
+<path class="vynoska" d="M446.0,550.0 L426.0,518.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<rect class="ramka" x="40" y="640" width="920" height="262" rx="10" fill="#fbfaf7" stroke="#cfcfcf" stroke-width="1"/>
+<text x="56.0" y="668.0" font-size="18" fill="#222222" font-weight="bold" text-anchor="start">Почему атипичные щадят пути 2 и 3</text>
+<text x="56.0" y="690.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start" font-style="italic">дофаминовый синапс в полосатом теле</text>
+<ellipse cx="210" cy="768" rx="100" ry="52" fill="#fff6ec" stroke="#c9a68c" stroke-width="1.6"/>
+<text x="210.0" y="746.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="middle">дофаминовое окончание</text>
+<circle cx="160" cy="778" r="12" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="156" cy="775" r="2.2" fill="#8e44ad"/><circle cx="164" cy="774" r="2.2" fill="#8e44ad"/><circle cx="160" cy="782" r="2.2" fill="#8e44ad"/>
+<circle cx="196" cy="772" r="12" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="192" cy="769" r="2.2" fill="#8e44ad"/><circle cx="200" cy="768" r="2.2" fill="#8e44ad"/><circle cx="196" cy="776" r="2.2" fill="#8e44ad"/>
+<circle cx="232" cy="790" r="12" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="228" cy="787" r="2.2" fill="#8e44ad"/><circle cx="236" cy="786" r="2.2" fill="#8e44ad"/><circle cx="232" cy="794" r="2.2" fill="#8e44ad"/>
+<circle cx="180" cy="800" r="12" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="176" cy="797" r="2.2" fill="#8e44ad"/><circle cx="184" cy="796" r="2.2" fill="#8e44ad"/><circle cx="180" cy="804" r="2.2" fill="#8e44ad"/>
+<circle cx="180" cy="830" r="3" fill="#8e44ad"/>
+<circle cx="198" cy="838" r="3" fill="#8e44ad"/>
+<circle cx="216" cy="828" r="3" fill="#8e44ad"/>
+<circle cx="232" cy="840" r="3" fill="#8e44ad"/>
+<circle cx="164" cy="840" r="3" fill="#8e44ad"/>
+<rect x="70" y="852" width="520" height="38" rx="5" fill="#eef4fb" stroke="#86a3c4" stroke-width="1.2"/>
+<text x="330.0" y="877.0" font-size="16" fill="#6a6a6a" font-weight="normal" text-anchor="start">нейрон полосатого тела</text>
+<path d="M157,852 L157,838 Q157,835 160,835 L167,835 L167,847 L173,847 L173,835 L180,835 Q183,835 183,838 L183,852 Z" fill="#6b3fa0" opacity="0.9"/>
+<path d="M227,852 L227,838 Q227,835 230,835 L237,835 L237,847 L243,847 L243,835 L250,835 Q253,835 253,838 L253,852 Z" fill="#6b3fa0" opacity="0.9"/>
+<rect x="233" y="836" width="14" height="14" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<ellipse cx="510" cy="724" rx="84" ry="32" fill="#eef7f0" stroke="#2e7d5b" stroke-width="1.4"/>
+<text x="510.0" y="686.0" font-size="16" fill="#2e7d5b" font-weight="normal" text-anchor="middle">серотониновое окончание</text>
+<circle cx="480" cy="726" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="476" cy="723" r="2.2" fill="#2e7d5b"/><circle cx="484" cy="722" r="2.2" fill="#2e7d5b"/><circle cx="480" cy="730" r="2.2" fill="#2e7d5b"/>
+<circle cx="510" cy="720" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="506" cy="717" r="2.2" fill="#2e7d5b"/><circle cx="514" cy="716" r="2.2" fill="#2e7d5b"/><circle cx="510" cy="724" r="2.2" fill="#2e7d5b"/>
+<circle cx="540" cy="726" r="11" fill="#ffffff" stroke="#b48f7e" stroke-width="1.2"/><circle cx="536" cy="723" r="2.2" fill="#2e7d5b"/><circle cx="544" cy="722" r="2.2" fill="#2e7d5b"/><circle cx="540" cy="730" r="2.2" fill="#2e7d5b"/>
+<circle cx="418" cy="734" r="3" fill="#2e7d5b"/>
+<circle cx="396" cy="742" r="3" fill="#2e7d5b"/>
+<circle cx="374" cy="750" r="3" fill="#2e7d5b"/>
+<circle cx="354" cy="758" r="3" fill="#2e7d5b"/>
+<circle cx="334" cy="765" r="3" fill="#2e7d5b"/>
+<path d="M308,755 L321,755 L321,764 L314,764 L314,772 L321,772 L321,781 L308,781 Z" fill="#2e7d5b" opacity="0.9"/>
+<rect x="312" y="762" width="12" height="12" rx="2" fill="#b03a2e" stroke="#ffffff" stroke-width="1"/>
+<path d="M306,768 C292,770 280,776 270,778" fill="none" stroke="#2e7d5b" stroke-width="1.8" stroke-dasharray="5 3"/>
+<line x1="268" y1="768" x2="268" y2="790" stroke="#2e7d5b" stroke-width="2.6"/>
+<circle cx="290" cy="792" r="8" fill="#ffffff" stroke="#2e7d5b" stroke-width="1.4"/>
+<text x="290.0" y="797.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="middle">−</text>
+<text x="346.0" y="808.0" font-size="16" fill="#2e7d5b" font-weight="normal" text-anchor="start">серотонин через 5-HT₂A</text>
+<text x="346.0" y="828.0" font-size="16" fill="#2e7d5b" font-weight="normal" text-anchor="start">тормозит выброс дофамина</text>
+<text x="620.0" y="773.0" font-size="16" fill="#b03a2e" font-weight="bold" text-anchor="start">атипичный блокирует и 5-HT₂A</text>
+<path class="vynoska" d="M616.0,768.0 L326.0,768.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="620.0" y="848.0" font-size="16" fill="#b03a2e" font-weight="bold" text-anchor="start">типичный и атипичный: блок D₂</text>
+<path class="vynoska" d="M616.0,843.0 L248.0,843.0" fill="none" stroke="#8a8a8a" stroke-width="1.1"/>
+<text x="40.0" y="928.0" font-size="12" fill="#6a6a6a" font-weight="normal" text-anchor="start">Основа — сагиттальный разрез мозга: Patrick J. Lynch, medical illustrator, Wikimedia Commons, CC BY 2.5 (обрезан ниже продолговатого мозга;</text>
+<text x="40.0" y="943.0" font-size="12" fill="#6a6a6a" font-weight="normal" text-anchor="start">ядра, пути и подписи добавлены). Пути — схема, не в масштабе. Сверить: Харкевич Д.А. «Основы фармакологии», табл. 11.2 (с. 69) и текст гл.</text>
+<text x="40.0" y="958.0" font-size="12" fill="#6a6a6a" font-weight="normal" text-anchor="start">11.1; анатомия — атлас Неттера. Названия четырёх путей, связь мезокортикального пути с негативными симптомами и роль 5-HT₂A у атипичных</text>
+<text x="40.0" y="973.0" font-size="12" fill="#6a6a6a" font-weight="normal" text-anchor="start">нейролептиков — внешний источник (руководства по психофармакологии).</text>
 </svg>
