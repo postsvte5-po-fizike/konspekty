@@ -2,17 +2,18 @@
 <rect x="0" y="0" width="1000" height="1265" fill="#ffffff"/>
 <defs><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d5b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d35400"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f5fa7"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker></defs>
 <text x="500.0" y="40.0" font-size="24" fill="#222222" font-weight="bold" text-anchor="middle">Виды местной анестезии — куда вводят анестетик</text>
-<text x="500.0" y="65.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="middle">оранжевое — где оказывается анестетик</text>
+<text x="500.0" y="65.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="middle">оранжевое — где оказывается анестетик</text>
 <text x="30.0" y="105.0" font-size="19" fill="#6b3fa0" font-weight="bold" text-anchor="start">На периферии</text>
 <rect x="30" y="260" width="940" height="215" fill="#fbf1ec" stroke="#c9b8ae" stroke-width="1"/>
 <rect x="30" y="260" width="940" height="26" fill="#fcefe6" stroke="#c9a892" stroke-width="1.5"/>
-<text x="962.0" y="279.0" font-size="15" fill="#8a6550" font-weight="normal" text-anchor="end" font-style="italic">кожа или слизистая</text>
+<text x="962.0" y="279.0" font-size="16" fill="#8a6550" font-weight="normal" text-anchor="end" font-style="italic">кожа или слизистая</text>
 <path d="M30,435 L970,435" stroke="#94710a" stroke-width="12" stroke-linecap="butt"/>
 <path d="M30,435 L970,435" stroke="#f5c935" stroke-width="9" stroke-linecap="butt"/>
-<text x="40.0" y="465.0" font-size="15" fill="#94710a" font-weight="bold" text-anchor="start">нервный ствол</text>
-<text x="960.0" y="465.0" font-size="15" fill="#94710a" font-weight="bold" text-anchor="end">к спинному мозгу →</text>
-<text x="582.0" y="322.0" font-size="15" fill="#94710a" font-weight="bold" text-anchor="start">веточки и окончания</text>
-<path d="M578.0,317.0 L562.0,302.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M578.0,317.0 L562.0,302.0" fill="none" stroke="#94710a" stroke-width="1.3"/><circle cx="562.0" cy="302.0" r="3.4" fill="#94710a" stroke="#ffffff" stroke-width="1.2"/>
+<text x="40.0" y="465.0" font-size="16" fill="#94710a" font-weight="bold" text-anchor="start">нервный ствол</text>
+<text x="960.0" y="465.0" font-size="16" fill="#94710a" font-weight="bold" text-anchor="end">к спинному мозгу →</text>
+<text x="592.0" y="320.0" font-size="16" fill="#94710a" font-weight="bold" text-anchor="start">веточки</text>
+<text x="592.0" y="340.0" font-size="16" fill="#94710a" font-weight="bold" text-anchor="start">и окончания</text>
+<path d="M587.0,315.0 L562.0,302.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M587.0,315.0 L562.0,302.0" fill="none" stroke="#94710a" stroke-width="1.3"/><circle cx="562.0" cy="302.0" r="3.4" fill="#94710a" stroke="#ffffff" stroke-width="1.2"/>
 <path d="M140,435 C130,375 70,346 70,280" fill="none" stroke="#94710a" stroke-width="2.4"/>
 <path d="M70,280 l-8,-11 M70,280 l0,-13 M70,280 l8,-11" fill="none" stroke="#94710a" stroke-width="2"/>
 <path d="M230,435 C220,375 160,346 160,280" fill="none" stroke="#94710a" stroke-width="2.4"/>
@@ -34,16 +35,16 @@
 <text x="115.0" y="161.0" font-size="17" fill="#d35400" font-weight="bold" text-anchor="middle">(аппликационная)</text>
 <text x="380.0" y="140.0" font-size="17" fill="#d35400" font-weight="bold" text-anchor="middle">2. Инфильтрационная</text>
 <text x="760.0" y="140.0" font-size="17" fill="#d35400" font-weight="bold" text-anchor="middle">3. Проводниковая</text>
-<text x="145.0" y="503.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">нанесён на поверхность:</text>
-<text x="145.0" y="522.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">выключены окончания</text>
-<text x="390.0" y="503.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">пропитывает ткани послойно:</text>
-<text x="390.0" y="522.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">выключены окончания</text>
-<text x="390.0" y="541.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">и мелкие веточки</text>
-<text x="760.0" y="503.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">игла подведена к стволу:</text>
-<text x="760.0" y="522.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">выключена вся зона,</text>
-<text x="760.0" y="541.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="middle">которую он иннервирует</text>
+<text x="145.0" y="503.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">нанесён на поверхность:</text>
+<text x="145.0" y="522.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">выключены окончания</text>
+<text x="390.0" y="503.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">пропитывает ткани послойно:</text>
+<text x="390.0" y="522.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">выключены окончания</text>
+<text x="390.0" y="541.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">и мелкие веточки</text>
+<text x="760.0" y="503.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">игла подведена к стволу:</text>
+<text x="760.0" y="522.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">выключена вся зона,</text>
+<text x="760.0" y="541.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="middle">которую он иннервирует</text>
 <text x="30.0" y="585.0" font-size="19" fill="#6b3fa0" font-weight="bold" text-anchor="start">У спинного мозга: продольный (сагиттальный) разрез поясничного отдела</text>
-<text x="30.0" y="608.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="start">ниже конца спинного мозга — в позвоночном канале только корешки</text>
+<text x="30.0" y="608.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="start">ниже конца спинного мозга — в позвоночном канале только корешки</text>
 <rect x="300" y="700" width="420" height="16" fill="#fcefe6" stroke="#c9a892" stroke-width="1.5"/>
 <rect x="300" y="716" width="420" height="28" fill="#fdf4c6" stroke="#d9c98a" stroke-width="1"/>
 <rect x="470" y="744" width="90" height="92" fill="#eee6dc" stroke="#b9a996" stroke-width="1"/>
@@ -80,41 +81,41 @@
 <path d="M496,696 L496,892" stroke="#555555" stroke-width="2.4"/><rect x="487" y="640" width="18" height="56" rx="3" fill="#ffffff" stroke="#555555" stroke-width="2"/><rect x="489" y="670" width="14" height="24" fill="#f8b98a"/><path d="M496,640 L496,620 M486,620 h20" stroke="#555555" stroke-width="2.4"/>
 <ellipse cx="542" cy="956" rx="34" ry="28" fill="#f8b98a" fill-opacity="0.55" stroke="#d35400" stroke-width="1.6" stroke-dasharray="5 3"/>
 <path d="M536,696 L536,948" stroke="#555555" stroke-width="2.4"/><rect x="527" y="640" width="18" height="56" rx="3" fill="#ffffff" stroke="#555555" stroke-width="2"/><rect x="529" y="670" width="14" height="24" fill="#f8b98a"/><path d="M536,640 L536,620 M526,620 h20" stroke="#555555" stroke-width="2.4"/>
-<text x="300.0" y="690.0" font-size="15" fill="#5f5f5f" font-weight="bold" text-anchor="start" font-style="italic">спина</text>
-<text x="300.0" y="1172.0" font-size="15" fill="#5f5f5f" font-weight="bold" text-anchor="start" font-style="italic">живот</text>
-<text x="285.0" y="714.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">кожа и клетчатка</text>
+<text x="300.0" y="690.0" font-size="16" fill="#5f5f5f" font-weight="bold" text-anchor="start" font-style="italic">спина</text>
+<text x="300.0" y="1172.0" font-size="16" fill="#5f5f5f" font-weight="bold" text-anchor="start" font-style="italic">живот</text>
+<text x="285.0" y="714.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">кожа и клетчатка</text>
 <path d="M290.0,709.0 L340.0,724.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,709.0 L340.0,724.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="340.0" cy="724.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="794.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">остистый отросток</text>
+<text x="285.0" y="794.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">остистый отросток</text>
 <path d="M290.0,789.0 L360.0,788.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,789.0 L360.0,788.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="360.0" cy="788.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="854.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">жёлтая связка</text>
+<text x="285.0" y="854.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">жёлтая связка</text>
 <path d="M290.0,849.0 L480.0,849.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,849.0 L480.0,849.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="480.0" cy="849.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="880.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">эпидуральное</text>
-<text x="285.0" y="898.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">пространство</text>
+<text x="285.0" y="880.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">эпидуральное</text>
+<text x="285.0" y="900.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">пространство</text>
 <path d="M290.0,875.0 L314.0,876.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,875.0 L314.0,876.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="314.0" cy="876.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="926.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">твёрдая оболочка</text>
-<text x="285.0" y="944.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">(с паутинной)</text>
+<text x="285.0" y="926.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">твёрдая оболочка</text>
+<text x="285.0" y="946.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">(с паутинной)</text>
 <path d="M290.0,921.0 L320.0,903.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,921.0 L320.0,903.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="320.0" cy="903.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="972.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">субарахноидальное</text>
-<text x="285.0" y="990.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">пространство (ликвор)</text>
+<text x="285.0" y="972.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">субарахноидальное</text>
+<text x="285.0" y="992.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">пространство (ликвор)</text>
 <path d="M290.0,967.0 L322.0,962.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,967.0 L322.0,962.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="322.0" cy="962.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="1100.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="end">тело позвонка</text>
+<text x="285.0" y="1100.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="end">тело позвонка</text>
 <path d="M290.0,1095.0 L360.0,1095.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,1095.0 L360.0,1095.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="360.0" cy="1095.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="285.0" y="1010.0" font-size="15" fill="#94710a" font-weight="bold" text-anchor="end">корешки</text>
-<text x="285.0" y="1028.0" font-size="15" fill="#94710a" font-weight="bold" text-anchor="end">(«конский хвост»)</text>
-<path d="M290.0,1005.0 L340.0,993.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,1005.0 L340.0,993.0" fill="none" stroke="#94710a" stroke-width="1.3"/><circle cx="340.0" cy="993.0" r="3.4" fill="#94710a" stroke="#ffffff" stroke-width="1.2"/>
+<text x="285.0" y="1016.0" font-size="16" fill="#94710a" font-weight="bold" text-anchor="end">корешки</text>
+<text x="285.0" y="1036.0" font-size="16" fill="#94710a" font-weight="bold" text-anchor="end">(«конский хвост»)</text>
+<path d="M290.0,1011.0 L340.0,994.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M290.0,1011.0 L340.0,994.0" fill="none" stroke="#94710a" stroke-width="1.3"/><circle cx="340.0" cy="994.0" r="3.4" fill="#94710a" stroke="#ffffff" stroke-width="1.2"/>
 <text x="735.0" y="887.0" font-size="17" fill="#d35400" font-weight="bold" text-anchor="start">4. Эпидуральная</text>
-<text x="735.0" y="908.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="start">игла прошла жёлтую связку</text>
-<text x="735.0" y="926.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="start">и остановилась перед твёрдой</text>
-<text x="735.0" y="944.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="start">оболочкой; действует на корешки</text>
+<text x="735.0" y="908.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">игла прошла жёлтую связку</text>
+<text x="735.0" y="928.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">и остановилась перед твёрдой</text>
+<text x="735.0" y="948.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">оболочкой; действует на корешки</text>
 <path d="M730.0,881.0 L548.0,881.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M730.0,881.0 L548.0,881.0" fill="none" stroke="#d35400" stroke-width="1.3"/><circle cx="548.0" cy="881.0" r="3.4" fill="#d35400" stroke="#ffffff" stroke-width="1.2"/>
 <text x="735.0" y="975.0" font-size="17" fill="#d35400" font-weight="bold" text-anchor="start">5. Спинномозговая</text>
 <text x="735.0" y="996.0" font-size="17" fill="#d35400" font-weight="bold" text-anchor="start">(субарахноидальная)</text>
-<text x="735.0" y="1018.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="start">прошла твёрдую и паутинную</text>
-<text x="735.0" y="1036.0" font-size="15" fill="#222222" font-weight="normal" text-anchor="start">оболочки: анестетик в ликворе</text>
-<text x="735.0" y="1056.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">в методичке кафедры —</text>
-<text x="735.0" y="1074.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">«субдуральная»</text>
+<text x="735.0" y="1018.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">прошла твёрдую и паутинную</text>
+<text x="735.0" y="1038.0" font-size="16" fill="#222222" font-weight="normal" text-anchor="start">оболочки: анестетик в ликворе</text>
+<text x="735.0" y="1062.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">в методичке кафедры —</text>
+<text x="735.0" y="1082.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">«субдуральная»</text>
 <path d="M730.0,970.0 L574.0,958.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M730.0,970.0 L574.0,958.0" fill="none" stroke="#d35400" stroke-width="1.3"/><circle cx="574.0" cy="958.0" r="3.4" fill="#d35400" stroke="#ffffff" stroke-width="1.2"/>
-<text x="735.0" y="1135.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="start">межпозвонковый диск</text>
+<text x="735.0" y="1135.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="start">межпозвонковый диск</text>
 <path d="M730.0,1130.0 L566.0,1130.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M730.0,1130.0 L566.0,1130.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="566.0" cy="1130.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
 <text x="500.0" y="1215.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Чем глубже вводят анестетик и чем крупнее проводник, тем шире зона блока — и тем выше риск осложнений.</text>
 <text x="500.0" y="1247.0" font-size="13" fill="#5f5f5f" font-weight="normal" text-anchor="middle">Схема, не в масштабе; анатомия — по атласу Неттера.</text>

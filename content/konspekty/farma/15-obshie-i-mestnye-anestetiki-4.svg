@@ -2,7 +2,7 @@
 <rect x="0" y="0" width="1000" height="1010" fill="#ffffff"/>
 <defs><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e7d5b"/></marker><marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d35400"/></marker><marker id="aB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f5fa7"/></marker><marker id="aK" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker><marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker><marker id="aP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b3fa0"/></marker></defs>
 <text x="500.0" y="40.0" font-size="24" fill="#222222" font-weight="bold" text-anchor="middle">Потенциалзависимый Na⁺-канал и местный анестетик</text>
-<text x="500.0" y="65.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="middle">схема из физиологии возбудимых мембран; вид сбоку, мембрана в разрезе</text>
+<text x="500.0" y="65.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="middle">схема из физиологии возбудимых мембран; вид сбоку, мембрана в разрезе</text>
 <text x="30.0" y="105.0" font-size="18" fill="#6b3fa0" font-weight="bold" text-anchor="start">Строение: α-субъединица — одна белковая цепь, четыре домена (I–IV) по 6 сегментов</text>
 <rect x="20" y="120" width="960" height="75" fill="#eef4fb"/>
 <rect x="20" y="265" width="960" height="125" fill="#fbf3ea"/>
@@ -247,9 +247,9 @@
 <circle cx="972.0" cy="259" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
 <path d="M970.0,207 L970.0,227.0 M974.0,207 L974.0,227.0" stroke="#c9a74f" stroke-width="1"/>
 <path d="M970.0,253 L970.0,233.0 M974.0,253 L974.0,233.0" stroke="#c9a74f" stroke-width="1"/>
-<text x="30.0" y="142.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">снаружи</text>
-<text x="30.0" y="236.0" font-size="15" fill="#7a5d10" font-weight="bold" text-anchor="start">мембрана</text>
-<text x="30.0" y="380.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">внутри (цитоплазма)</text>
+<text x="30.0" y="142.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">снаружи</text>
+<text x="30.0" y="236.0" font-size="16" fill="#7a5d10" font-weight="bold" text-anchor="start">мембрана</text>
+<text x="30.0" y="380.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="start" font-style="italic">внутри (цитоплазма)</text>
 <rect x="213.0" y="189" width="14" height="82" rx="6" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="1.8"/>
 <rect x="237.0" y="189" width="14" height="82" rx="6" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="1.8"/>
 <rect x="261.0" y="189" width="14" height="82" rx="6" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="1.8"/>
@@ -312,18 +312,18 @@
 <path d="M911,271 C911,301 931,311 956,313" fill="none" stroke="#6b3fa0" stroke-width="2.6" stroke-linecap="round"/>
 <path d="M726,271 C726,321 730.5,333 750.5,333 C770.5,333 775,321 775,271" fill="none" stroke="#6b3fa0" stroke-width="4" stroke-linecap="round"/>
 <circle cx="750.5" cy="333" r="9" fill="#6b3fa0"/>
-<text x="174.0" y="318.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">N</text>
-<text x="961.0" y="318.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="start">C</text>
+<text x="174.0" y="318.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">N</text>
+<text x="961.0" y="318.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="start">C</text>
 <text x="288.0" y="303.0" font-size="17" fill="#6b3fa0" font-weight="bold" text-anchor="middle">I</text>
 <text x="473.0" y="303.0" font-size="17" fill="#6b3fa0" font-weight="bold" text-anchor="middle">II</text>
 <text x="658.0" y="303.0" font-size="17" fill="#6b3fa0" font-weight="bold" text-anchor="middle">III</text>
 <text x="843.0" y="303.0" font-size="17" fill="#6b3fa0" font-weight="bold" text-anchor="middle">IV</text>
-<text x="40.0" y="170.0" font-size="15" fill="#c0392b" font-weight="bold" text-anchor="start">S4 — датчик напряжения («+»)</text>
+<text x="40.0" y="170.0" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="start">S4 — датчик напряжения («+»)</text>
 <path d="M160.0,176.0 L292.0,203.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M160.0,176.0 L292.0,203.0" fill="none" stroke="#c0392b" stroke-width="1.3"/><circle cx="292.0" cy="203.0" r="3.4" fill="#c0392b" stroke="#ffffff" stroke-width="1.2"/>
-<text x="440.0" y="142.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="start">петли S5–S6 заходят в мембрану:</text>
-<text x="440.0" y="161.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="start">все четыре вместе образуют пору и фильтр для Na⁺</text>
+<text x="440.0" y="142.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="start">петли S5–S6 заходят в мембрану:</text>
+<text x="440.0" y="161.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="start">все четыре вместе образуют пору и фильтр для Na⁺</text>
 <path d="M436.0,156.0 L521.0,231.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M436.0,156.0 L521.0,231.0" fill="none" stroke="#4a403c" stroke-width="1.3"/><circle cx="521.0" cy="231.0" r="3.4" fill="#4a403c" stroke="#ffffff" stroke-width="1.2"/>
-<text x="716.5" y="363.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">инактивационные ворота (петля III–IV)</text>
+<text x="716.5" y="363.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">инактивационные ворота (петля III–IV)</text>
 <path d="M720.5,358.0 L743.5,339.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M720.5,358.0 L743.5,339.0" fill="none" stroke="#6b3fa0" stroke-width="1.3"/><circle cx="743.5" cy="339.0" r="3.4" fill="#6b3fa0" stroke="#ffffff" stroke-width="1.2"/>
 <text x="30.0" y="442.0" font-size="18" fill="#6b3fa0" font-weight="bold" text-anchor="start">Три состояния канала</text>
 <rect x="20" y="490" width="960" height="85" fill="#eef4fb"/>
@@ -474,8 +474,8 @@
 <circle cx="962.0" cy="629" r="6" fill="#fff8e6" stroke="#c9a74f" stroke-width="1.2"/>
 <path d="M960.0,587 L960.0,602.0 M964.0,587 L964.0,602.0" stroke="#c9a74f" stroke-width="1"/>
 <path d="M960.0,623 L960.0,608.0 M964.0,623 L964.0,608.0" stroke="#c9a74f" stroke-width="1"/>
-<text x="970.0" y="512.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="end" font-style="italic">снаружи</text>
-<text x="970.0" y="740.0" font-size="15" fill="#5f5f5f" font-weight="normal" text-anchor="end" font-style="italic">внутри</text>
+<text x="970.0" y="512.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="end" font-style="italic">снаружи</text>
+<text x="970.0" y="740.0" font-size="16" fill="#5f5f5f" font-weight="normal" text-anchor="end" font-style="italic">внутри</text>
 <text x="250.0" y="475.0" font-size="19" fill="#222222" font-weight="bold" text-anchor="middle">1. Покой</text>
 <text x="540.0" y="475.0" font-size="19" fill="#222222" font-weight="bold" text-anchor="middle">2. Открыт</text>
 <text x="830.0" y="475.0" font-size="19" fill="#222222" font-weight="bold" text-anchor="middle">3. Инактивирован</text>
@@ -484,47 +484,47 @@
 <path d="M224,569 L276,569" stroke="#2e7d5b" stroke-width="6" stroke-linecap="round"/>
 <path d="M288,645 C288,665 302,665 302,679" fill="none" stroke="#6b3fa0" stroke-width="3"/>
 <circle cx="302" cy="691" r="12" fill="#6b3fa0" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="242" cy="529" r="16" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="242.0" y="534.0" font-size="15" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
-<text x="180.0" y="517.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="end">активационные</text>
-<text x="180.0" y="535.0" font-size="15" fill="#2e7d5b" font-weight="bold" text-anchor="end">ворота закрыты</text>
+<circle cx="242" cy="529" r="18" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="242.0" y="534.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<text x="180.0" y="517.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="end">активационные</text>
+<text x="180.0" y="537.0" font-size="16" fill="#2e7d5b" font-weight="bold" text-anchor="end">ворота закрыты</text>
 <path d="M184.0,530.0 L230.0,569.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M184.0,530.0 L230.0,569.0" fill="none" stroke="#2e7d5b" stroke-width="1.3"/><circle cx="230.0" cy="569.0" r="3.4" fill="#2e7d5b" stroke="#ffffff" stroke-width="1.2"/>
-<text x="176.0" y="687.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">инактивационные</text>
-<text x="176.0" y="705.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">ворота открыты</text>
+<text x="176.0" y="687.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">инактивационные</text>
+<text x="176.0" y="707.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">ворота открыты</text>
 <path d="M180.0,682.0 L290.0,693.0" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.6"/><path class="vynoska" d="M180.0,682.0 L290.0,693.0" fill="none" stroke="#6b3fa0" stroke-width="1.3"/><circle cx="290.0" cy="693.0" r="3.4" fill="#6b3fa0" stroke="#ffffff" stroke-width="1.2"/>
 <rect x="488" y="565" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
 <rect x="564" y="565" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
 <path d="M514,569 L508,527" stroke="#2e7d5b" stroke-width="6" stroke-linecap="round"/>
 <path d="M578,645 C578,665 592,665 592,679" fill="none" stroke="#6b3fa0" stroke-width="3"/>
 <circle cx="592" cy="691" r="12" fill="#6b3fa0" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="544" cy="535" r="16" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="544.0" y="540.0" font-size="15" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="544" cy="535" r="18" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="544.0" y="540.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
 <path d="M544,553 L544,669" stroke="#2f5fa7" stroke-width="3.5" marker-end="url(#aB)"/>
-<circle cx="544" cy="687" r="16" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="544.0" y="692.0" font-size="15" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
-<text x="412.0" y="731.0" font-size="15" fill="#2f5fa7" font-weight="bold" text-anchor="start">Na⁺ входит →</text>
-<text x="412.0" y="749.0" font-size="15" fill="#2f5fa7" font-weight="bold" text-anchor="start">потенциал действия</text>
-<circle cx="450" cy="673" r="20" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="450.0" y="678.0" font-size="15" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="544" cy="687" r="18" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="544.0" y="692.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<text x="412.0" y="731.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="start">Na⁺ входит →</text>
+<text x="412.0" y="751.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="start">потенциал действия</text>
+<circle cx="450" cy="673" r="22" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="450.0" y="678.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
 <path d="M470,665 C494,657 510,647 520,637" stroke="#d35400" stroke-width="2.5" fill="none" marker-end="url(#aO)"/>
 <rect x="778" y="565" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
 <rect x="854" y="565" width="28" height="80" rx="12" fill="#d9cfe9" stroke="#6b3fa0" stroke-width="2"/>
 <path d="M804,569 L798,527" stroke="#2e7d5b" stroke-width="6" stroke-linecap="round"/>
 <path d="M868,645 C868,673 840,671 830,657" fill="none" stroke="#6b3fa0" stroke-width="3"/>
 <circle cx="830" cy="645" r="17" fill="#6b3fa0" stroke="#ffffff" stroke-width="1.5"/>
-<circle cx="830" cy="611" r="20" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="830.0" y="616.0" font-size="15" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
-<circle cx="834" cy="527" r="16" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="834.0" y="532.0" font-size="15" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
+<circle cx="830" cy="611" r="22" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="830.0" y="616.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<circle cx="834" cy="527" r="18" fill="#dfe9f7" stroke="#2f5fa7" stroke-width="1.5"/><text x="834.0" y="532.0" font-size="16" fill="#2f5fa7" font-weight="bold" text-anchor="middle">Na⁺</text>
 <path d="M860,517 l14,14 m0,-14 l-14,14" stroke="#c0392b" stroke-width="3"/>
-<text x="764.0" y="665.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">ворота закрыли</text>
-<text x="764.0" y="683.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">пору изнутри:</text>
-<text x="764.0" y="701.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">Na⁺ не идёт,</text>
-<text x="764.0" y="719.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">снова открыться</text>
-<text x="764.0" y="737.0" font-size="15" fill="#6b3fa0" font-weight="bold" text-anchor="end">канал не может</text>
+<text x="764.0" y="665.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">ворота закрыли</text>
+<text x="764.0" y="685.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">пору изнутри:</text>
+<text x="764.0" y="705.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">Na⁺ не идёт,</text>
+<text x="764.0" y="725.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">снова открыться</text>
+<text x="764.0" y="745.0" font-size="16" fill="#6b3fa0" font-weight="bold" text-anchor="end">канал не может</text>
 <path d="M312,545 L480,545" stroke="#222222" stroke-width="2.5" marker-end="url(#aK)"/>
-<text x="396.0" y="535.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="middle">деполяризация</text>
+<text x="396.0" y="535.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">деполяризация</text>
 <path d="M602,545 L770,545" stroke="#222222" stroke-width="2.5" marker-end="url(#aK)"/>
-<text x="686.0" y="535.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="middle">через ~1 мс</text>
+<text x="686.0" y="535.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">через ~1 мс</text>
 <path d="M830,720 C830,798 250,798 250,720" fill="none" stroke="#222222" stroke-width="2.5" stroke-dasharray="8 5" marker-end="url(#aK)"/>
-<text x="540.0" y="808.0" font-size="15" fill="#222222" font-weight="bold" text-anchor="middle">реполяризация: канал возвращается в покой</text>
-<circle cx="48" cy="874" r="20" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="48.0" y="879.0" font-size="15" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
-<text x="80.0" y="870.0" font-size="15" fill="#d35400" font-weight="bold" text-anchor="start">BH⁺ связывается в поре изнутри; с открытым и инактивированным каналом — прочнее,</text>
-<text x="80.0" y="889.0" font-size="15" fill="#d35400" font-weight="bold" text-anchor="start">чем с покоящимся</text>
+<text x="540.0" y="808.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">реполяризация: канал возвращается в покой</text>
+<circle cx="48" cy="874" r="22" fill="#fde9d9" stroke="#d35400" stroke-width="2"/><text x="48.0" y="879.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="middle">BH⁺</text>
+<text x="80.0" y="870.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="start">BH⁺ связывается в поре изнутри; с открытым и инактивированным каналом — прочнее,</text>
+<text x="80.0" y="889.0" font-size="16" fill="#d35400" font-weight="bold" text-anchor="start">чем с покоящимся</text>
 <text x="500.0" y="950.0" font-size="16" fill="#222222" font-weight="bold" text-anchor="middle">Чем чаще волокно проводит импульсы, тем больше каналов открыто и инактивировано — тем сильнее блок.</text>
 <text x="500.0" y="985.0" font-size="13" fill="#5f5f5f" font-weight="normal" text-anchor="middle">Схема, не в масштабе.</text>
 </svg>
